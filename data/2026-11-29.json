@@ -1,0 +1,827 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T14:30:43.864396+00:00",
+ "mode": "full",
+ "cost_usd": 0.0474,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.019
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-11-28",
+  "articles": 34,
+  "uncompared_articles": 0,
+  "events": 34,
+  "cost_usd": 0.0174
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
+    "summary": "South Korea's President Lee Jae Myung backs action against abnormal market volatility. Financial firms are considering nearly doubling the country's stock rescue fund.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+    "published": "2026-11-29T06:41:13+00:00",
+    "event_id": "4ac79fe63233",
+    "sources": [
+     {
+      "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
+      "summary": "South Korea's President Lee Jae Myung backs action against abnormal market volatility. Financial firms are considering nearly doubling the country's stock rescue fund.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "published": "2026-11-29T06:41:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+    "summary": "Hong Kong exchange to delist China Evergrande's EV unit due to missing earnings reports. The move reflects ongoing financial struggles of the Chinese property developer.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings",
+    "published": null,
+    "event_id": "5bc16df00a43",
+    "sources": [
+     {
+      "title": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+      "summary": "Hong Kong exchange to delist China Evergrande's EV unit due to missing earnings reports. The move reflects ongoing financial struggles of the Chinese property developer.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
+    "summary": "Japan's EV subsidy program has depleted its funds, leaving dealers and drivers without incentives. The shortage impacts domestic electric vehicle adoption efforts.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
+    "published": null,
+    "event_id": "b9f5bb5ee12d",
+    "sources": [
+     {
+      "title": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
+      "summary": "Japan's EV subsidy program has depleted its funds, leaving dealers and drivers without incentives. The shortage impacts domestic electric vehicle adoption efforts.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Who benefits most from Singapore's Saudi oil deal?",
+    "summary": "Singapore's oil deal with Saudi Arabia benefits specific sectors and trading partners. The arrangement shifts regional energy supply dynamics in Asia.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal",
+    "published": null,
+    "event_id": "956c12c35e64",
+    "sources": [
+     {
+      "title": "Who benefits most from Singapore's Saudi oil deal?",
+      "summary": "Singapore's oil deal with Saudi Arabia benefits specific sectors and trading partners. The arrangement shifts regional energy supply dynamics in Asia.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+    "summary": "OPEC+ has agreed in principle to maintain oil production quotas unchanged in Q1. Disagreements persist over long-term audit procedures within the group.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+    "published": "2026-11-29T09:43:48+00:00",
+    "event_id": "6dd447ee3de0",
+    "sources": [
+     {
+      "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+      "summary": "OPEC+ has agreed in principle to maintain oil production quotas unchanged in Q1. Disagreements persist over long-term audit procedures within the group.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "published": "2026-11-29T09:43:48+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Turkey Says Local Lira Demand Holds Firm as Reserves Decline: AA",
+    "summary": "Turkey's central bank governor said household demand for the lira remains strong despite falling reserves. Officials seek to reassure markets amid currency pressure.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/turkey-says-local-lira-demand-holds-firm-as-reserves-decline-aa",
+    "published": "2026-11-29T11:33:10+00:00",
+    "event_id": "f0040ea58464",
+    "sources": [
+     {
+      "title": "Turkey Says Local Lira Demand Holds Firm as Reserves Decline: AA",
+      "summary": "Turkey's central bank governor said household demand for the lira remains strong despite falling reserves. Officials seek to reassure markets amid currency pressure.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/turkey-says-local-lira-demand-holds-firm-as-reserves-decline-aa",
+      "published": "2026-11-29T11:33:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+    "summary": "German Chancellor Friedrich Merz welcomed EU's suspension of stricter CO2 emissions rules for plug-in hybrids. The delay provides carmakers clarity during their transition period.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
+    "published": "2026-11-29T11:06:03+00:00",
+    "event_id": "a262cd552fd8",
+    "sources": [
+     {
+      "title": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+      "summary": "German Chancellor Friedrich Merz welcomed EU's suspension of stricter CO2 emissions rules for plug-in hybrids. The delay provides carmakers clarity during their transition period.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
+      "published": "2026-11-29T11:06:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+    "summary": "Russia faces fuel shortage following Ukrainian attacks on oil refineries. Deputy PM Novak stated the nation is coping with the supply disruption.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/russia-s-fuel-shortage-not-being-felt-yet-novak-tells-vesti",
+    "published": "2026-11-29T10:41:43+00:00",
+    "event_id": "ddc30f85196c",
+    "sources": [
+     {
+      "title": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+      "summary": "Russia faces fuel shortage following Ukrainian attacks on oil refineries. Deputy PM Novak stated the nation is coping with the supply disruption.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/russia-s-fuel-shortage-not-being-felt-yet-novak-tells-vesti",
+      "published": "2026-11-29T10:41:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+    "summary": "Russian attacks on Ukraine's steel plants halt production for the first time in post-Soviet history. Industrial devastation raises concerns about abandoned cities.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+    "published": "2026-11-29T05:00:11+00:00",
+    "event_id": "f3fd19239f75",
+    "sources": [
+     {
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "summary": "Russian attacks on Ukraine's steel plants halt production for the first time in post-Soviet history. Industrial devastation raises concerns about abandoned cities.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "published": "2026-11-29T05:00:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Disneyland París ha convertido 11.200 plazas de su aparcamiento en una de las mayores centrales solares sobre parkings de Europa",
+    "summary": "Disneyland París convirtió 11.200 plazas de aparcamiento en una de las mayores plantas solares europeas. El proyecto aprovecha espacios multitudinarios para energía renovable.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/disneyland-paris-ha-convertido-11-200-plazas-su-aparcamiento-mayores-centrales-solares-parkings-europa",
+    "published": "2026-11-29T10:30:26+00:00",
+    "event_id": "7a179e4fac21",
+    "sources": [
+     {
+      "title": "Disneyland París ha convertido 11.200 plazas de su aparcamiento en una de las mayores centrales solares sobre parkings de Europa",
+      "summary": "Disneyland París convirtió 11.200 plazas de aparcamiento en una de las mayores plantas solares europeas. El proyecto aprovecha espacios multitudinarios para energía renovable.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/disneyland-paris-ha-convertido-11-200-plazas-su-aparcamiento-mayores-centrales-solares-parkings-europa",
+      "published": "2026-11-29T10:30:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Democrats to target tax loophole beloved by US tech billionaires",
+    "summary": "Democrats target tax loophole used by US tech billionaires including Jensen Huang and Elon Musk. Grantor retained annuity trusts could be eliminated.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+    "published": "2026-11-29T12:01:40+00:00",
+    "event_id": "9266a4621cdc",
+    "sources": [
+     {
+      "title": "Democrats to target tax loophole beloved by US tech billionaires",
+      "summary": "Democrats target tax loophole used by US tech billionaires including Jensen Huang and Elon Musk. Grantor retained annuity trusts could be eliminated.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+      "published": "2026-11-29T12:01:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+    "summary": "US job market extended solid hiring in November amid robust economic activity. Federal Reserve can focus squarely on inflation control efforts.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+    "published": "2026-11-28T21:00:00+00:00",
+    "event_id": "4776cf869644",
+    "sources": [
+     {
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "summary": "US job market extended solid hiring in November amid robust economic activity. Federal Reserve can focus squarely on inflation control efforts.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+      "published": "2026-11-28T21:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "AI disruption prompts US law firms to delay private equity deals",
+    "summary": "AI disruption prompts US law firms to delay private equity deals. Investors require assurance firms will adapt technology with new billing practices.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+    "published": "2026-11-29T05:01:08+00:00",
+    "event_id": "58ebb5fe7807",
+    "sources": [
+     {
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "summary": "AI disruption prompts US law firms to delay private equity deals. Investors require assurance firms will adapt technology with new billing practices.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "published": "2026-11-29T05:01:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
+    "summary": "Argentina's bid to block Falklands oil drilling was rejected. A UK-Israeli joint venture will proceed with oil and gas exploration.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T18:01:05+00:00",
+    "event_id": "7f3a66d555c5",
+    "sources": [
+     {
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "Argentina's bid to block Falklands oil drilling was rejected. A UK-Israeli joint venture will proceed with oil and gas exploration.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T18:01:05+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-11-28",
+    "previous_event_id": "7f3a66d555c5"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+    "summary": "Benjamin Netanyahu and Gadi Eisenkot met to discuss bridging differences in unity government talks. Israeli leadership rivals seek common ground.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T12:51:56+00:00",
+    "event_id": "ed7d5a599c7f",
+    "sources": [
+     {
+      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "summary": "Benjamin Netanyahu and Gadi Eisenkot met to discuss bridging differences in unity government talks. Israeli leadership rivals seek common ground.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T12:51:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "summary": "Taiwan's opposition retained Taipei mayoralty despite Beijing's criticism. The ruling DPP won in opposition strongholds.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T02:17:31+00:00",
+    "event_id": "f873d13ab8c1",
+    "sources": [
+     {
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "summary": "Taiwan's opposition retained Taipei mayoralty despite Beijing's criticism. The ruling DPP won in opposition strongholds.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T02:17:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "summary": "Myanmar's military conducted air strikes killing dozens of civilians at a wedding venue and school. Recent attacks across Southeast Asia have caused mass casualties.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T16:53:20+00:00",
+    "event_id": "2156ceea8d77",
+    "sources": [
+     {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "summary": "Myanmar's military conducted air strikes killing dozens of civilians at a wedding venue and school. Recent attacks across Southeast Asia have caused mass casualties.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:53:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "summary": "Pakistan's military announced it will send troops to Saudi Arabia to bolster defenses. The deployment responds to relentless Houthi attacks on the kingdom.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "published": "2026-11-29T11:29:44+00:00",
+    "event_id": "1632ae82580d",
+    "sources": [
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "summary": "Pakistan's military announced it will send troops to Saudi Arabia to bolster defenses. The deployment responds to relentless Houthi attacks on the kingdom.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "published": "2026-11-29T11:29:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "約旦教堂遇襲事件增至10死 3嫌信奉伊斯蘭主義思想",
+    "summary": "约旦教堂遭袭事件死亡人数增至10人，一名伤者不治身亡。公共安全局确认三名嫌疑人信奉伊斯兰主义思想。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202611290167.aspx",
+    "published": "2026-11-29T12:27:09+00:00",
+    "event_id": "88e14fe4fc9d",
+    "sources": [
+     {
+      "title": "約旦教堂遇襲事件增至10死 3嫌信奉伊斯蘭主義思想",
+      "summary": "约旦教堂遭袭事件死亡人数增至10人，一名伤者不治身亡。公共安全局确认三名嫌疑人信奉伊斯兰主义思想。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202611290167.aspx",
+      "published": "2026-11-29T12:27:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Spaniards vote in general election with PM Sanchez in tight race",
+    "summary": "Spain held general elections with PM Sanchez in a tight race. He called the snap vote after parliament rejected his housing law changes.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T08:04:28+00:00",
+    "event_id": "49d953b6158b",
+    "sources": [
+     {
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "summary": "Spain held general elections with PM Sanchez in a tight race. He called the snap vote after parliament rejected his housing law changes.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T08:04:28+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Spaniards vote in general election with PM Sanchez in tight race",
+    "previous_date": "2026-11-28",
+    "previous_event_id": "49d953b6158b"
+   },
+   {
+    "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+    "summary": "Switzerland voted to ease strict arms export rules in a move toward Western countries. Exit polls suggest approval despite neutrality concerns.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T14:09:46+00:00",
+    "event_id": "6dead00c43de",
+    "sources": [
+     {
+      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+      "summary": "Switzerland voted to ease strict arms export rules in a move toward Western countries. Exit polls suggest approval despite neutrality concerns.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T14:09:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+    "summary": "Bosnia and Herzegovina expelled four Iranian nationals suspected of espionage. Three held diplomatic status at the Iranian embassy in Sarajevo.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+    "published": "2026-11-29T12:50:44+00:00",
+    "event_id": "ff986d37becc",
+    "sources": [
+     {
+      "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+      "summary": "Bosnia and Herzegovina expelled four Iranian nationals suspected of espionage. Three held diplomatic status at the Iranian embassy in Sarajevo.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+      "published": "2026-11-29T12:50:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La promesa incumplida de Tusk sobre el aborto moviliza a una nueva generación de mujeres en Polonia",
+    "summary": "El Gobierno polaco enfrenta descontento por incumplimiento de promesas sobre despenalización del aborto. Las mujeres que lo llevaron al poder hace tres años ahora cuestionan la falta de avances.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-11-28/la-promesa-incumplida-de-tusk-sobre-el-aborto-moviliza-a-nuevas-generaciones-de-mujeres-en-polonia.html",
+    "published": "2026-11-28T15:14:18+00:00",
+    "event_id": "fbe5173e7241",
+    "sources": [
+     {
+      "title": "La promesa incumplida de Tusk sobre el aborto moviliza a una nueva generación de mujeres en Polonia",
+      "summary": "El Gobierno polaco enfrenta descontento por incumplimiento de promesas sobre despenalización del aborto. Las mujeres que lo llevaron al poder hace tres años ahora cuestionan la falta de avances.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-11-28/la-promesa-incumplida-de-tusk-sobre-el-aborto-moviliza-a-nuevas-generaciones-de-mujeres-en-polonia.html",
+      "published": "2026-11-28T15:14:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Tres mujeres que no se hablan tienen en sus manos el futuro de Venezuela",
+    "summary": "Tres mujeres con perspectivas políticas divergentes —una negociadora, una líder opositora y la presidenta— definen el futuro de Venezuela. Estados Unidos influye en las dinámicas internas del país.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
+    "published": "2026-11-29T04:30:01+00:00",
+    "event_id": "66477fbf272a",
+    "sources": [
+     {
+      "title": "Tres mujeres que no se hablan tienen en sus manos el futuro de Venezuela",
+      "summary": "Tres mujeres con perspectivas políticas divergentes —una negociadora, una líder opositora y la presidenta— definen el futuro de Venezuela. Estados Unidos influye en las dinámicas internas del país.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
+      "published": "2026-11-29T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China slams US tech ‘bullying’ as envoy ramps up Dominican Republic telecoms row",
+    "summary": "China accused the US envoy to Dominican Republic of tech bullying and interference. The dispute centers on Chinese telecommunications equipment in the Caribbean.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3376186/china-slams-us-tech-bullying-envoy-ramps-dominican-republic-telecoms-row",
+    "published": "2026-11-29T13:00:14+00:00",
+    "event_id": "45b730c9b818",
+    "sources": [
+     {
+      "title": "China slams US tech ‘bullying’ as envoy ramps up Dominican Republic telecoms row",
+      "summary": "China accused the US envoy to Dominican Republic of tech bullying and interference. The dispute centers on Chinese telecommunications equipment in the Caribbean.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376186/china-slams-us-tech-bullying-envoy-ramps-dominican-republic-telecoms-row",
+      "published": "2026-11-29T13:00:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "summary": "Iran reportedly used Starlink in military operations against US forces. SpaceX CEO Elon Musk expressed displeasure with the unauthorized use.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "published": "2026-11-28T22:28:01+00:00",
+    "event_id": "7bceaa832e2d",
+    "sources": [
+     {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Iran reportedly used Starlink in military operations against US forces. SpaceX CEO Elon Musk expressed displeasure with the unauthorized use.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published": "2026-11-28T22:28:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "零售業者資安亮紅燈，萬家福網購系統、舊版全聯 App 遭駭",
+    "summary": "万家福量贩店遭黑客攻击，部分会员数据和订单信息被窃。旧版全联应用程序也遭遇同样的网络安全威胁。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/",
+    "published": "2026-11-29T07:29:20+00:00",
+    "event_id": "3bc8c284eaa1",
+    "sources": [
+     {
+      "title": "零售業者資安亮紅燈，萬家福網購系統、舊版全聯 App 遭駭",
+      "summary": "万家福量贩店遭黑客攻击，部分会员数据和订单信息被窃。旧版全联应用程序也遭遇同样的网络安全威胁。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/",
+      "published": "2026-11-29T07:29:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+    "summary": "Anthropic于11月20日上市融资813亿美元，估值达1.5万亿元。公司由OpenAI出走员工创办，与奥特曼展开AI市场竞争。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+    "published": "2026-11-29T06:30:57+00:00",
+    "event_id": "9e0661b9b537",
+    "sources": [
+     {
+      "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+      "summary": "Anthropic于11月20日上市融资813亿美元，估值达1.5万亿元。公司由OpenAI出走员工创办，与奥特曼展开AI市场竞争。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+      "published": "2026-11-29T06:30:57+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "summary": "OpenAI filed a countersuit against Apple after summer litigation. The suit accuses Apple of unlawfully pressuring technology vendors.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "published": "2026-11-28T17:46:47+00:00",
+    "event_id": "5abb7c783700",
+    "sources": [
+     {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "OpenAI filed a countersuit against Apple after summer litigation. The suit accuses Apple of unlawfully pressuring technology vendors.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-28T17:46:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "summary": "Anthropic denied allegations that its Claude chatbot is trained to sabotage work. The company addressed accusations about the AI system's performance.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "published": "2026-11-28T20:45:00+00:00",
+    "event_id": "82207b12919d",
+    "sources": [
+     {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic denied allegations that its Claude chatbot is trained to sabotage work. The company addressed accusations about the AI system's performance.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-28T20:45:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "美國空軍雲端平台 Cloud One 遭駭，應用程式更新與移轉受阻",
+    "summary": "美国空军云端平台Cloud One遭黑客入侵，应用程序更新和数据迁移受阻。事件已持续近一个月。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/11/29/usafs-cloud-one-got-hacked/",
+    "published": "2026-11-29T06:00:44+00:00",
+    "event_id": "5405fe2495c0",
+    "sources": [
+     {
+      "title": "美國空軍雲端平台 Cloud One 遭駭，應用程式更新與移轉受阻",
+      "summary": "美国空军云端平台Cloud One遭黑客入侵，应用程序更新和数据迁移受阻。事件已持续近一个月。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/11/29/usafs-cloud-one-got-hacked/",
+      "published": "2026-11-29T06:00:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+    "summary": "Global institutions and businesses restrict use of Meta smart glasses amid privacy concerns. Restrictions span from the US to Australia and beyond.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+    "published": "2026-11-29T11:00:00+00:00",
+    "event_id": "d20119b7992e",
+    "sources": [
+     {
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "summary": "Global institutions and businesses restrict use of Meta smart glasses amid privacy concerns. Restrictions span from the US to Australia and beyond.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "published": "2026-11-29T11:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Sanitas confirma un ciberataque y advierte de un \"riesgo alto\" de fraude: el DNI y datos médicos, al descubierto",
+    "summary": "Sanitas confirmó ciberataque con riesgo alto de fraude donde se expusieron datos de clientes. DNI e información médica de afiliados quedaron al descubierto en el incidente de seguridad.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+    "published": "2026-11-29T10:06:00+00:00",
+    "event_id": "d566ae13c497",
+    "sources": [
+     {
+      "title": "Sanitas confirma un ciberataque y advierte de un \"riesgo alto\" de fraude: el DNI y datos médicos, al descubierto",
+      "summary": "Sanitas confirmó ciberataque con riesgo alto de fraude donde se expusieron datos de clientes. DNI e información médica de afiliados quedaron al descubierto en el incidente de seguridad.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+      "published": "2026-11-29T10:06:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+    "summary": "El INE habilitó conexión de agentes IA con su plataforma oficial para acceso de datos públicos. Usuarios pueden generar gráficos estadísticos del mercado laboral en minutos.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+    "published": "2026-11-29T13:00:27+00:00",
+    "event_id": "6ab7939bbac2",
+    "sources": [
+     {
+      "title": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+      "summary": "El INE habilitó conexión de agentes IA con su plataforma oficial para acceso de datos públicos. Usuarios pueden generar gráficos estadísticos del mercado laboral en minutos.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+      "published": "2026-11-29T13:00:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
