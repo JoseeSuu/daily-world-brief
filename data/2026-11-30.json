@@ -1,0 +1,904 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T17:18:45.497817+00:00",
+ "mode": "full",
+ "cost_usd": 0.0514,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0191
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-11-29",
+  "articles": 38,
+  "uncompared_articles": 0,
+  "events": 37,
+  "cost_usd": 0.0187
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "India beats GDP estimates again with 7.9% growth",
+    "summary": "India's economy expanded 7.9% in the latest period, surpassing GDP forecasts. The growth demonstrates the country's continued economic resilience.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/india-beats-gdp-estimates-again-with-7.9-growth",
+    "published": null,
+    "event_id": "af2319c047a0",
+    "sources": [
+     {
+      "title": "India beats GDP estimates again with 7.9% growth",
+      "summary": "India's economy expanded 7.9% in the latest period, surpassing GDP forecasts. The growth demonstrates the country's continued economic resilience.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/india-beats-gdp-estimates-again-with-7.9-growth",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Tata Sons to push ahead with IPO over owner's opposition",
+    "summary": "Tata Sons is proceeding with an initial public offering despite opposition from its owner. The IPO marks a significant corporate development for the Indian conglomerate.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/companies/tata-sons-to-push-ahead-with-ipo-over-owner-s-opposition",
+    "published": null,
+    "event_id": "26442dea8ce9",
+    "sources": [
+     {
+      "title": "Tata Sons to push ahead with IPO over owner's opposition",
+      "summary": "Tata Sons is proceeding with an initial public offering despite opposition from its owner. The IPO marks a significant corporate development for the Indian conglomerate.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/tata-sons-to-push-ahead-with-ipo-over-owner-s-opposition",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "China to impose export controls on certain robots",
+    "summary": "China announced new export controls on certain robots as part of its trade and technology policy. The move affects a critical sector in global technology competition.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots",
+    "published": null,
+    "event_id": "77197aaaf429",
+    "sources": [
+     {
+      "title": "China to impose export controls on certain robots",
+      "summary": "China announced new export controls on certain robots as part of its trade and technology policy. The move affects a critical sector in global technology competition.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan to extend autonomous vehicle recalls to AI developers",
+    "summary": "Japan will extend autonomous vehicle recalls to artificial intelligence developers. The measure addresses safety concerns in the emerging self-driving technology sector.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
+    "published": null,
+    "event_id": "d1d276c0ba42",
+    "sources": [
+     {
+      "title": "Japan to extend autonomous vehicle recalls to AI developers",
+      "summary": "Japan will extend autonomous vehicle recalls to artificial intelligence developers. The measure addresses safety concerns in the emerging self-driving technology sector.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "阿聯公布Agentic AI國家級戰略，建置FedAI平臺推動政府AI應用",
+    "summary": "阿联酋批准Agentic AI政府战略并启动FedAI技术生态系统，为政府机构开发和采用智能AI解决方案提供共用基础设施。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/180894",
+    "published": "2026-11-30T02:11:09+00:00",
+    "event_id": "197fe700f1b4",
+    "sources": [
+     {
+      "title": "阿聯公布Agentic AI國家級戰略，建置FedAI平臺推動政府AI應用",
+      "summary": "阿联酋批准Agentic AI政府战略并启动FedAI技术生态系统，为政府机构开发和采用智能AI解决方案提供共用基础设施。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/180894",
+      "published": "2026-11-30T02:11:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "傳聯發科擬籌 450 億元聯貸，因應客製化 AI 晶片資金需求",
+    "summary": "联发科据报正与银行谈判约450亿元新台币的联贷案，资金用于应对客制化AI芯片的资金需求。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/11/30/mediatek-seeks-1-4-billion-loan/",
+    "published": "2026-11-30T10:29:51+00:00",
+    "event_id": "439bc3f5905b",
+    "sources": [
+     {
+      "title": "傳聯發科擬籌 450 億元聯貸，因應客製化 AI 晶片資金需求",
+      "summary": "联发科据报正与银行谈判约450亿元新台币的联贷案，资金用于应对客制化AI芯片的资金需求。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/11/30/mediatek-seeks-1-4-billion-loan/",
+      "published": "2026-11-30T10:29:51+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "summary": "Gigabyte stated Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer. The clarification addresses concerns about chip diversion.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "published": "2026-11-30T15:45:19+00:00",
+    "event_id": "5ef5a78ad390",
+    "sources": [
+     {
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte stated Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer. The clarification addresses concerns about chip diversion.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "published": "2026-11-30T15:45:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "German Inflation Slows But Stays Well Above ECB’s 2% Target",
+    "summary": "German inflation slowed in November but remained above the European Central Bank's 2% target. The result supports expectations for further monetary tightening.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/german-inflation-slows-but-stays-well-above-ecb-s-2-target",
+    "published": "2026-11-30T13:03:04+00:00",
+    "event_id": "c1fd164edb94",
+    "sources": [
+     {
+      "title": "German Inflation Slows But Stays Well Above ECB’s 2% Target",
+      "summary": "German inflation slowed in November but remained above the European Central Bank's 2% target. The result supports expectations for further monetary tightening.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/german-inflation-slows-but-stays-well-above-ecb-s-2-target",
+      "published": "2026-11-30T13:03:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+    "summary": "La Comisión Europea aprobó parcialmente el último examen del plan de recuperación español, identificando siete incumplimientos de 148 compromisos. No especificó qué cantidad de fondos retendrá.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+    "published": "2026-11-30T17:09:16+00:00",
+    "event_id": "607e685aaf58",
+    "sources": [
+     {
+      "title": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+      "summary": "La Comisión Europea aprobó parcialmente el último examen del plan de recuperación español, identificando siete incumplimientos de 148 compromisos. No especificó qué cantidad de fondos retendrá.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+      "published": "2026-11-30T17:09:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nearly half of BoE policymakers to leave within a week next year",
+    "summary": "Bank of England policymaker Alan Taylor will not seek reelection, meaning four of nine members will change in 2027. The departures represent significant turnover at the central bank.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+    "published": "2026-11-30T05:00:26+00:00",
+    "event_id": "e43aac3d71cd",
+    "sources": [
+     {
+      "title": "Nearly half of BoE policymakers to leave within a week next year",
+      "summary": "Bank of England policymaker Alan Taylor will not seek reelection, meaning four of nine members will change in 2027. The departures represent significant turnover at the central bank.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+      "published": "2026-11-30T05:00:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Lagarde Reiterates Measured ECB Policy Response Still Right",
+    "summary": "European Central Bank President Christine Lagarde reaffirmed the bank will maintain its measured policy response to inflation. The ECB continues its current approach despite economic pressures.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/ecb-s-lagarde-reiterates-measured-policy-response-still-right",
+    "published": "2026-11-30T14:41:29+00:00",
+    "event_id": "39d149b8cf02",
+    "sources": [
+     {
+      "title": "Lagarde Reiterates Measured ECB Policy Response Still Right",
+      "summary": "European Central Bank President Christine Lagarde reaffirmed the bank will maintain its measured policy response to inflation. The ECB continues its current approach despite economic pressures.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/ecb-s-lagarde-reiterates-measured-policy-response-still-right",
+      "published": "2026-11-30T14:41:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Canada Economy Beats Forecast, Reinforcing Rate Hike Bets",
+    "summary": "Canada's economy grew 2.2% annualized in the third quarter, exceeding forecasts. The stronger-than-expected growth increases expectations for an interest rate hike.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations",
+    "published": "2026-11-30T13:30:01+00:00",
+    "event_id": "d0a015f75b3e",
+    "sources": [
+     {
+      "title": "Canada Economy Beats Forecast, Reinforcing Rate Hike Bets",
+      "summary": "Canada's economy grew 2.2% annualized in the third quarter, exceeding forecasts. The stronger-than-expected growth increases expectations for an interest rate hike.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations",
+      "published": "2026-11-30T13:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chile Slump Deepens as Industry, Commercial Activity Contract",
+    "summary": "Chile's economic downturn deepened in October with industrial production and commercial activity contracting significantly. Retail sales also slowed sharply during the period.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/chile-slump-deepens-as-industry-commercial-activity-contract",
+    "published": "2026-11-30T12:56:24+00:00",
+    "event_id": "e7c8a999088a",
+    "sources": [
+     {
+      "title": "Chile Slump Deepens as Industry, Commercial Activity Contract",
+      "summary": "Chile's economic downturn deepened in October with industrial production and commercial activity contracting significantly. Retail sales also slowed sharply during the period.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/chile-slump-deepens-as-industry-commercial-activity-contract",
+      "published": "2026-11-30T12:56:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
+    "summary": "Venezuelan opposition leader María Corina Machado proposed overhauling energy legislation to increase foreign investment in the oil sector. The plan aims to boost economic activity if she becomes president.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom",
+    "published": "2026-11-30T15:40:19+00:00",
+    "event_id": "3c93b2a4cee0",
+    "sources": [
+     {
+      "title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
+      "summary": "Venezuelan opposition leader María Corina Machado proposed overhauling energy legislation to increase foreign investment in the oil sector. The plan aims to boost economic activity if she becomes president.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom",
+      "published": "2026-11-30T15:40:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+    "summary": "Panama joined Saudi Arabia and the United States in opposing a global shipping carbon tax. The coalition resists what it views as disproportionate costs despite climate commitments.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
+    "published": "2026-11-30T05:00:26+00:00",
+    "event_id": "0069f121d5ae",
+    "sources": [
+     {
+      "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+      "summary": "Panama joined Saudi Arabia and the United States in opposing a global shipping carbon tax. The coalition resists what it views as disproportionate costs despite climate commitments.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
+      "published": "2026-11-30T05:00:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nvidia’s Huang heads to Washington facing tough questions",
+    "summary": "Nvidia CEO Jensen Huang faces congressional questioning regarding an alleged affair with a Chinese spy and reports of advanced AI chips reaching China. The hearing addresses national security concerns.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+    "published": "2026-11-30T11:00:04+00:00",
+    "event_id": "15840498dcf0",
+    "sources": [
+     {
+      "title": "Nvidia’s Huang heads to Washington facing tough questions",
+      "summary": "Nvidia CEO Jensen Huang faces congressional questioning regarding an alleged affair with a Chinese spy and reports of advanced AI chips reaching China. The hearing addresses national security concerns.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+      "published": "2026-11-30T11:00:04+00:00"
+     },
+     {
+      "title": "黄仁勋周二赴国会受质询 特朗普家族英伟达利益引关注",
+      "summary": "英伟达总裁黄仁勋将在本周接受国会质询，议员关注其与疑似中国间谍的关系及芯片流入中国问题。媒体披露特朗普家族与英伟达有多处财务关联，引发利益冲突讨论。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/黄仁勋周二赴国会受质询-特朗普家族英伟达利益引关注/a-80097958?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-11-30T13:14:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Lame-duck US Congress racing to pass China-related bills before Democrats take control",
+    "summary": "Lame-duck U.S. Congress raced to pass China-related legislation before Democrats took control. Lawmakers returned to Washington facing time constraints for key bills.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3376309/lame-duck-us-congress-racing-pass-china-related-bills-democrats-take-control",
+    "published": "2026-11-30T14:00:11+00:00",
+    "event_id": "99805fe96f1d",
+    "sources": [
+     {
+      "title": "Lame-duck US Congress racing to pass China-related bills before Democrats take control",
+      "summary": "Lame-duck U.S. Congress raced to pass China-related legislation before Democrats took control. Lawmakers returned to Washington facing time constraints for key bills.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376309/lame-duck-us-congress-racing-pass-china-related-bills-democrats-take-control",
+      "published": "2026-11-30T14:00:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "特朗普对华立场软化引发两党议员不满",
+    "summary": "特朗普对华立场软化引发两党议员反感，民主党指其优先考虑企业利润胜过国家安全。共和党人也可能对其对华政策发起挑战。",
+    "lang": "zh",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/?utm_source=RSS",
+    "published": "2026-11-30T02:31:56+00:00",
+    "event_id": "54436a411abd",
+    "sources": [
+     {
+      "title": "特朗普对华立场软化引发两党议员不满",
+      "summary": "特朗普对华立场软化引发两党议员反感，民主党指其优先考虑企业利润胜过国家安全。共和党人也可能对其对华政策发起挑战。",
+      "lang": "zh",
+      "source": "纽约时报中文网",
+      "url": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/?utm_source=RSS",
+      "published": "2026-11-30T02:31:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Kim Jong Un to visit China, says state media",
+    "summary": "North Korea's Kim Jong Un will visit China, marking his second meeting with President Xi Jinping this year. The visit follows Xi's June trip to Pyongyang.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-30T09:53:36+00:00",
+    "event_id": "8a4c94fa0a9e",
+    "sources": [
+     {
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "North Korea's Kim Jong Un will visit China, marking his second meeting with President Xi Jinping this year. The visit follows Xi's June trip to Pyongyang.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T09:53:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Duterte pleads not guilty at start of ICC trial",
+    "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty at the start of his International Criminal Court trial. He faces murder conspiracy charges related to his drug war crackdown.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/11/30/duterte-pleads-not-guilty-at-start-of-blockbuster-icc-trial_6792106_4.html",
+    "published": "2026-11-30T14:58:58+00:00",
+    "event_id": "7141a0c0150a",
+    "sources": [
+     {
+      "title": "Duterte pleads not guilty at start of ICC trial",
+      "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty at the start of his International Criminal Court trial. He faces murder conspiracy charges related to his drug war crackdown.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/11/30/duterte-pleads-not-guilty-at-start-of-blockbuster-icc-trial_6792106_4.html",
+      "published": "2026-11-30T14:58:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israel da luz verde a un primer despliegue en Gaza de una fuerza multinacional",
+    "summary": "Israel autorizó el despliegue inicial de una fuerza multinacional en Gaza para el desarme de Hamás. No se conocen aún la fecha de inicio, número de militares ni países participantes.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-11-30/israel-da-luz-verde-a-un-primer-despliegue-en-gaza-de-una-fuerza-multinacional.html",
+    "published": "2026-11-30T15:09:10+00:00",
+    "event_id": "de21fdad95ad",
+    "sources": [
+     {
+      "title": "Israel da luz verde a un primer despliegue en Gaza de una fuerza multinacional",
+      "summary": "Israel autorizó el despliegue inicial de una fuerza multinacional en Gaza para el desarme de Hamás. No se conocen aún la fecha de inicio, número de militares ni países participantes.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-11-30/israel-da-luz-verde-a-un-primer-despliegue-en-gaza-de-una-fuerza-multinacional.html",
+      "published": "2026-11-30T15:09:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Modi revives bill to dramatically redraw India's political map",
+    "summary": "India's government introduced a revised bill to increase parliamentary seats and redraw electoral boundaries. The proposal aims to reshape the country's political representation.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-30T10:07:27+00:00",
+    "event_id": "09db298455c9",
+    "sources": [
+     {
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "summary": "India's government introduced a revised bill to increase parliamentary seats and redraw electoral boundaries. The proposal aims to reshape the country's political representation.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:07:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
+    "summary": "台湾核电公投以高票通过，同意票创历次纪录，民调显示包括部分民进党支持者在内的民众支持重启核能。这一结果可能影响2028年总统大选的能源政策。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-30T09:48:00+00:00",
+    "event_id": "839143de2995",
+    "sources": [
+     {
+      "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
+      "summary": "台湾核电公投以高票通过，同意票创历次纪录，民调显示包括部分民进党支持者在内的民众支持重启核能。这一结果可能影响2028年总统大选的能源政策。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T09:48:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+    "summary": "Spain's right-wing People's Party seeks to form a coalition with the anti-immigration Vox party after Socialist leader Sánchez resigned following election losses. The coalition could command a parliamentary majority.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-30T15:46:43+00:00",
+    "event_id": "49d953b6158b",
+    "sources": [
+     {
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "summary": "Spain's right-wing People's Party seeks to form a coalition with the anti-immigration Vox party after Socialist leader Sánchez resigned following election losses. The coalition could command a parliamentary majority.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:46:43+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+    "previous_date": "2026-11-29",
+    "previous_event_id": "49d953b6158b"
+   },
+   {
+    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+    "summary": "A French court rejected former President Nicolas Sarkozy's appeal in a Libya campaign financing case. He was convicted of attempting to secure election funding from Libya.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-30T15:42:06+00:00",
+    "event_id": "4eb0db90b59e",
+    "sources": [
+     {
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "summary": "A French court rejected former President Nicolas Sarkozy's appeal in a Libya campaign financing case. He was convicted of attempting to secure election funding from Libya.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:42:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Swedish MPs elect incumbent conservative Ulf Kristersson as PM",
+    "summary": "Swedish parliamentarians reelected conservative Ulf Kristersson as prime minister after center-left parties failed to form a government. Deep divisions prevented the opposition from reaching agreement.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/11/30/swedish-mps-elect-incumbent-ulf-kristersson-as-new-pm_6792110_4.html",
+    "published": "2026-11-30T16:08:07+00:00",
+    "event_id": "e50b2542ce56",
+    "sources": [
+     {
+      "title": "Swedish MPs elect incumbent conservative Ulf Kristersson as PM",
+      "summary": "Swedish parliamentarians reelected conservative Ulf Kristersson as prime minister after center-left parties failed to form a government. Deep divisions prevented the opposition from reaching agreement.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/11/30/swedish-mps-elect-incumbent-ulf-kristersson-as-new-pm_6792110_4.html",
+      "published": "2026-11-30T16:08:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+    "summary": "Dragan J. Vucicevic, owner of pro-government media outlet Informer TV in Serbia, was arrested. The arrest raises questions about Serbia's accountability for state-aligned media.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-11-29T19:14:00+00:00",
+    "event_id": "e9fdf73475e1",
+    "sources": [
+     {
+      "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+      "summary": "Dragan J. Vucicevic, owner of pro-government media outlet Informer TV in Serbia, was arrested. The arrest raises questions about Serbia's accountability for state-aligned media.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-11-29T19:14:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "French MEP Rima Hassan found guilty of glorifying terrorism, handed six-month suspended sentence",
+    "summary": "French MEP Rima Hassan was convicted of glorifying terrorism and received a six-month suspended sentence. The radical-left lawmaker had posted a quote from a 1972 Tel Aviv airport attack survivor.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/france/article/2026/11/30/french-mep-rima-hassan-found-guilty-of-glorifying-terrorism-handed-six-month-suspended-sentence_6791942_7.html",
+    "published": "2026-11-30T10:22:30+00:00",
+    "event_id": "7011d6dd5714",
+    "sources": [
+     {
+      "title": "French MEP Rima Hassan found guilty of glorifying terrorism, handed six-month suspended sentence",
+      "summary": "French MEP Rima Hassan was convicted of glorifying terrorism and received a six-month suspended sentence. The radical-left lawmaker had posted a quote from a 1972 Tel Aviv airport attack survivor.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/france/article/2026/11/30/french-mep-rima-hassan-found-guilty-of-glorifying-terrorism-handed-six-month-suspended-sentence_6791942_7.html",
+      "published": "2026-11-30T10:22:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國將斥資 2.33 億英鎊延壽梅林 Mk2 直升機，維持航艦反潛與預警戰力",
+    "summary": "英国国防部计划投资2.33亿英镑延壽梅林Mk2直升机，以维持皇家海军的反潜与预警能力。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/11/30/royal-navy-plans-to-spent-233-million-gbp-for-merlin-mk2s-osdep/",
+    "published": "2026-11-30T09:51:32+00:00",
+    "event_id": "9c58e770557b",
+    "sources": [
+     {
+      "title": "英國將斥資 2.33 億英鎊延壽梅林 Mk2 直升機，維持航艦反潛與預警戰力",
+      "summary": "英国国防部计划投资2.33亿英镑延壽梅林Mk2直升机，以维持皇家海军的反潜与预警能力。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/11/30/royal-navy-plans-to-spent-233-million-gbp-for-merlin-mk2s-osdep/",
+      "published": "2026-11-30T09:51:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
+    "summary": "资安公司OpenSec揭露Linux核心重大漏洞NFS2Root，近12年Linux版本均受影响。攻击者可通过该漏洞在无需认证的情况下获得系统最高root权限。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/180900",
+    "published": "2026-11-30T04:11:25+00:00",
+    "event_id": "f406287fa3fd",
+    "sources": [
+     {
+      "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
+      "summary": "资安公司OpenSec揭露Linux核心重大漏洞NFS2Root，近12年Linux版本均受影响。攻击者可通过该漏洞在无需认证的情况下获得系统最高root权限。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/180900",
+      "published": "2026-11-30T04:11:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國金融監理沙盒試驗AI代理直接付款，銀行負責控管支出上限",
+    "summary": "英国金融监理局的Supercharged Sandbox计划取得成果，金科公司TrueLayer的AI代理首次通过银行账户直接付款完成交易。银行可执行用户设定的支出限制。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/180901",
+    "published": "2026-11-30T07:11:36+00:00",
+    "event_id": "93a82a3a1bc7",
+    "sources": [
+     {
+      "title": "英國金融監理沙盒試驗AI代理直接付款，銀行負責控管支出上限",
+      "summary": "英国金融监理局的Supercharged Sandbox计划取得成果，金科公司TrueLayer的AI代理首次通过银行账户直接付款完成交易。银行可执行用户设定的支出限制。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/180901",
+      "published": "2026-11-30T07:11:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "summary": "Zurich-based startup Enact Intelligence closed a $30 million pre-seed funding round backed by AI pioneers including Yann LeCun. The investment supports physical AI development.",
+    "lang": "en",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "published": "2026-11-30T13:00:00+00:00",
+    "event_id": "08654c12bf15",
+    "sources": [
+     {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence closed a $30 million pre-seed funding round backed by AI pioneers including Yann LeCun. The investment supports physical AI development.",
+      "lang": "en",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "published": "2026-11-30T13:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "summary": "Anthropic delayed pretraining its next AI model by six weeks as CEO Dario Amodei called for laws to slow frontier development. Critics question the company's lobbying intentions.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "published": "2026-11-30T15:59:45+00:00",
+    "event_id": "f835f19ea21a",
+    "sources": [
+     {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic delayed pretraining its next AI model by six weeks as CEO Dario Amodei called for laws to slow frontier development. Critics question the company's lobbying intentions.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published": "2026-11-30T15:59:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google backtracks on controversial AI training policy",
+    "summary": "Google reversed its controversial AI training policy following criticism from consumer advocates and investigations. The decision addresses concerns about data usage practices.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "published": "2026-11-30T16:44:41+00:00",
+    "event_id": "92f5c5934749",
+    "sources": [
+     {
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "Google reversed its controversial AI training policy following criticism from consumer advocates and investigations. The decision addresses concerns about data usage practices.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "published": "2026-11-30T16:44:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "summary": "Apple announced commercial partnerships with news publishers to expand Siri's AI responses. The licensing deals follow similar agreements by Meta, Anthropic, and OpenAI.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "published": "2026-11-30T15:15:41+00:00",
+    "event_id": "82110fbe1c34",
+    "sources": [
+     {
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "summary": "Apple announced commercial partnerships with news publishers to expand Siri's AI responses. The licensing deals follow similar agreements by Meta, Anthropic, and OpenAI.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "published": "2026-11-30T15:15:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "summary": "Nvidia tightened chip export controls by hiring new staff and implementing tracking requirements. The company aims to combat smuggling and diversion of its products.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "published": "2026-11-30T16:15:45+00:00",
+    "event_id": "bed6adc593b1",
+    "sources": [
+     {
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "Nvidia tightened chip export controls by hiring new staff and implementing tracking requirements. The company aims to combat smuggling and diversion of its products.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "published": "2026-11-30T16:15:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "summary": "OpenAI accused Apple of attempting to crush its hardware ambitions as the former partners prepare to compete. The companies are trading accusations over business strategies.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+    "published": "2026-11-30T14:40:03+00:00",
+    "event_id": "5abb7c783700",
+    "sources": [
+     {
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "OpenAI accused Apple of attempting to crush its hardware ambitions as the former partners prepare to compete. The companies are trading accusations over business strategies.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "published": "2026-11-30T14:40:03+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-11-29",
+    "previous_event_id": "5abb7c783700"
+   }
+  ]
+ }
+}
