@@ -1,0 +1,813 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T00:11:14.378472+00:00",
+ "mode": "full",
+ "cost_usd": 0.043,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0191
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": null,
+  "articles": 36,
+  "uncompared_articles": 0,
+  "events": 32,
+  "cost_usd": 0.0124
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "politica|asia": [
+   {
+    "title": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
+    "summary": "Eisenkot alcanza acuerdo con el partido de Bennett para formar gobierno minoritario en Israel, contando con apoyo de formaciones ultraortodoxa y árabe para desplazar a Netanyahu del poder.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+    "published": "2026-12-01T19:38:38+00:00",
+    "event_id": "46f434f88066",
+    "sources": [
+     {
+      "title": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
+      "summary": "Eisenkot alcanza acuerdo con el partido de Bennett para formar gobierno minoritario en Israel, contando con apoyo de formaciones ultraortodoxa y árabe para desplazar a Netanyahu del poder.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+      "published": "2026-12-01T19:38:38+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "summary": "Chinese President Xi vowed firm support to Kim Jong Un during the North Korean leader's state visit, marking their second meeting this year.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-01T12:57:05+00:00",
+    "event_id": "8a4c94fa0a9e",
+    "sources": [
+     {
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+      "summary": "Chinese President Xi vowed firm support to Kim Jong Un during the North Korean leader's state visit, marking their second meeting this year.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T12:57:05+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "summary": "The UN human rights office alleged Israel and Hezbollah may have committed war crimes in the Lebanon conflict; Israel rejected the report as biased.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-01T17:47:29+00:00",
+    "event_id": "44d068d4ddaa",
+    "sources": [
+     {
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "The UN human rights office alleged Israel and Hezbollah may have committed war crimes in the Lebanon conflict; Israel rejected the report as biased.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T17:47:29+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+    "summary": "Saudi Arabia and Qatar signed a defence pact for joint coordination amid heightened regional tensions related to ongoing conflicts.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+    "published": "2026-12-02T00:00:00+00:00",
+    "event_id": "5f8d8b2b9c6d",
+    "sources": [
+     {
+      "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+      "summary": "Saudi Arabia and Qatar signed a defence pact for joint coordination amid heightened regional tensions related to ongoing conflicts.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+      "published": "2026-12-02T00:00:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+    "summary": "China ha probado un arma en órbita que genera alarma en Estados Unidos, según reportes de Reuters sobre actividades militares espaciales.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
+    "published": "2026-12-01T23:17:55+00:00",
+    "event_id": "8cfd564e06ae",
+    "sources": [
+     {
+      "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+      "summary": "China ha probado un arma en órbita que genera alarma en Estados Unidos, según reportes de Reuters sobre actividades militares espaciales.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
+      "published": "2026-12-01T23:17:55+00:00"
+     },
+     {
+      "title": "路透：中國10月測試新型太空武器 能攻擊其他衛星",
+      "summary": "路透社报道中国近周测试新型太空武器，能攻击卫星，引起美国政府警觉，加剧太空军事竞争。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612020006.aspx",
+      "published": "2026-12-01T18:47:27+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+    "summary": "China restringe las exportaciones de robots avanzados, limitando la disponibilidad global de tecnología robótica desarrollada por empresas chinas.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+    "published": "2026-12-01T22:13:45+00:00",
+    "event_id": "2545f1e96a23",
+    "sources": [
+     {
+      "title": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+      "summary": "China restringe las exportaciones de robots avanzados, limitando la disponibilidad global de tecnología robótica desarrollada por empresas chinas.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+      "published": "2026-12-01T22:13:45+00:00"
+     },
+     {
+      "title": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
+      "summary": "中国无预警管制腿式机器人出口，12月29日起实施，由于中企全球市占率达九成，此举冲击全球供应链，台湾机器人企业集团迎转单机会。",
+      "lang": "zh",
+      "source": "經濟日報 台灣",
+      "url": "https://money.udn.com/money/story/5612/9914206",
+      "published": "2026-12-01T19:33:54+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+    "summary": "La inteligencia artificial impulsa las exportaciones surcoreanas; en noviembre, los chips semiconductores superaron otros productos en volumen exportado.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+    "published": "2026-12-01T21:32:20+00:00",
+    "event_id": "229fbc3f9bba",
+    "sources": [
+     {
+      "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+      "summary": "La inteligencia artificial impulsa las exportaciones surcoreanas; en noviembre, los chips semiconductores superaron otros productos en volumen exportado.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+      "published": "2026-12-01T21:32:20+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "South Korea Inflation Still Sticky Even as BOK Stays Hawkish",
+    "summary": "South Korea's inflation remained elevated in November, complicating efforts to control persistent price pressures despite the central bank's hawkish stance.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias",
+    "published": "2026-12-01T23:00:00+00:00",
+    "event_id": "51cb18872ea5",
+    "sources": [
+     {
+      "title": "South Korea Inflation Still Sticky Even as BOK Stays Hawkish",
+      "summary": "South Korea's inflation remained elevated in November, complicating efforts to control persistent price pressures despite the central bank's hawkish stance.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias",
+      "published": "2026-12-01T23:00:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China Rejects US Business-Risk Warning, Says Curbs Hurt Firms",
+    "summary": "China rejected a US advisory warning companies about business risks, accusing Washington of damaging its reputation as an investment destination.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
+    "published": "2026-12-01T14:36:10+00:00",
+    "event_id": "2b2590816749",
+    "sources": [
+     {
+      "title": "China Rejects US Business-Risk Warning, Says Curbs Hurt Firms",
+      "summary": "China rejected a US advisory warning companies about business risks, accusing Washington of damaging its reputation as an investment destination.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
+      "published": "2026-12-01T14:36:10+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Yen Falls to Weakest Since July, Reviving Intervention Risk",
+    "summary": "The yen weakened past 160 per dollar, the lowest since July, raising concerns about potential Japanese intervention to support the currency.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
+    "published": "2026-12-01T16:55:23+00:00",
+    "event_id": "88b869464be3",
+    "sources": [
+     {
+      "title": "Yen Falls to Weakest Since July, Reviving Intervention Risk",
+      "summary": "The yen weakened past 160 per dollar, the lowest since July, raising concerns about potential Japanese intervention to support the currency.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
+      "published": "2026-12-01T16:55:23+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
+    "summary": "Científicos calculan que una explosión nuclear en órbita desactivaría el 98% de los satélites en una semana, ante crecientes tensiones geopolíticas espaciales.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
+    "published": "2026-12-01T19:30:23+00:00",
+    "event_id": "bcf69291fa49",
+    "sources": [
+     {
+      "title": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
+      "summary": "Científicos calculan que una explosión nuclear en órbita desactivaría el 98% de los satélites en una semana, ante crecientes tensiones geopolíticas espaciales.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
+      "published": "2026-12-01T19:30:23+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "summary": "Nvidia CEO Jensen Huang told Congress he does not believe he provided sensitive information to an alleged Chinese spy during a congressional hearing.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-01T21:10:26+00:00",
+    "event_id": "5a6d3676b4c6",
+    "sources": [
+     {
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "Nvidia CEO Jensen Huang told Congress he does not believe he provided sensitive information to an alleged Chinese spy during a congressional hearing.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T21:10:26+00:00"
+     },
+     {
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "summary": "Nvidia CEO Jensen Huang faced chaotic scenes on Capitol Hill as reporters swarmed him, beginning a blockbuster week of congressional testimonies.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "published": "2026-12-01T22:53:54+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canadian government detects suspected AI-assisted cyberattack",
+    "summary": "The Canadian government detected suspected AI-assisted cyberattacks targeting its networks, warning that some public websites and services were affected.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "published": "2026-12-01T06:21:51+00:00",
+    "event_id": "36887d770b95",
+    "sources": [
+     {
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "summary": "The Canadian government detected suspected AI-assisted cyberattacks targeting its networks, warning that some public websites and services were affected.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "published": "2026-12-01T06:21:51+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "CellGemma predicts cell responses to accelerate cancer research using advanced machine learning models.",
+    "lang": "en",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "published": "2026-12-01T17:01:46+00:00",
+    "event_id": "5568840391b0",
+    "sources": [
+     {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma predicts cell responses to accelerate cancer research using advanced machine learning models.",
+      "lang": "en",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published": "2026-12-01T17:01:46+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "summary": "Google plans to transform Search into a 'personal knowledge agent' that understands user interests and takes autonomous actions, according to Business Insider.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "published": "2026-12-01T20:45:10+00:00",
+    "event_id": "9504de5d2f51",
+    "sources": [
+     {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "summary": "Google plans to transform Search into a 'personal knowledge agent' that understands user interests and takes autonomous actions, according to Business Insider.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "published": "2026-12-01T20:45:10+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "summary": "OpenAI and AWS expanded their partnership to help enterprises strengthen cybersecurity defenses and implement AI solutions in production environments.",
+    "lang": "en",
+    "source": "OpenAI News",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published": "2026-12-01T16:30:00+00:00",
+    "event_id": "574d73863e27",
+    "sources": [
+     {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS expanded their partnership to help enterprises strengthen cybersecurity defenses and implement AI solutions in production environments.",
+      "lang": "en",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "summary": "Google is rolling out a new setting allowing users to opt out of AI training while retaining their search history, addressing privacy concerns.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "published": "2026-12-01T22:15:33+00:00",
+    "event_id": "ec929b597656",
+    "sources": [
+     {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "summary": "Google is rolling out a new setting allowing users to opt out of AI training while retaining their search history, addressing privacy concerns.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "published": "2026-12-01T22:15:33+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Eurozone inflation eases to 3.7% in November",
+    "summary": "Eurozone inflation eased to 3.7% in November but remains well above the ECB's 2% target, limiting rate-cut prospects.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+    "published": "2026-12-01T17:42:31+00:00",
+    "event_id": "c79762b31f46",
+    "sources": [
+     {
+      "title": "Eurozone inflation eases to 3.7% in November",
+      "summary": "Eurozone inflation eased to 3.7% in November but remains well above the ECB's 2% target, limiting rate-cut prospects.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+      "published": "2026-12-01T17:42:31+00:00"
+     },
+     {
+      "title": "Dip in inflation unlikely to deter ECB’s December rate rise",
+      "summary": "Falling energy prices contributed to November's 0.6% month-on-month inflation decline, but the ECB is expected to raise rates in December regardless.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+      "published": "2026-12-01T12:22:40+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+    "summary": "France threatens to oppose a 'Made in Europe' deal that includes Japan and South Korea, arguing the initiative loses meaning if non-European nations participate.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
+    "published": "2026-12-01T10:43:49+00:00",
+    "event_id": "fbb6715047fb",
+    "sources": [
+     {
+      "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+      "summary": "France threatens to oppose a 'Made in Europe' deal that includes Japan and South Korea, arguing the initiative loses meaning if non-European nations participate.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
+      "published": "2026-12-01T10:43:49+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Lagarde set to be named World Economic Forum chair",
+    "summary": "European Central Bank President Lagarde will be named World Economic Forum chair, ending leadership uncertainty at the organization behind the elite annual conference.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
+    "published": "2026-12-01T10:35:30+00:00",
+    "event_id": "914dfadc64a4",
+    "sources": [
+     {
+      "title": "Lagarde set to be named World Economic Forum chair",
+      "summary": "European Central Bank President Lagarde will be named World Economic Forum chair, ending leadership uncertainty at the organization behind the elite annual conference.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
+      "published": "2026-12-01T10:35:30+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+    "summary": "Spain's conservative election winner pledged to govern but not cling to power at all costs, facing difficulties forming a majority without anti-immigration Vox support.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-01T15:36:57+00:00",
+    "event_id": "09cd53a2809d",
+    "sources": [
+     {
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "summary": "Spain's conservative election winner pledged to govern but not cling to power at all costs, facing difficulties forming a majority without anti-immigration Vox support.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T15:36:57+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump says Turkey agreed to get rid of Russian S-400 defences so it can buy F-35s",
+    "summary": "President Trump said Turkey agreed to remove Russian S-400 defence systems to allow the US to legally sell F-35 fighter jets to Ankara.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s",
+    "published": "2026-12-01T23:55:31+00:00",
+    "event_id": "8eb4ea9fd40d",
+    "sources": [
+     {
+      "title": "Trump says Turkey agreed to get rid of Russian S-400 defences so it can buy F-35s",
+      "summary": "President Trump said Turkey agreed to remove Russian S-400 defence systems to allow the US to legally sell F-35 fighter jets to Ankara.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s",
+      "published": "2026-12-01T23:55:31+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Europe moves closer to shutting its border with Russia",
+    "summary": "Europe has shut approximately 60% of crossing points with Russia and Belarus as authorities respond to Moscow's sabotage attacks on infrastructure.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/02/world/politics/europe-shutting-border-russia/",
+    "published": "2026-12-01T22:21:00+00:00",
+    "event_id": "f6ac14a29e94",
+    "sources": [
+     {
+      "title": "Europe moves closer to shutting its border with Russia",
+      "summary": "Europe has shut approximately 60% of crossing points with Russia and Belarus as authorities respond to Moscow's sabotage attacks on infrastructure.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/world/politics/europe-shutting-border-russia/",
+      "published": "2026-12-01T22:21:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "俄攻擊基輔波及英國大使官邸 首相：支持烏克蘭決心不變",
+    "summary": "俄罗斯用无人机和导弹攻击乌克兰基辅，英国大使官邸被击中，英首相强调英国支持乌克兰决心不动摇。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612010360.aspx",
+    "published": "2026-12-01T15:41:09+00:00",
+    "event_id": "5a199cfc324a",
+    "sources": [
+     {
+      "title": "俄攻擊基輔波及英國大使官邸 首相：支持烏克蘭決心不變",
+      "summary": "俄罗斯用无人机和导弹攻击乌克兰基辅，英国大使官邸被击中，英首相强调英国支持乌克兰决心不动摇。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612010360.aspx",
+      "published": "2026-12-01T15:41:09+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Warren Buffett dies at 96",
+    "summary": "Warren Buffett, legendary Berkshire Hathaway chief and investor, died at 96, marking the end of an era for the conglomerate.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+    "published": "2026-12-01T23:20:23+00:00",
+    "event_id": "b3dd507e0d03",
+    "sources": [
+     {
+      "title": "Warren Buffett dies at 96",
+      "summary": "Warren Buffett, legendary Berkshire Hathaway chief and investor, died at 96, marking the end of an era for the conglomerate.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "published": "2026-12-01T23:20:23+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
+    "summary": "US job openings rose to their highest level since 2024 in October while layoffs fell, signaling stronger worker demand entering the fourth quarter.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
+    "published": "2026-12-01T15:02:16+00:00",
+    "event_id": "537595b32a6a",
+    "sources": [
+     {
+      "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
+      "summary": "US job openings rose to their highest level since 2024 in October while layoffs fell, signaling stronger worker demand entering the fourth quarter.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
+      "published": "2026-12-01T15:02:16+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Peru Inflation Surges to Three-Year High, Tops All Forecasts",
+    "summary": "Peruvian inflation surged to its fastest pace since 2023 as rising food and transport costs exceed central bank forecasts and complicate policy efforts.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/peru-inflation-surges-to-three-year-high-topping-all-forecasts",
+    "published": "2026-12-01T14:01:13+00:00",
+    "event_id": "7619d8e359ed",
+    "sources": [
+     {
+      "title": "Peru Inflation Surges to Three-Year High, Tops All Forecasts",
+      "summary": "Peruvian inflation surged to its fastest pace since 2023 as rising food and transport costs exceed central bank forecasts and complicate policy efforts.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/peru-inflation-surges-to-three-year-high-topping-all-forecasts",
+      "published": "2026-12-01T14:01:13+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments",
+    "summary": "The Federal Reserve Board finalized a rule allowing US banks and credit unions to use intermediaries for transfers through the FedNow instant payments service.",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "published": "2026-12-01T21:00:00+00:00",
+    "event_id": "cbcaa1ffd117",
+    "sources": [
+     {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments",
+      "summary": "The Federal Reserve Board finalized a rule allowing US banks and credit unions to use intermediaries for transfers through the FedNow instant payments service.",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published": "2026-12-01T21:00:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Lula’s Finance Chief Seeks Business Truce, Vows Fiscal Rigor",
+    "summary": "Brazil's incoming finance chief pledged fiscal rigor and spending restraint while calling for closer government-business cooperation to stabilize public debt.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge",
+    "published": "2026-12-01T17:57:00+00:00",
+    "event_id": "0e727e2752c7",
+    "sources": [
+     {
+      "title": "Lula’s Finance Chief Seeks Business Truce, Vows Fiscal Rigor",
+      "summary": "Brazil's incoming finance chief pledged fiscal rigor and spending restraint while calling for closer government-business cooperation to stabilize public debt.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge",
+      "published": "2026-12-01T17:57:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+    "summary": "El Salvador began a mass trial of over 560 alleged gang members, many held in prison for years without formal charges or presented evidence.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-01T22:32:29+00:00",
+    "event_id": "2b2b015f4d60",
+    "sources": [
+     {
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "summary": "El Salvador began a mass trial of over 560 alleged gang members, many held in prison for years without formal charges or presented evidence.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T22:32:29+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "舒默擊敗黨內左派挑戰者 連任美參院民主黨領袖",
+    "summary": "美国参议员舒默成功连任民主党参议院领袖，击败左派挑战者范霍伦，民主党准备对抗特朗普新政府。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612020004.aspx",
+    "published": "2026-12-01T17:25:22+00:00",
+    "event_id": "25175974e341",
+    "sources": [
+     {
+      "title": "舒默擊敗黨內左派挑戰者 連任美參院民主黨領袖",
+      "summary": "美国参议员舒默成功连任民主党参议院领袖，击败左派挑战者范霍伦，民主党准备对抗特朗普新政府。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612020004.aspx",
+      "published": "2026-12-01T17:25:22+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "German company sets its sights on super heavy rocket after historic launch",
+    "summary": "German aerospace company Isar aims to develop a Super Heavy rocket following its historic launch, requiring European VC firms to remove funding constraints.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+    "published": "2026-12-01T21:21:33+00:00",
+    "event_id": "49ff27b28095",
+    "sources": [
+     {
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "summary": "German aerospace company Isar aims to develop a Super Heavy rocket following its historic launch, requiring European VC firms to remove funding constraints.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "published": "2026-12-01T21:21:33+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
