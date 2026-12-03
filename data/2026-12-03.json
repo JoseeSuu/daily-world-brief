@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T05:29:19.355237+00:00",
+ "mode": "full",
+ "cost_usd": 0.0532,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0205
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-02",
+  "articles": 38,
+  "uncompared_articles": 0,
+  "events": 35,
+  "cost_usd": 0.0193
+ },
+ "market": null,
+ "failed_sources": [
+  "纽约时报中文网",
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Japan Official Vows to Maintain Coordination With US on Yen",
+    "summary": "Japan's government spokesman pledges continued coordination with US on currency issues after yen breaches 160 level. Policy commitment aims to manage exchange rate stability.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks",
+    "published": "2026-12-03T00:39:15+00:00",
+    "event_id": "88b869464be3",
+    "sources": [
+     {
+      "title": "Japan Official Vows to Maintain Coordination With US on Yen",
+      "summary": "Japan's government spokesman pledges continued coordination with US on currency issues after yen breaches 160 level. Policy commitment aims to manage exchange rate stability.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks",
+      "published": "2026-12-03T00:39:15+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Japan Official Vows to Maintain Coordination With US on Yen",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "88b869464be3"
+   },
+   {
+    "title": "UAE, Saudi Arabia Invest Billions in Mega Projects Despite Iran War Risks",
+    "summary": "UAE and Saudi Arabia invest billions in mega projects including Dubai airport and Abu Dhabi theme park despite Iran war risks. Governments prioritize economic development over defensive retrenchment.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/features/2026-12-02/uae-saudi-arabia-invest-billions-in-mega-projects-despite-iran-war-risks",
+    "published": "2026-12-02T22:00:10+00:00",
+    "event_id": "dfa8d027c5e0",
+    "sources": [
+     {
+      "title": "UAE, Saudi Arabia Invest Billions in Mega Projects Despite Iran War Risks",
+      "summary": "UAE and Saudi Arabia invest billions in mega projects including Dubai airport and Abu Dhabi theme park despite Iran war risks. Governments prioritize economic development over defensive retrenchment.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/features/2026-12-02/uae-saudi-arabia-invest-billions-in-mega-projects-despite-iran-war-risks",
+      "published": "2026-12-02T22:00:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Vietnam races to secure US trade deal",
+    "summary": "Vietnam races to secure US trade deal while facing tariff threats and serving as vital production hub. Southeast Asian country seeks stability amid manufacturing shifts from China.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
+    "published": "2026-12-03T03:26:18+00:00",
+    "event_id": "85dd6e80c97e",
+    "sources": [
+     {
+      "title": "Vietnam races to secure US trade deal",
+      "summary": "Vietnam races to secure US trade deal while facing tariff threats and serving as vital production hub. Southeast Asian country seeks stability amid manufacturing shifts from China.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
+      "published": "2026-12-03T03:26:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China hits back at US over business ‘risk’ warning",
+    "summary": "China responds to US warnings about business risks amid tensions over rare earths and export controls. Superpower dispute escalates as nations compete for strategic resources.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
+    "published": "2026-12-02T05:57:52+00:00",
+    "event_id": "2b2590816749",
+    "sources": [
+     {
+      "title": "China hits back at US over business ‘risk’ warning",
+      "summary": "China responds to US warnings about business risks amid tensions over rare earths and export controls. Superpower dispute escalates as nations compete for strategic resources.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
+      "published": "2026-12-02T05:57:52+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "2b2590816749"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
+    "summary": "Japan's Rapidus postpones mass production of high-end AI chips. Delay impacts Japan's semiconductor strategy and domestic chip manufacturing timeline.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
+    "published": null,
+    "event_id": "0887af249ad8",
+    "sources": [
+     {
+      "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
+      "summary": "Japan's Rapidus postpones mass production of high-end AI chips. Delay impacts Japan's semiconductor strategy and domestic chip manufacturing timeline.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
+    "summary": "China transmitió datos a 125 GB por segundo mediante láser en prueba espacial. Avance representa progreso en comunicaciones satelitales más allá de observación terrestre.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
+    "published": "2026-12-02T20:30:21+00:00",
+    "event_id": "f34d0b5a686c",
+    "sources": [
+     {
+      "title": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
+      "summary": "China transmitió datos a 125 GB por segundo mediante láser en prueba espacial. Avance representa progreso en comunicaciones satelitales más allá de observación terrestre.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
+      "published": "2026-12-02T20:30:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+    "summary": "电子代工厂鸿海遭遇数据外泄，黑客声称窃取55GB敏感资料并索要1500万美元赎金。公司已于股市公开资讯观测站发布重大讯息。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/180986",
+    "published": "2026-12-03T11:12:54+00:00",
+    "event_id": "dce0c499b3de",
+    "sources": [
+     {
+      "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+      "summary": "电子代工厂鸿海遭遇数据外泄，黑客声称窃取55GB敏感资料并索要1500万美元赎金。公司已于股市公开资讯观测站发布重大讯息。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/180986",
+      "published": "2026-12-03T11:12:54+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Here's what we know about China's recent test of a space weapon",
+    "summary": "China tested space weapon several hundred miles above Earth in late October. Military capability reflects growing orbital warfare concerns.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+    "published": "2026-12-03T00:54:35+00:00",
+    "event_id": "8cfd564e06ae",
+    "sources": [
+     {
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "summary": "China tested space weapon several hundred miles above Earth in late October. Military capability reflects growing orbital warfare concerns.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "published": "2026-12-03T00:54:35+00:00"
+     },
+     {
+      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+      "summary": "美国国防部称中国测试新型太空武器，可用飞弹击中卫星。动能武器系统反映中国军事太空能力发展。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T07:11:23+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "8cfd564e06ae"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "ECB publishes new digital euro progress report",
+    "summary": "ECB publishes new digital euro progress report. Update reflects ongoing development of Europe's digital currency initiative.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+    "published": "2026-12-02T09:00:00+00:00",
+    "event_id": "c4b83845f5f4",
+    "sources": [
+     {
+      "title": "ECB publishes new digital euro progress report",
+      "summary": "ECB publishes new digital euro progress report. Update reflects ongoing development of Europe's digital currency initiative.",
+      "lang": "en",
+      "source": "BCE (notas de prensa)",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "published": "2026-12-02T09:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "About 70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies, study says",
+    "summary": "About 70% of EVs sold in EU would not qualify for 'Made in Europe' subsidies under current rules. European carmakers call for extended compliance timelines.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+    "published": "2026-12-03T05:00:24+00:00",
+    "event_id": "fbb6715047fb",
+    "sources": [
+     {
+      "title": "About 70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies, study says",
+      "summary": "About 70% of EVs sold in EU would not qualify for 'Made in Europe' subsidies under current rules. European carmakers call for extended compliance timelines.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+      "published": "2026-12-03T05:00:24+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "About 70% of EVs sold in EU would not qualify for 'Made in Europe' subsidies, study says",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "fbb6715047fb"
+   },
+   {
+    "title": "Europa aumenta las compras de gas licuado ruso a un mes de la prohibición total",
+    "summary": "Europa incrementa compras de gas licuado ruso a pesar de prohibición total inminente. Los Veintisiete transfieren más de 10.000 millones al consorcio Yamal LNG, cifra récord desde crisis energética.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html",
+    "published": "2026-12-02T05:00:00+00:00",
+    "event_id": "75b09be6cba9",
+    "sources": [
+     {
+      "title": "Europa aumenta las compras de gas licuado ruso a un mes de la prohibición total",
+      "summary": "Europa incrementa compras de gas licuado ruso a pesar de prohibición total inminente. Los Veintisiete transfieren más de 10.000 millones al consorcio Yamal LNG, cifra récord desde crisis energética.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html",
+      "published": "2026-12-02T05:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Burnham plans 150 cost-of-living ‘micro policies’",
+    "summary": "UK Prime Minister Burnham plans 150 cost-of-living 'micro policies' to address household economic pressures. Government emphasizes practical everyday fixes over major reforms.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
+    "published": "2026-12-02T21:00:01+00:00",
+    "event_id": "524e075683da",
+    "sources": [
+     {
+      "title": "Burnham plans 150 cost-of-living ‘micro policies’",
+      "summary": "UK Prime Minister Burnham plans 150 cost-of-living 'micro policies' to address household economic pressures. Government emphasizes practical everyday fixes over major reforms.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
+      "published": "2026-12-02T21:00:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+    "summary": "German embassy in Kyiv damaged during Russian attacks killing 25 across Ukraine. President Zelensky condemns strikes as deliberate Russian terror campaign.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T00:15:42+00:00",
+    "event_id": "5a199cfc324a",
+    "sources": [
+     {
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "German embassy in Kyiv damaged during Russian attacks killing 25 across Ukraine. President Zelensky condemns strikes as deliberate Russian terror campaign.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:15:42+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "5a199cfc324a"
+   },
+   {
+    "title": "Syria general, Assad adviser extradited to France on war crime charges",
+    "summary": "Syrian general Bassam Hassan, adviser to Assad, extradited to France on war crime charges. Senior military officer detained in Lebanon weeks before extradition.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-02T20:23:00+00:00",
+    "event_id": "b933d4b18bcb",
+    "sources": [
+     {
+      "title": "Syria general, Assad adviser extradited to France on war crime charges",
+      "summary": "Syrian general Bassam Hassan, adviser to Assad, extradited to France on war crime charges. Senior military officer detained in Lebanon weeks before extradition.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-02T20:23:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "summary": "US Secretary of State Rubio warns Ukraine war risks spreading into other countries during NATO summit. Concerns mount about hostile actions extending to NATO territory.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-02T23:41:16+00:00",
+    "event_id": "c62347ff0ec8",
+    "sources": [
+     {
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "US Secretary of State Rubio warns Ukraine war risks spreading into other countries during NATO summit. Concerns mount about hostile actions extending to NATO territory.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T23:41:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "'I am in prison because I never knew when to keep my mouth shut': Evgenia Berkovich, an emblematic figure among Russia's political prisoners",
+    "summary": "Russian poet and theater director Evgenia Berkovich, detained since May 2023, discusses imprisonment for 'justifying terrorism' in letter. Emblematic figure among Russia's political prisoners.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/03/i-am-in-prison-because-i-never-knew-when-to-keep-my-mouth-shut-evgenia-berkovich-an-emblematic-figure-among-russia-s-political-prisoners_6793881_4.html",
+    "published": "2026-12-03T04:29:05+00:00",
+    "event_id": "662ccfaef7ee",
+    "sources": [
+     {
+      "title": "'I am in prison because I never knew when to keep my mouth shut': Evgenia Berkovich, an emblematic figure among Russia's political prisoners",
+      "summary": "Russian poet and theater director Evgenia Berkovich, detained since May 2023, discusses imprisonment for 'justifying terrorism' in letter. Emblematic figure among Russia's political prisoners.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/03/i-am-in-prison-because-i-never-knew-when-to-keep-my-mouth-shut-evgenia-berkovich-an-emblematic-figure-among-russia-s-political-prisoners_6793881_4.html",
+      "published": "2026-12-03T04:29:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
+    "summary": "Trump administration excludes IMF and World Bank chiefs from G20 leaders summit in Florida. Move breaks longstanding diplomatic convention for major economic meetings.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit",
+    "published": "2026-12-03T02:47:59+00:00",
+    "event_id": "18e3bc29dd86",
+    "sources": [
+     {
+      "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
+      "summary": "Trump administration excludes IMF and World Bank chiefs from G20 leaders summit in Florida. Move breaks longstanding diplomatic convention for major economic meetings.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit",
+      "published": "2026-12-03T02:47:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "New Epstein disclosure bill passes Senate, goes to Trump",
+    "summary": "New Epstein disclosure bill passes Senate and heads to Trump for signature. Legislation allows victims, state attorneys general and Congress members to sue Justice Department for file release.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/",
+    "published": "2026-12-03T05:09:00+00:00",
+    "event_id": "7e3e2d17c509",
+    "sources": [
+     {
+      "title": "New Epstein disclosure bill passes Senate, goes to Trump",
+      "summary": "New Epstein disclosure bill passes Senate and heads to Trump for signature. Legislation allows victims, state attorneys general and Congress members to sue Justice Department for file release.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/",
+      "published": "2026-12-03T05:09:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+    "summary": "US Supreme Court hears arguments on constitutional status of bans on assault-style rifles like AR-15s used in mass shootings. Justices divided on Second Amendment interpretation.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-02T23:01:50+00:00",
+    "event_id": "aeca3f27ceb6",
+    "sources": [
+     {
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "summary": "US Supreme Court hears arguments on constitutional status of bans on assault-style rifles like AR-15s used in mass shootings. Justices divided on Second Amendment interpretation.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T23:01:50+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "summary": "US considers new Arctic strategy pressuring Canada, UK and allies to increase security spending in region. Plan aims to strengthen NATO presence in strategically important area.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-02T10:18:44+00:00",
+    "event_id": "2f631b0c9171",
+    "sources": [
+     {
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "summary": "US considers new Arctic strategy pressuring Canada, UK and allies to increase security spending in region. Plan aims to strengthen NATO presence in strategically important area.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T10:18:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+    "summary": "US lawmaker John Moolenaar criticizes Nvidia's top lawyer Tim Teter for testimony characterized as 'alarming cluelessness' on national security. Confrontation reflects Capitol Hill scrutiny of chip exports.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+    "published": "2026-12-03T03:13:30+00:00",
+    "event_id": "5a6d3676b4c6",
+    "sources": [
+     {
+      "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+      "summary": "US lawmaker John Moolenaar criticizes Nvidia's top lawyer Tim Teter for testimony characterized as 'alarming cluelessness' on national security. Confrontation reflects Capitol Hill scrutiny of chip exports.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+      "published": "2026-12-03T03:13:30+00:00"
+     },
+     {
+      "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
+      "summary": "Nvidia's top lawyer Tim Teter contradicted CEO Huang during nine-hour congressional testimony, lawmakers say. Testimony scrutinizes US chip export controls to China.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
+      "published": "2026-12-03T04:54:52+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US lawmaker blasts Nvidia's top lawyer for 'alarming cluelessness'",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "5a6d3676b4c6"
+   },
+   {
+    "title": "駭客疑利用AI代理人工具，竊取近74萬筆信用卡資料",
+    "summary": "黑客疑似利用AI代理人工具窃取近74万笔信用卡资料，外泄总数超400万。资安厂商SOCRadar在曝光服务器发现完整竊取行动目录。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/180991",
+    "published": "2026-12-03T11:12:36+00:00",
+    "event_id": "849fb5a8d41a",
+    "sources": [
+     {
+      "title": "駭客疑利用AI代理人工具，竊取近74萬筆信用卡資料",
+      "summary": "黑客疑似利用AI代理人工具窃取近74万笔信用卡资料，外泄总数超400万。资安厂商SOCRadar在曝光服务器发现完整竊取行动目录。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/180991",
+      "published": "2026-12-03T11:12:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+    "summary": "Nvidia CEO Jensen Huang admits chip smuggling as report details technology harming animals. Disclosure reveals export control violations and environmental concerns.",
+    "lang": "en",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+    "published": "2026-12-02T13:10:00+00:00",
+    "event_id": "b3051b6e7630",
+    "sources": [
+     {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary": "Nvidia CEO Jensen Huang admits chip smuggling as report details technology harming animals. Disclosure reveals export control violations and environmental concerns.",
+      "lang": "en",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "published": "2026-12-02T13:10:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "summary": "Google unveils Gemini 4 Live and Gemini 4 Live Translate with major speed improvements. Voice models receive updated AI capabilities for faster performance.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "published": "2026-12-02T19:21:36+00:00",
+    "event_id": "291160505e8d",
+    "sources": [
+     {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google unveils Gemini 4 Live and Gemini 4 Live Translate with major speed improvements. Voice models receive updated AI capabilities for faster performance.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "published": "2026-12-02T19:21:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+    "summary": "Jeff Dean's AI startup Discovery Loop raises $1.2 billion seed funding. Founder built proprietary infrastructure using agents but withheld product details.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "published": "2026-12-02T21:42:03+00:00",
+    "event_id": "b22a88a47fd8",
+    "sources": [
+     {
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "summary": "Jeff Dean's AI startup Discovery Loop raises $1.2 billion seed funding. Founder built proprietary infrastructure using agents but withheld product details.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "published": "2026-12-02T21:42:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Apple, Google, Microsoft, OpenAI and others support US call for faster post-quantum cryptography adoption. Tech companies endorse NIST standards for future security.",
+    "lang": "en",
+    "source": "OpenAI News",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published": "2026-12-02T08:00:00+00:00",
+    "event_id": "97eeb16efc6f",
+    "sources": [
+     {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Apple, Google, Microsoft, OpenAI and others support US call for faster post-quantum cryptography adoption. Tech companies endorse NIST standards for future security.",
+      "lang": "en",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "summary": "Senator Bernie Sanders declares AI a 'national emergency' and urges Congress to prevent catastrophe. Warning comes as Nvidia CEO faces legislative scrutiny on AI issues.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "published": "2026-12-02T20:46:53+00:00",
+    "event_id": "757b7357537d",
+    "sources": [
+     {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "Senator Bernie Sanders declares AI a 'national emergency' and urges Congress to prevent catastrophe. Warning comes as Nvidia CEO faces legislative scrutiny on AI issues.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "published": "2026-12-02T20:46:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "FirstFT: Tributes pour in for Warren Buffett",
+    "summary": "Tributes pour in for Warren Buffett following his death. Legendary investor's passing marks end of influential era in American business.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
+    "published": "2026-12-02T10:55:49+00:00",
+    "event_id": "b3dd507e0d03",
+    "sources": [
+     {
+      "title": "FirstFT: Tributes pour in for Warren Buffett",
+      "summary": "Tributes pour in for Warren Buffett following his death. Legendary investor's passing marks end of influential era in American business.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
+      "published": "2026-12-02T10:55:49+00:00"
+     },
+     {
+      "title": "Buffett family foundations face $8bn annual giveaway",
+      "summary": "Buffett family foundations face $8 billion annual giveaway mandate from Berkshire Hathaway shares worth $163 billion. Philanthropic commitment reflects investor's legacy.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+      "published": "2026-12-03T05:00:14+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "b3dd507e0d03"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "China holds combat readiness patrols in East China Sea in response to Japan",
+    "summary": "China's military conducts combat readiness patrols in East China Sea in response to Japanese activities. Military exercises reflect escalating tensions between nations.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/",
+    "published": "2026-12-03T03:26:00+00:00",
+    "event_id": "ed53e7511bca",
+    "sources": [
+     {
+      "title": "China holds combat readiness patrols in East China Sea in response to Japan",
+      "summary": "China's military conducts combat readiness patrols in East China Sea in response to Japanese activities. Military exercises reflect escalating tensions between nations.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/",
+      "published": "2026-12-03T03:26:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
+    "summary": "台湾九合一选举中国民党失去六个县市，党主席郑丽文为选举失利道歉。面对党内压力但未提出辞职。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-02T09:47:00+00:00",
+    "event_id": "493908faece2",
+    "sources": [
+     {
+      "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
+      "summary": "台湾九合一选举中国民党失去六个县市，党主席郑丽文为选举失利道歉。面对党内压力但未提出辞职。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T09:47:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+    "summary": "Four people injured in Riyadh when air defenses intercept Houthi missile, with debris hitting tower. Incident includes two Saudis and two Egyptian nationals.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
+    "published": "2026-12-03T04:41:00+00:00",
+    "event_id": "5f8d8b2b9c6d",
+    "sources": [
+     {
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "summary": "Four people injured in Riyadh when air defenses intercept Houthi missile, with debris hitting tower. Incident includes two Saudis and two Egyptian nationals.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
+      "published": "2026-12-03T04:41:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "5f8d8b2b9c6d"
+   },
+   {
+    "title": "North Korea and China pledged closer ties in Kim's first state visit",
+    "summary": "North Korea and China pledged closer ties during Kim Jong Un's first state visit to China. Meeting signals strengthened relationship as Trump pursues diplomatic engagement with North Korea.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-02T05:04:02+00:00",
+    "event_id": "8a4c94fa0a9e",
+    "sources": [
+     {
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "summary": "North Korea and China pledged closer ties during Kim Jong Un's first state visit to China. Meeting signals strengthened relationship as Trump pursues diplomatic engagement with North Korea.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T05:04:02+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-02",
+    "previous_event_id": "8a4c94fa0a9e"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "summary": "Popular deepfake 'nudify' apps remain available in Europe despite new prohibition on AI clothing removal. Enforcement challenges persist for EU regulations.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "published": "2026-12-02T16:53:30+00:00",
+    "event_id": "4c6ba66dbff2",
+    "sources": [
+     {
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "summary": "Popular deepfake 'nudify' apps remain available in Europe despite new prohibition on AI clothing removal. Enforcement challenges persist for EU regulations.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "published": "2026-12-02T16:53:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
+    "summary": "OpenAI宣布ChatGPT Dots在欧洲经济区、英国等市场上线供付费用户使用。常驻代理人功能逐步扩展至新地区。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/180989",
+    "published": "2026-12-03T11:12:57+00:00",
+    "event_id": "5b7d477ef074",
+    "sources": [
+     {
+      "title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
+      "summary": "OpenAI宣布ChatGPT Dots在欧洲经济区、英国等市场上线供付费用户使用。常驻代理人功能逐步扩展至新地区。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/180989",
+      "published": "2026-12-03T11:12:57+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "銀河系地圖新紀元，ESA 發布蓋亞衛星迄今最大數據集",
+    "summary": "欧洲太空总署发布盖亚卫星第四批数据集，提供银河系地图最大规模数据。迄今最全面的太空测绘资料。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/03/gaia-data-release-4-satellite/",
+    "published": "2026-12-03T04:41:23+00:00",
+    "event_id": "1ce943624bb9",
+    "sources": [
+     {
+      "title": "銀河系地圖新紀元，ESA 發布蓋亞衛星迄今最大數據集",
+      "summary": "欧洲太空总署发布盖亚卫星第四批数据集，提供银河系地图最大规模数据。迄今最全面的太空测绘资料。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/03/gaia-data-release-4-satellite/",
+      "published": "2026-12-03T04:41:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
