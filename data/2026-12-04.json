@@ -1,0 +1,873 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T06:15:20.497744+00:00",
+ "mode": "full",
+ "cost_usd": 0.0517,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0192
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-03",
+  "articles": 36,
+  "uncompared_articles": 0,
+  "events": 36,
+  "cost_usd": 0.0196
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "RBI Hikes Rate by 50 bps to 6%, Flags Global Risks",
+    "summary": "India's Reserve Bank hiked its benchmark rate by 50 basis points to 6% to combat elevated inflation during strong economic growth. The decision reflects efforts to manage price pressures.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/rbi-hikes-rate-by-50-bps-to-6-flags-global-risks-video",
+    "published": "2026-12-04T06:09:49+00:00",
+    "event_id": "98830dd54983",
+    "sources": [
+     {
+      "title": "RBI Hikes Rate by 50 bps to 6%, Flags Global Risks",
+      "summary": "India's Reserve Bank hiked its benchmark rate by 50 basis points to 6% to combat elevated inflation during strong economic growth. The decision reflects efforts to manage price pressures.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/rbi-hikes-rate-by-50-bps-to-6-flags-global-risks-video",
+      "published": "2026-12-04T06:09:49+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China Set to Map Out 2027 Economic Plans Under US Tech Curbs",
+    "summary": "China's top policymakers will outline economic priorities for 2027 amid fresh US technology restrictions. The new curbs may significantly influence China's strategic planning.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
+    "published": "2026-12-03T23:00:00+00:00",
+    "event_id": "7023810ed46e",
+    "sources": [
+     {
+      "title": "China Set to Map Out 2027 Economic Plans Under US Tech Curbs",
+      "summary": "China's top policymakers will outline economic priorities for 2027 amid fresh US technology restrictions. The new curbs may significantly influence China's strategic planning.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
+      "published": "2026-12-03T23:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India’s RBI Eases Foreign Investment Rules for Corporate Bonds",
+    "summary": "India's central bank eased rules on foreign investment in corporate bonds on Friday. The measure aims to improve market access and capital flows.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-eases-foreign-investment-rules-for-corporate-bonds",
+    "published": "2026-12-04T05:16:46+00:00",
+    "event_id": "503f36104dc5",
+    "sources": [
+     {
+      "title": "India’s RBI Eases Foreign Investment Rules for Corporate Bonds",
+      "summary": "India's central bank eased rules on foreign investment in corporate bonds on Friday. The measure aims to improve market access and capital flows.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-eases-foreign-investment-rules-for-corporate-bonds",
+      "published": "2026-12-04T05:16:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+    "summary": "Japanese companies sold a record $130 billion in foreign-currency bonds this year as domestic interest rates rise. The shift reflects changing funding strategies for Japanese firms.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+    "published": "2026-12-03T22:00:32+00:00",
+    "event_id": "0887af249ad8",
+    "sources": [
+     {
+      "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+      "summary": "Japanese companies sold a record $130 billion in foreign-currency bonds this year as domestic interest rates rise. The shift reflects changing funding strategies for Japanese firms.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+      "published": "2026-12-03T22:00:32+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "0887af249ad8"
+   },
+   {
+    "title": "Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes",
+    "summary": "Thailand's inflation slowed to 3.1% in November with further easing forecast for next year. The slowdown reduces pressure for rate hikes that could harm domestic recovery.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank",
+    "published": "2026-12-04T03:34:00+00:00",
+    "event_id": "5e11096289eb",
+    "sources": [
+     {
+      "title": "Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes",
+      "summary": "Thailand's inflation slowed to 3.1% in November with further easing forecast for next year. The slowdown reduces pressure for rate hikes that could harm domestic recovery.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank",
+      "published": "2026-12-04T03:34:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "EU Revamps Merger Guidelines to Allow More Big Deals to Rival US, China",
+    "summary": "The EU is revamping merger guidelines to approve larger deals and create regional competitors for US and Chinese firms. The move aims to strengthen European industrial capacity.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
+    "published": "2026-12-04T05:30:00+00:00",
+    "event_id": "00f3d63508fb",
+    "sources": [
+     {
+      "title": "EU Revamps Merger Guidelines to Allow More Big Deals to Rival US, China",
+      "summary": "The EU is revamping merger guidelines to approve larger deals and create regional competitors for US and Chinese firms. The move aims to strengthen European industrial capacity.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
+      "published": "2026-12-04T05:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Poland’s Glapinski Sees Fuel Cap as Key for Potential Rate Hikes",
+    "summary": "Poland's central bank chief said policymakers will monitor energy prices before deciding on rate hikes next year. Fuel costs are key to monetary policy decisions.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/poland-s-glapinski-sees-fuel-cap-as-key-for-potential-rate-hikes",
+    "published": "2026-12-03T16:28:05+00:00",
+    "event_id": "e5cccdf755c9",
+    "sources": [
+     {
+      "title": "Poland’s Glapinski Sees Fuel Cap as Key for Potential Rate Hikes",
+      "summary": "Poland's central bank chief said policymakers will monitor energy prices before deciding on rate hikes next year. Fuel costs are key to monetary policy decisions.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/poland-s-glapinski-sees-fuel-cap-as-key-for-potential-rate-hikes",
+      "published": "2026-12-03T16:28:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
+    "summary": "Extreme weather will cost European regions €300 billion by 2030, according to first comprehensive study. Research reveals long-term costs mount for years after intense weather events.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/c1003542-ebfb-47f9-a304-e72ff5a1dae0?syn-25a6b1a6=1",
+    "published": "2026-12-03T16:38:55+00:00",
+    "event_id": "959d9407d0ad",
+    "sources": [
+     {
+      "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
+      "summary": "Extreme weather will cost European regions €300 billion by 2030, according to first comprehensive study. Research reveals long-term costs mount for years after intense weather events.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/c1003542-ebfb-47f9-a304-e72ff5a1dae0?syn-25a6b1a6=1",
+      "published": "2026-12-03T16:38:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
+    "summary": "Airbus, ASML y BMW trabajan juntos para resolver la dependencia tecnológica de Europa. Las empresas buscan garantizar el liderazgo europeo a largo plazo.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
+    "published": "2026-12-03T21:00:26+00:00",
+    "event_id": "3731eecdda77",
+    "sources": [
+     {
+      "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
+      "summary": "Airbus, ASML y BMW trabajan juntos para resolver la dependencia tecnológica de Europa. Las empresas buscan garantizar el liderazgo europeo a largo plazo.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
+      "published": "2026-12-03T21:00:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Carmakers warn most EVs sold in EU would not get ‘Made in Europe’ subsidies",
+    "summary": "European carmakers warn most EVs sold in EU would not qualify for 'Made in Europe' subsidies under current rules. Industry requests more time to comply with bloc requirements.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+    "published": "2026-12-03T05:00:24+00:00",
+    "event_id": "fbb6715047fb",
+    "sources": [
+     {
+      "title": "Carmakers warn most EVs sold in EU would not get ‘Made in Europe’ subsidies",
+      "summary": "European carmakers warn most EVs sold in EU would not qualify for 'Made in Europe' subsidies under current rules. Industry requests more time to comply with bloc requirements.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+      "published": "2026-12-03T05:00:24+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "fbb6715047fb"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds",
+    "summary": "The Trump administration faces legal action to refund approximately $31 billion in tariffs businesses paid during his previous term. Expired tariff policies are now being challenged.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
+    "published": "2026-12-03T16:08:34+00:00",
+    "event_id": "a231e144fb2d",
+    "sources": [
+     {
+      "title": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds",
+      "summary": "The Trump administration faces legal action to refund approximately $31 billion in tariffs businesses paid during his previous term. Expired tariff policies are now being challenged.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
+      "published": "2026-12-03T16:08:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+    "summary": "Stock markets dropped along with US equity futures after OpenAI reportedly missed internal revenue targets. Report revived doubts about AI technology's profitability and durability.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+    "published": "2026-12-03T22:25:57+00:00",
+    "event_id": "717a6dfca9c6",
+    "sources": [
+     {
+      "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+      "summary": "Stock markets dropped along with US equity futures after OpenAI reportedly missed internal revenue targets. Report revived doubts about AI technology's profitability and durability.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "published": "2026-12-03T22:25:57+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "US doubles down on threats to major shipping nations over carbon tax",
+    "summary": "The US intensified threats against major shipping nations over carbon tax proposals at International Maritime Organization talks. Negotiations over emissions cuts are likely to end inconclusively.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+    "published": "2026-12-04T05:00:13+00:00",
+    "event_id": "070c4df68d3c",
+    "sources": [
+     {
+      "title": "US doubles down on threats to major shipping nations over carbon tax",
+      "summary": "The US intensified threats against major shipping nations over carbon tax proposals at International Maritime Organization talks. Negotiations over emissions cuts are likely to end inconclusively.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+      "published": "2026-12-04T05:00:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "UK, French, German security officials in US for talks on Ukraine",
+    "summary": "UK, French, and German security officials are in the US for talks with Steve Witkoff, Jared Kushner, and Marco Rubio. Discussions focus on ending Russia's war with Ukraine and postwar European security.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/03/uk-french-german-security-officials-in-us-for-talks-on-ukraine_6794515_4.html",
+    "published": "2026-12-03T21:38:46+00:00",
+    "event_id": "b9ba203114d2",
+    "sources": [
+     {
+      "title": "UK, French, German security officials in US for talks on Ukraine",
+      "summary": "UK, French, and German security officials are in the US for talks with Steve Witkoff, Jared Kushner, and Marco Rubio. Discussions focus on ending Russia's war with Ukraine and postwar European security.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/03/uk-french-german-security-officials-in-us-for-talks-on-ukraine_6794515_4.html",
+      "published": "2026-12-03T21:38:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "summary": "Exiled opposition leader Edmundo González returned to Venezuela after disputed 2024 elections. Many view him as the rightful winner over Nicolás Maduro's claimed victory.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T04:22:31+00:00",
+    "event_id": "008f234d12a6",
+    "sources": [
+     {
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "summary": "Exiled opposition leader Edmundo González returned to Venezuela after disputed 2024 elections. Many view him as the rightful winner over Nicolás Maduro's claimed victory.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T04:22:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Carney abandons 2030 climate target as his major projects bill advances",
+    "summary": "Canada's Carney abandoned 2030 climate target as previous goals don't meet current challenges while Bill C-39 speeds major project approvals. The bill cleared a key House vote.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T01:41:18+00:00",
+    "event_id": "c87da565e9b6",
+    "sources": [
+     {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Canada's Carney abandoned 2030 climate target as previous goals don't meet current challenges while Bill C-39 speeds major project approvals. The bill cleared a key House vote.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T01:41:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+    "summary": "Moscow warned of reciprocal action unless the US frees Russian journalist Mikhail Akinchenko, held by ICE. Akinchenko works for sanctioned TV network Channel One.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+    "published": "2026-12-04T03:27:17+00:00",
+    "event_id": "58d453417ccf",
+    "sources": [
+     {
+      "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+      "summary": "Moscow warned of reciprocal action unless the US frees Russian journalist Mikhail Akinchenko, held by ICE. Akinchenko works for sanctioned TV network Channel One.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+      "published": "2026-12-04T03:27:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+    "summary": "OpenAI and Anthropic disclosures triggered a US encryption warning as technology faces earlier-than-expected threats from AI. The warning signals potential national security concerns.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+    "published": "2026-12-04T00:15:31+00:00",
+    "event_id": "f56f8cd8c7fd",
+    "sources": [
+     {
+      "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+      "summary": "OpenAI and Anthropic disclosures triggered a US encryption warning as technology faces earlier-than-expected threats from AI. The warning signals potential national security concerns.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+      "published": "2026-12-04T00:15:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "summary": "Nvidia boss Jensen Huang faced intense Senate grilling over AI chip smuggling into China, alleged affair with Chinese spy, and national security concerns. Lawmakers questioned his practices extensively.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03T23:02:31+00:00",
+    "event_id": "5a6d3676b4c6",
+    "sources": [
+     {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "Nvidia boss Jensen Huang faced intense Senate grilling over AI chip smuggling into China, alleged affair with Chinese spy, and national security concerns. Lawmakers questioned his practices extensively.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T23:02:31+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "5a6d3676b4c6"
+   },
+   {
+    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+    "summary": "The NSA advised immediate transition to quantum-safe cryptography but remained vague about reasons. The advisory indicates potential threats, though specific details remain unclear.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "published": "2026-12-03T19:28:02+00:00",
+    "event_id": "97eeb16efc6f",
+    "sources": [
+     {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "summary": "The NSA advised immediate transition to quantum-safe cryptography but remained vague about reasons. The advisory indicates potential threats, though specific details remain unclear.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "published": "2026-12-03T19:28:02+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "97eeb16efc6f"
+   },
+   {
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+    "summary": "US banks shared Social Security numbers and personal data with advertising giants Reddit and X through data-collecting code. One bank removed the offending code after researchers discovered the practice.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+    "published": "2026-12-03T22:10:01+00:00",
+    "event_id": "abda87fd795a",
+    "sources": [
+     {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "summary": "US banks shared Social Security numbers and personal data with advertising giants Reddit and X through data-collecting code. One bank removed the offending code after researchers discovered the practice.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "published": "2026-12-03T22:10:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+    "summary": "President Trump signaled support for a \"strong, tough, and concise\" congressional investigation into Nvidia CEO Jensen Huang. The probe examines the embattled CEO's practices.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+    "published": "2026-12-03T22:46:02+00:00",
+    "event_id": "58f63f616bb0",
+    "sources": [
+     {
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "summary": "President Trump signaled support for a \"strong, tough, and concise\" congressional investigation into Nvidia CEO Jensen Huang. The probe examines the embattled CEO's practices.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "published": "2026-12-03T22:46:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "summary": "Amazon tightened safety rules for AI toys after chatbots taught children about knives and sex. Toys now require pre-approval and content filtering before sale.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "published": "2026-12-03T21:38:30+00:00",
+    "event_id": "179f3baca034",
+    "sources": [
+     {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Amazon tightened safety rules for AI toys after chatbots taught children about knives and sex. Toys now require pre-approval and content filtering before sale.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "published": "2026-12-03T21:38:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+    "summary": "Tesla board chair Robyn Denholm said Tesla and SpaceX aren't close to merging. The companies \"cannot guarantee\" they will reach a deal.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+    "published": "2026-12-03T21:58:21+00:00",
+    "event_id": "9142c71d3a1f",
+    "sources": [
+     {
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "summary": "Tesla board chair Robyn Denholm said Tesla and SpaceX aren't close to merging. The companies \"cannot guarantee\" they will reach a deal.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "published": "2026-12-03T21:58:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+    "summary": "Maritime incidents confirmed in and around the Strait of Hormuz amid Iran-US tensions have disrupted oil flow. 150 ship attacks have been mapped in the region.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+    "published": "2026-12-04T05:22:45+00:00",
+    "event_id": "47d823c07f23",
+    "sources": [
+     {
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "summary": "Maritime incidents confirmed in and around the Strait of Hormuz amid Iran-US tensions have disrupted oil flow. 150 ship attacks have been mapped in the region.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "published": "2026-12-04T05:22:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "What's behind Israel's warning about chemical weapons in Iran?",
+    "summary": "Israel's Netanyahu ally warns of new chemical weapons threat from Iran, but experts tell DW allegations deserve scrutiny and don't yet prove imminent danger. Warnings require verification.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/what-s-behind-israel-s-warning-about-chemical-weapons-in-iran/a-80130691?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-03T15:26:00+00:00",
+    "event_id": "4890b73f5742",
+    "sources": [
+     {
+      "title": "What's behind Israel's warning about chemical weapons in Iran?",
+      "summary": "Israel's Netanyahu ally warns of new chemical weapons threat from Iran, but experts tell DW allegations deserve scrutiny and don't yet prove imminent danger. Warnings require verification.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/what-s-behind-israel-s-warning-about-chemical-weapons-in-iran/a-80130691?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-03T15:26:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say",
+    "summary": "A Japanese court recognized a same-sex marriage performed in France in a first-of-its-kind ruling. Lawyers say the decision could set precedent for future unions in Japan.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+    "published": "2026-12-04T05:48:00+00:00",
+    "event_id": "dc0c1953bdd3",
+    "sources": [
+     {
+      "title": "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say",
+      "summary": "A Japanese court recognized a same-sex marriage performed in France in a first-of-its-kind ruling. Lawyers say the decision could set precedent for future unions in Japan.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+      "published": "2026-12-04T05:48:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "What did North Korea's Kim get out of China state visit with Xi?",
+    "summary": "North Korea's Kim conducted a rare state-level visit to Beijing with Xi as Pyongyang balances ties between China and Russia. The visit builds valuable diplomatic relationships.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-03T14:39:00+00:00",
+    "event_id": "8a4c94fa0a9e",
+    "sources": [
+     {
+      "title": "What did North Korea's Kim get out of China state visit with Xi?",
+      "summary": "North Korea's Kim conducted a rare state-level visit to Beijing with Xi as Pyongyang balances ties between China and Russia. The visit builds valuable diplomatic relationships.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-03T14:39:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "8a4c94fa0a9e"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "New deadly Russian attacks on Kyiv as Russia summons French, British ambassadors",
+    "summary": "Russia conducted deadly attacks on Kyiv Thursday and summoned French and British ambassadors over a conversation transcript. German embassy in Kyiv was damaged during the attacks.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/03/russia-summons-french-british-ambassadors_6794417_4.html",
+    "published": "2026-12-03T17:29:06+00:00",
+    "event_id": "5a199cfc324a",
+    "sources": [
+     {
+      "title": "New deadly Russian attacks on Kyiv as Russia summons French, British ambassadors",
+      "summary": "Russia conducted deadly attacks on Kyiv Thursday and summoned French and British ambassadors over a conversation transcript. German embassy in Kyiv was damaged during the attacks.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/03/russia-summons-french-british-ambassadors_6794417_4.html",
+      "published": "2026-12-03T17:29:06+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "New deadly Russian attacks on Kyiv as Russia summons French, British ambassadors",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "5a199cfc324a"
+   },
+   {
+    "title": "路透：盧比歐告知北約 俄無意認真協商烏克蘭和平協議",
+    "summary": "美国国务卿卢比奥向北约各国外长表示俄罗斯对乌克兰和平协议谈判缺乏诚意。四名知情人士披露俄方未真正寻求通过谈判解决冲突。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612040084.aspx",
+    "published": "2026-12-04T04:05:52+00:00",
+    "event_id": "c62347ff0ec8",
+    "sources": [
+     {
+      "title": "路透：盧比歐告知北約 俄無意認真協商烏克蘭和平協議",
+      "summary": "美国国务卿卢比奥向北约各国外长表示俄罗斯对乌克兰和平协议谈判缺乏诚意。四名知情人士披露俄方未真正寻求通过谈判解决冲突。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612040084.aspx",
+      "published": "2026-12-04T04:05:52+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "路透：盧比歐告知北約 俄無意認真協商烏克蘭和平協議",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "c62347ff0ec8"
+   },
+   {
+    "title": "Rusia acusa sin pruebas a Europa de planear una “guerra nuclear” y de querer tomar Kaliningrado",
+    "summary": "Rusia acusa sin pruebas a Europa de planear guerra nuclear y de querer tomar Kaliningrado. Propaganda rusa publica de forma sincronizada una supuesta conversación entre Macron y Burnham.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+    "published": "2026-12-03T18:28:51+00:00",
+    "event_id": "d7d9ed88b586",
+    "sources": [
+     {
+      "title": "Rusia acusa sin pruebas a Europa de planear una “guerra nuclear” y de querer tomar Kaliningrado",
+      "summary": "Rusia acusa sin pruebas a Europa de planear guerra nuclear y de querer tomar Kaliningrado. Propaganda rusa publica de forma sincronizada una supuesta conversación entre Macron y Burnham.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+      "published": "2026-12-03T18:28:51+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+    "summary": "英国政府宣布禁止公共部门及关键基础设施运营商支付勒索软件赎金。措施将纳入下周发布的《国家网络安全行动计划》。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181018",
+    "published": "2026-12-04T12:12:50+00:00",
+    "event_id": "47a2f1ce848f",
+    "sources": [
+     {
+      "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+      "summary": "英国政府宣布禁止公共部门及关键基础设施运营商支付勒索软件赎金。措施将纳入下周发布的《国家网络安全行动计划》。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181018",
+      "published": "2026-12-04T12:12:50+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+    "summary": "中国黑客利用GitHub发动间谍行动，渗透台湾三大政党、军事供应商及基础设施。卡巴斯基11月17日揭露该网络间谍活动。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181014",
+    "published": "2026-12-04T11:12:25+00:00",
+    "event_id": "1ee4e6f9fc74",
+    "sources": [
+     {
+      "title": "中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+      "summary": "中国黑客利用GitHub发动间谍行动，渗透台湾三大政党、军事供应商及基础设施。卡巴斯基11月17日揭露该网络间谍活动。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181014",
+      "published": "2026-12-04T11:12:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Dos satélites chinos llevan semanas volando en formación en mitad de los Starlink, justo después de que China probara un arma en órbita",
+    "summary": "Dos satélites chinos vuelan en formación entre Starlink tras prueba de arma orbital china. Países se preparan para posible conflicto espacial.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/dos-satelites-chinos-llevan-semanas-volando-formacion-mitad-starlink-justo-despues-que-china-probara-arma-orbita",
+    "published": "2026-12-03T18:10:44+00:00",
+    "event_id": "8cfd564e06ae",
+    "sources": [
+     {
+      "title": "Dos satélites chinos llevan semanas volando en formación en mitad de los Starlink, justo después de que China probara un arma en órbita",
+      "summary": "Dos satélites chinos vuelan en formación entre Starlink tras prueba de arma orbital china. Países se preparan para posible conflicto espacial.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/dos-satelites-chinos-llevan-semanas-volando-formacion-mitad-starlink-justo-despues-que-china-probara-arma-orbita",
+      "published": "2026-12-03T18:10:44+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Dos satélites chinos llevan semanas volando en formación en mitad de los Starlink, justo después de que China probara un arma en órbita",
+    "previous_date": "2026-12-03",
+    "previous_event_id": "8cfd564e06ae"
+   },
+   {
+    "title": "Japón quiere recuperar su posición en la fabricación de chips avanzados. La propia IA está complicando sus planes",
+    "summary": "Japón busca recuperar su posición en fabricación de chips avanzados pero la IA complica sus planes. El país enfrenta desafíos tecnológicos pese a su legado industrial.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/japon-quiere-recuperar-su-posicion-fabricacion-chips-avanzados-propia-ia-esta-complicando-sus-planes",
+    "published": "2026-12-03T19:30:24+00:00",
+    "event_id": "a4f8e4b0374e",
+    "sources": [
+     {
+      "title": "Japón quiere recuperar su posición en la fabricación de chips avanzados. La propia IA está complicando sus planes",
+      "summary": "Japón busca recuperar su posición en fabricación de chips avanzados pero la IA complica sus planes. El país enfrenta desafíos tecnológicos pese a su legado industrial.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/japon-quiere-recuperar-su-posicion-fabricacion-chips-avanzados-propia-ia-esta-complicando-sus-planes",
+      "published": "2026-12-03T19:30:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+    "summary": "Ukraine quadrupled deployment of robot missions while Russia commits more human soldiers as war casualties reach record highs. Both robotics usage and casualties hit unprecedented levels.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+    "published": "2026-12-03T19:50:34+00:00",
+    "event_id": "ce1c078cff20",
+    "sources": [
+     {
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "summary": "Ukraine quadrupled deployment of robot missions while Russia commits more human soldiers as war casualties reach record highs. Both robotics usage and casualties hit unprecedented levels.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "published": "2026-12-03T19:50:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
