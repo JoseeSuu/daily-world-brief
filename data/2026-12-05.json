@@ -1,0 +1,858 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T14:40:06.385273+00:00",
+ "mode": "full",
+ "cost_usd": 0.0502,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0188
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-04",
+  "articles": 36,
+  "uncompared_articles": 0,
+  "events": 35,
+  "cost_usd": 0.0199
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "tecnologia|america": [
+   {
+    "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+    "summary": "TSMC accelerates US expansion at its $265 billion Arizona site with Trump's backing for increased chip production capacity.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing",
+    "published": null,
+    "event_id": "6d3c1ca8a1c0",
+    "sources": [
+     {
+      "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+      "summary": "TSMC accelerates US expansion at its $265 billion Arizona site with Trump's backing for increased chip production capacity.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing",
+      "published": null
+     },
+     {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "TSMC adds $100 billion investment to Arizona chip factory due to soaring global demand for semiconductor manufacturing capacity.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "2026-12-04T22:07:35+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "summary": "Nvidia CEO Huang said 'I do not recall' 138 times and 'I don't know' 122 times during nearly 12 hours of closed-door testimony.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T03:44:06+00:00",
+    "event_id": "5a6d3676b4c6",
+    "sources": [
+     {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Nvidia CEO Huang said 'I do not recall' 138 times and 'I don't know' 122 times during nearly 12 hours of closed-door testimony.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T03:44:06+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "5a6d3676b4c6"
+   },
+   {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary": "Nvidia blames management 'tone at the top' in SEC filing explaining quarterly report delay amid ongoing CEO probe.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "published": "2026-12-05T01:29:08+00:00",
+    "event_id": "58f63f616bb0",
+    "sources": [
+     {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Nvidia blames management 'tone at the top' in SEC filing explaining quarterly report delay amid ongoing CEO probe.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05T01:29:08+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "58f63f616bb0"
+   },
+   {
+    "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+    "summary": "Researchers find TikTok recommended one in four videos violating safety policies to fake teen accounts, including looksmaxxing and self-harm content.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+    "published": "2026-12-05T12:00:40+00:00",
+    "event_id": "e919dcf8d106",
+    "sources": [
+     {
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "summary": "Researchers find TikTok recommended one in four videos violating safety policies to fake teen accounts, including looksmaxxing and self-harm content.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "published": "2026-12-05T12:00:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "summary": "California requires large companies to offer human customer service agents within 15 minutes starting 2027, ending chatbot-only interactions.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "published": "2026-12-04T22:52:03+00:00",
+    "event_id": "b1dfc84a9523",
+    "sources": [
+     {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "California requires large companies to offer human customer service agents within 15 minutes starting 2027, ending chatbot-only interactions.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "published": "2026-12-04T22:52:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "summary": "Google accelerates post-quantum HTTPS adoption by ending support for popular HTTPS certificates in March.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "published": "2026-12-04T20:09:20+00:00",
+    "event_id": "97eeb16efc6f",
+    "sources": [
+     {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "summary": "Google accelerates post-quantum HTTPS adoption by ending support for popular HTTPS certificates in March.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "published": "2026-12-04T20:09:20+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Chrome will stop trusting popular HTTPS certificates in March",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "97eeb16efc6f"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "China AI companies scramble for domestic chips as US clamps down",
+    "summary": "Chinese AI companies scramble to secure domestic chips as US restrictions tighten access to advanced semiconductor technology.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+    "published": null,
+    "event_id": "7023810ed46e",
+    "sources": [
+     {
+      "title": "China AI companies scramble for domestic chips as US clamps down",
+      "summary": "Chinese AI companies scramble to secure domestic chips as US restrictions tighten access to advanced semiconductor technology.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+      "published": null
+     }
+    ],
+    "status": "updated",
+    "change_summary": "China AI companies scramble for domestic chips as US clamps down",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "7023810ed46e"
+   },
+   {
+    "title": "數產署釐清AI語音資料集爭議，3種語料取自Common Voice，未用於模型訓練，修正後將重新上架",
+    "summary": "台湾数发部证实语音资料集取自Mozilla Common Voice 22.0，仅供开发者测试，未用于模型训练。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181049",
+    "published": "2026-12-05T07:12:21+00:00",
+    "event_id": "3086959cd918",
+    "sources": [
+     {
+      "title": "數產署釐清AI語音資料集爭議，3種語料取自Common Voice，未用於模型訓練，修正後將重新上架",
+      "summary": "台湾数发部证实语音资料集取自Mozilla Common Voice 22.0，仅供开发者测试，未用于模型训练。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181049",
+      "published": "2026-12-05T07:12:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+    "summary": "中国黑客发动大规模间谍行动，渗透台湾三大政党、军事供应商及基础设施。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181014",
+    "published": "2026-12-04T11:12:25+00:00",
+    "event_id": "1ee4e6f9fc74",
+    "sources": [
+     {
+      "title": "中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+      "summary": "中国黑客发动大规模间谍行动，渗透台湾三大政党、军事供应商及基础设施。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181014",
+      "published": "2026-12-04T11:12:25+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "1ee4e6f9fc74"
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+    "summary": "Philippines Central Bank Governor says monetary authorities may raise interest rates further this month pending economic data review.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+    "published": "2026-12-05T09:45:02+00:00",
+    "event_id": "0bb5c88730b5",
+    "sources": [
+     {
+      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "summary": "Philippines Central Bank Governor says monetary authorities may raise interest rates further this month pending economic data review.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+      "published": "2026-12-05T09:45:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+    "summary": "Saudi Arabia cuts all crude oil prices for Asian buyers for a third consecutive month amid slumping fuel refining profits.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+    "published": "2026-12-05T08:22:43+00:00",
+    "event_id": "2d72aead634c",
+    "sources": [
+     {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "summary": "Saudi Arabia cuts all crude oil prices for Asian buyers for a third consecutive month amid slumping fuel refining profits.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "published": "2026-12-05T08:22:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "鴻海前11月營收創高突破10兆 第4季估強勁成長",
+    "summary": "鸿海11月营收达新台币1兆2608亿元，月减3.40%、年增49.33%，创历年同期新高，第四季预估强劲成长。",
+    "lang": "zh",
+    "source": "經濟日報 台灣",
+    "url": "https://money.udn.com/money/story/5612/9922268",
+    "published": "2026-12-05T08:45:43+00:00",
+    "event_id": "582fb34fdd62",
+    "sources": [
+     {
+      "title": "鴻海前11月營收創高突破10兆 第4季估強勁成長",
+      "summary": "鸿海11月营收达新台币1兆2608亿元，月减3.40%、年增49.33%，创历年同期新高，第四季预估强劲成长。",
+      "lang": "zh",
+      "source": "經濟日報 台灣",
+      "url": "https://money.udn.com/money/story/5612/9922268",
+      "published": "2026-12-05T08:45:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "summary": "India clarifies tax benefits for foreign startup investors following months of industry lobbying and Tiger Global precedent.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "published": "2026-12-04T20:51:06+00:00",
+    "event_id": "ec2a15698833",
+    "sources": [
+     {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "summary": "India clarifies tax benefits for foreign startup investors following months of industry lobbying and Tiger Global precedent.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "published": "2026-12-04T20:51:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz",
+    "summary": "El Gobierno y la CNMC aprueban reducciones en peajes de electricidad del 3,7% y cargos del 5,65% para aliviar los altos precios energéticos.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+    "published": "2026-12-05T04:15:00+00:00",
+    "event_id": "6f70e814b8c0",
+    "sources": [
+     {
+      "title": "El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz",
+      "summary": "El Gobierno y la CNMC aprueban reducciones en peajes de electricidad del 3,7% y cargos del 5,65% para aliviar los altos precios energéticos.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+      "published": "2026-12-05T04:15:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "summary": "ECB's Philip Lane discusses the next decade of EU economic governance framework and independent fiscal institutions' role.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "published": "2026-12-04T13:00:00+00:00",
+    "event_id": "107afbc3ab7a",
+    "sources": [
+     {
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "summary": "ECB's Philip Lane discusses the next decade of EU economic governance framework and independent fiscal institutions' role.",
+      "lang": "en",
+      "source": "BCE (notas de prensa)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "published": "2026-12-04T13:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "US economy unexpectedly loses 6,000 jobs in November",
+    "summary": "US economy unexpectedly lost 6,000 jobs in November, raising questions ahead of Federal Reserve's policy meeting next week.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+    "published": "2026-12-04T18:04:11+00:00",
+    "event_id": "b394d7da15ad",
+    "sources": [
+     {
+      "title": "US economy unexpectedly loses 6,000 jobs in November",
+      "summary": "US economy unexpectedly lost 6,000 jobs in November, raising questions ahead of Federal Reserve's policy meeting next week.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+      "published": "2026-12-04T18:04:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
+    "summary": "Canadian employment rose unexpectedly and jobless rate dropped sharply, strengthening case for Bank of Canada interest rate hike next week.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
+    "published": "2026-12-04T13:30:01+00:00",
+    "event_id": "5695572cb8a8",
+    "sources": [
+     {
+      "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
+      "summary": "Canadian employment rose unexpectedly and jobless rate dropped sharply, strengthening case for Bank of Canada interest rate hike next week.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
+      "published": "2026-12-04T13:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+    "summary": "Brazilian President Lula pursues unilateral trade talks, escalating dispute with Argentina over Mercosur customs bloc's future direction.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+    "published": "2026-12-04T20:16:00+00:00",
+    "event_id": "20f8f7f7aca4",
+    "sources": [
+     {
+      "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+      "summary": "Brazilian President Lula pursues unilateral trade talks, escalating dispute with Argentina over Mercosur customs bloc's future direction.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+      "published": "2026-12-04T20:16:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Consumer Sentiment Rises to 10-Month High on Outlook",
+    "summary": "US consumer sentiment rose to 10-month high in recent weeks, boosted by improved economic outlook and positive expectations.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
+    "published": "2026-12-04T15:00:00+00:00",
+    "event_id": "6b3366832375",
+    "sources": [
+     {
+      "title": "US Consumer Sentiment Rises to 10-Month High on Outlook",
+      "summary": "US consumer sentiment rose to 10-month high in recent weeks, boosted by improved economic outlook and positive expectations.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
+      "published": "2026-12-04T15:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "US fighter jet was downed in Strait of Hormuz; President Trump says the pilot is safe but details of incident remain unclear.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T12:28:39+00:00",
+    "event_id": "00d160a730dc",
+    "sources": [
+     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "US fighter jet was downed in Strait of Hormuz; President Trump says the pilot is safe but details of incident remain unclear.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:28:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+    "summary": "Yemen's Houthis attacked Saudi Arabia's Red Sea port while Saudi-led coalition bombed Sanaa, intercepting and destroying drones.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+    "published": "2026-12-05T12:31:31+00:00",
+    "event_id": "47d823c07f23",
+    "sources": [
+     {
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "summary": "Yemen's Houthis attacked Saudi Arabia's Red Sea port while Saudi-led coalition bombed Sanaa, intercepting and destroying drones.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "published": "2026-12-05T12:31:31+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Yemen's Houthis attack Saudi Arabia's Red Sea port as coalition bombs Sanaa",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "47d823c07f23"
+   },
+   {
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "summary": "Militants attacked Pakistan's Reko Diq mine in Balochistan, killing five and seizing foreign hostages including Australians and South Africans.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T11:46:11+00:00",
+    "event_id": "2e85b3299bc6",
+    "sources": [
+     {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Militants attacked Pakistan's Reko Diq mine in Balochistan, killing five and seizing foreign hostages including Australians and South Africans.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T11:46:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "以色列指伊朗研发化学武器 伊朗称其为新战争找借口",
+    "summary": "以色列指伊朗研发化学武器并誓言阻止，伊朗反驳称以色列为新冲突制造借口，以方未公开详细情报。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/以色列指伊朗研发化学武器-伊朗称其为新战争找借口/a-80143694?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-05T08:06:00+00:00",
+    "event_id": "4890b73f5742",
+    "sources": [
+     {
+      "title": "以色列指伊朗研发化学武器 伊朗称其为新战争找借口",
+      "summary": "以色列指伊朗研发化学武器并誓言阻止，伊朗反驳称以色列为新冲突制造借口，以方未公开详细情报。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/以色列指伊朗研发化学武器-伊朗称其为新战争找借口/a-80143694?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-05T08:06:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "4890b73f5742"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "俄羅斯頻打擊烏克蘭平民目標 歐盟：恐構成戰爭罪",
+    "summary": "欧盟高级代表表示，俄罗斯对乌克兰平民目标发动无差别蓄意攻击，恐构成战争罪。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612050217.aspx",
+    "published": "2026-12-05T13:48:48+00:00",
+    "event_id": "5a199cfc324a",
+    "sources": [
+     {
+      "title": "俄羅斯頻打擊烏克蘭平民目標 歐盟：恐構成戰爭罪",
+      "summary": "欧盟高级代表表示，俄罗斯对乌克兰平民目标发动无差别蓄意攻击，恐构成战争罪。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612050217.aspx",
+      "published": "2026-12-05T13:48:48+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "俄羅斯頻打擊烏克蘭平民目標 歐盟：恐構成戰爭罪",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "5a199cfc324a"
+   },
+   {
+    "title": "France to halve number of tourist visas to Russians, says foreign minister",
+    "summary": "France will halve tourist visas issued to Russians and strengthen checks on Russian diplomat movement within Schengen area.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/05/france-to-halve-number-of-tourist-visas-to-russians-says-foreign-minister_6796005_4.html",
+    "published": "2026-12-05T14:27:59+00:00",
+    "event_id": "de0cbf1d9c04",
+    "sources": [
+     {
+      "title": "France to halve number of tourist visas to Russians, says foreign minister",
+      "summary": "France will halve tourist visas issued to Russians and strengthen checks on Russian diplomat movement within Schengen area.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/05/france-to-halve-number-of-tourist-visas-to-russians-says-foreign-minister_6796005_4.html",
+      "published": "2026-12-05T14:27:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+    "summary": "UK foreign intelligence agency head says over 600,000 Russian troops have been killed in Ukraine since Moscow's full-scale invasion began.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+    "published": "2026-12-05T12:11:43+00:00",
+    "event_id": "ce1c078cff20",
+    "sources": [
+     {
+      "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+      "summary": "UK foreign intelligence agency head says over 600,000 Russian troops have been killed in Ukraine since Moscow's full-scale invasion began.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+      "published": "2026-12-05T12:11:43+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "ce1c078cff20"
+   },
+   {
+    "title": "Los populares sucumben al empuje ultra y dinamitan el equilibrio de las mayorías en el Parlamento Europeo",
+    "summary": "Los partidos conservadores europeos, con solo 197 de 720 escaños, imponen partes esenciales de su agenda mediante alianza ultraconservadora en el Parlamento Europeo.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-05/los-populares-sucumben-al-empuje-ultra-y-dinamitan-el-equilibrio-de-las-mayorias-en-el-parlamento-europeo.html",
+    "published": "2026-12-05T04:45:01+00:00",
+    "event_id": "8aea74d25b19",
+    "sources": [
+     {
+      "title": "Los populares sucumben al empuje ultra y dinamitan el equilibrio de las mayorías en el Parlamento Europeo",
+      "summary": "Los partidos conservadores europeos, con solo 197 de 720 escaños, imponen partes esenciales de su agenda mediante alianza ultraconservadora en el Parlamento Europeo.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-05/los-populares-sucumben-al-empuje-ultra-y-dinamitan-el-equilibrio-de-las-mayorias-en-el-parlamento-europeo.html",
+      "published": "2026-12-05T04:45:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Zelenski insta a EE UU a entregar los misiles antiaéreos Patriot que prometió para defender a Ucrania de los ataques rusos",
+    "summary": "Zelenski urge a EE.UU. entregar misiles Patriot prometidos; Kiev acusa al Pentágono de bloquear su llegada mientras la OTAN cita escasez.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-04/zelenski-insta-a-ee-uu-a-entregar-los-misiles-antiaereos-patriot-que-prometio-para-defender-a-ucrania-de-los-ataques-rusos.html",
+    "published": "2026-12-04T12:19:22+00:00",
+    "event_id": "52b03af84c8f",
+    "sources": [
+     {
+      "title": "Zelenski insta a EE UU a entregar los misiles antiaéreos Patriot que prometió para defender a Ucrania de los ataques rusos",
+      "summary": "Zelenski urge a EE.UU. entregar misiles Patriot prometidos; Kiev acusa al Pentágono de bloquear su llegada mientras la OTAN cita escasez.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-04/zelenski-insta-a-ee-uu-a-entregar-los-misiles-antiaereos-patriot-que-prometio-para-defender-a-ucrania-de-los-ataques-rusos.html",
+      "published": "2026-12-04T12:19:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Ucrania ha destapado una de sus armas más preciadas: un avión que convierte la curvatura de la Tierra en ventaja militar",
+    "summary": "Ucrania revela un avión militar secreto que aprovecha la curvatura terrestre como ventaja táctica en la guerra contra Rusia.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/magnet/ucrania-ha-destapado-sus-armas-preciadas-avion-que-convierte-curvatura-tierra-ventaja-militar",
+    "published": "2026-12-05T13:00:31+00:00",
+    "event_id": "82a437ad7a60",
+    "sources": [
+     {
+      "title": "Ucrania ha destapado una de sus armas más preciadas: un avión que convierte la curvatura de la Tierra en ventaja militar",
+      "summary": "Ucrania revela un avión militar secreto que aprovecha la curvatura terrestre como ventaja táctica en la guerra contra Rusia.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/ucrania-ha-destapado-sus-armas-preciadas-avion-que-convierte-curvatura-tierra-ventaja-militar",
+      "published": "2026-12-05T13:00:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "summary": "Ex-Trump adviser John Bolton sentenced to six months jail for mishandling classified material and sharing diary entries with family.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T03:48:08+00:00",
+    "event_id": "b321d7bd1124",
+    "sources": [
+     {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Ex-Trump adviser John Bolton sentenced to six months jail for mishandling classified material and sharing diary entries with family.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T03:48:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+    "summary": "Fort Hood attacker Nidal Hasan, who killed 13 soldiers in 2009, is scheduled for execution Saturday after Supreme Court refused delay.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T12:07:15+00:00",
+    "event_id": "65b4340dd35e",
+    "sources": [
+     {
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "summary": "Fort Hood attacker Nidal Hasan, who killed 13 soldiers in 2009, is scheduled for execution Saturday after Supreme Court refused delay.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:07:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+    "summary": "Trump appoints Mike Waltz, former UN ambassador and national security adviser, as White House press secretary.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-05T06:25:00+00:00",
+    "event_id": "6f81279d2be6",
+    "sources": [
+     {
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "summary": "Trump appoints Mike Waltz, former UN ambassador and national security adviser, as White House press secretary.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-05T06:25:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+    "summary": "Cuba condemns unidentified plane for dropping leaflets over Havana as counterrevolutionary provocation violating airspace.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04T20:54:46+00:00",
+    "event_id": "68b8037d4618",
+    "sources": [
+     {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "summary": "Cuba condemns unidentified plane for dropping leaflets over Havana as counterrevolutionary provocation violating airspace.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T20:54:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "The European Space Agency is seeking its own human spaceflight program",
+    "summary": "European Space Agency seeks independent human spaceflight program citing uncertainty if Europe continues human space exploration.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+    "published": "2026-12-04T18:27:06+00:00",
+    "event_id": "185b5f2cdfcd",
+    "sources": [
+     {
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "European Space Agency seeks independent human spaceflight program citing uncertainty if Europe continues human space exploration.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "published": "2026-12-04T18:27:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+    "summary": "英国政府宣布禁止公共部门及关键基础设施营运商支付勒索赎金，强制大中型企业通报攻击事件。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181018",
+    "published": "2026-12-04T12:12:50+00:00",
+    "event_id": "47a2f1ce848f",
+    "sources": [
+     {
+      "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+      "summary": "英国政府宣布禁止公共部门及关键基础设施营运商支付勒索赎金，强制大中型企业通报攻击事件。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181018",
+      "published": "2026-12-04T12:12:50+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-04",
+    "previous_event_id": "47a2f1ce848f"
+   }
+  ]
+ }
+}
