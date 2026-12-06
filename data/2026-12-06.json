@@ -1,0 +1,757 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T14:39:41.556761+00:00",
+ "mode": "full",
+ "cost_usd": 0.0488,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0193
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-05",
+  "articles": 33,
+  "uncompared_articles": 0,
+  "events": 30,
+  "cost_usd": 0.017
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+    "summary": "China's securities regulator pushed major shareholders of 37 listed companies to return over 19.6 billion yuan in improperly used corporate funds. The action aims to restore proper corporate governance.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+    "published": "2026-12-06T10:47:17+00:00",
+    "event_id": "9cea3ef3bd05",
+    "sources": [
+     {
+      "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+      "summary": "China's securities regulator pushed major shareholders of 37 listed companies to return over 19.6 billion yuan in improperly used corporate funds. The action aims to restore proper corporate governance.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+      "published": "2026-12-06T10:47:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Singapore on the hunt for energy security deals",
+    "summary": "Singapore seeks energy security deals amid Middle East tensions. The city-state depends on imported fuel and aims to secure supply chains.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+    "published": "2026-12-06T03:55:19+00:00",
+    "event_id": "27c867a76626",
+    "sources": [
+     {
+      "title": "Singapore on the hunt for energy security deals",
+      "summary": "Singapore seeks energy security deals amid Middle East tensions. The city-state depends on imported fuel and aims to secure supply chains.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+      "published": "2026-12-06T03:55:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Australia to Rein In Spending in Budget Update, Chalmers Says",
+    "summary": "Australian Treasurer Jim Chalmers will announce spending restraints in an upcoming budget update. The measures will include about six savings initiatives worth over A$1 billion each.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/australia-to-rein-in-spending-in-budget-update-chalmers-says",
+    "published": "2026-12-05T22:36:08+00:00",
+    "event_id": "176370310c2c",
+    "sources": [
+     {
+      "title": "Australia to Rein In Spending in Budget Update, Chalmers Says",
+      "summary": "Australian Treasurer Jim Chalmers will announce spending restraints in an upcoming budget update. The measures will include about six savings initiatives worth over A$1 billion each.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/australia-to-rein-in-spending-in-budget-update-chalmers-says",
+      "published": "2026-12-05T22:36:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+    "summary": "Short sellers profited over £192 million from a UK homebuilder rout last week. Company warnings and housing market concerns drove the sector decline.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+    "published": "2026-12-06T09:50:53+00:00",
+    "event_id": "cd39265e3559",
+    "sources": [
+     {
+      "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+      "summary": "Short sellers profited over £192 million from a UK homebuilder rout last week. Company warnings and housing market concerns drove the sector decline.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+      "published": "2026-12-06T09:50:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "EU countries move closer to deal on new climate rules for cars",
+    "summary": "EU countries are moving closer to agreement on new climate regulations for automobiles. The concessions aim to ease pressure on Europe's major car manufacturers including Volkswagen and Mercedes-Benz.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/06/companies/eu-new-climate-rules-cars/",
+    "published": "2026-12-06T07:09:00+00:00",
+    "event_id": "9e2fca697dd5",
+    "sources": [
+     {
+      "title": "EU countries move closer to deal on new climate rules for cars",
+      "summary": "EU countries are moving closer to agreement on new climate regulations for automobiles. The concessions aim to ease pressure on Europe's major car manufacturers including Volkswagen and Mercedes-Benz.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/06/companies/eu-new-climate-rules-cars/",
+      "published": "2026-12-06T07:09:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
+    "summary": "Amazon busca triplicar el consumo eléctrico de Aragón con nuevos centros de datos. El gobierno aprobó tres nuevos campus, aunque Amazon solo tiene disponible el 18% de la capacidad requerida.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
+    "published": "2026-12-06T10:30:25+00:00",
+    "event_id": "3d6f205e5340",
+    "sources": [
+     {
+      "title": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
+      "summary": "Amazon busca triplicar el consumo eléctrico de Aragón con nuevos centros de datos. El gobierno aprobó tres nuevos campus, aunque Amazon solo tiene disponible el 18% de la capacidad requerida.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
+      "published": "2026-12-06T10:30:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Wall Street prepares to pull an all-nighter on stock trading",
+    "summary": "NYSE and Nasdaq are extending opening hours to serve global investors. Wall Street prepares for round-the-clock stock trading operations.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+    "published": "2026-12-06T05:00:15+00:00",
+    "event_id": "1231bac298d9",
+    "sources": [
+     {
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "summary": "NYSE and Nasdaq are extending opening hours to serve global investors. Wall Street prepares for round-the-clock stock trading operations.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+      "published": "2026-12-06T05:00:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+    "summary": "The Federal Reserve and Bank of Canada are expected to begin year-end interest rate increases this week. Major central banks are tightening monetary policy as 2024 concludes.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+    "published": "2026-12-05T21:00:00+00:00",
+    "event_id": "e404825e18d4",
+    "sources": [
+     {
+      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "summary": "The Federal Reserve and Bank of Canada are expected to begin year-end interest rate increases this week. Major central banks are tightening monetary policy as 2024 concludes.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+      "published": "2026-12-05T21:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+    "summary": "Argentina enfrenta una nueva recesión con inflación estancada. Los motores económicos no generan suficiente fuerza para llegar a todos los hogares.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+    "published": "2026-12-06T04:30:01+00:00",
+    "event_id": "0af1d009ecd6",
+    "sources": [
+     {
+      "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+      "summary": "Argentina enfrenta una nueva recesión con inflación estancada. Los motores económicos no generan suficiente fuerza para llegar a todos los hogares.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+      "published": "2026-12-06T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "CIA Director Flags China Risks in Nvidia Scandal",
+    "summary": "CIA Director raised concerns about China risks related to Nvidia. Intelligence officials flagged potential security implications in the scandal.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
+    "published": "2026-12-06T13:24:40+00:00",
+    "event_id": "5a6d3676b4c6",
+    "sources": [
+     {
+      "title": "CIA Director Flags China Risks in Nvidia Scandal",
+      "summary": "CIA Director raised concerns about China risks related to Nvidia. Intelligence officials flagged potential security implications in the scandal.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
+      "published": "2026-12-06T13:24:40+00:00"
+     },
+     {
+      "title": "經濟部：研議擴大高階晶片等出口管制配套作法",
+      "summary": "台灣經濟部研議擴大高階晶片等出口管制配套作法。美國國會要求加強晶片管控，輝達執行長黃仁勳赴美接受聽證。",
+      "lang": "zh",
+      "source": "經濟日報 台灣",
+      "url": "https://money.udn.com/money/story/5612/9923701",
+      "published": "2026-12-06T12:45:31+00:00"
+     },
+     {
+      "title": "美众院警告美国企业不可过度依赖中国AI模型",
+      "summary": "美國眾議院警告企業過度依賴中國AI模型存風險。中國模型因成本低廉擴大市場份額，但數據安全與技術依賴引發關切。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/美众院警告美国企业不可过度依赖中国ai模型/a-80108009?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-06T08:00:00+00:00"
+     },
+     {
+      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+      "summary": "外媒報導Nvidia要求台灣AI伺服器合作夥伴暫停出貨，針對美國出口管制。仁寶、華碩發重訊澄清此事。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
+      "published": "2026-12-06T10:53:58+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "CIA Director Flags China Risks in Nvidia Scandal",
+    "previous_date": "2026-12-05",
+    "previous_event_id": "5a6d3676b4c6"
+   },
+   {
+    "title": "US official: China tested a new kind of space weapon nobody else has",
+    "summary": "A US official stated China tested a new space weapon type not yet developed by the United States. The capability represents a significant advancement in Chinese military space technology.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "published": "2026-12-05T20:24:32+00:00",
+    "event_id": "e60bd22b534c",
+    "sources": [
+     {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "summary": "A US official stated China tested a new space weapon type not yet developed by the United States. The capability represents a significant advancement in Chinese military space technology.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "published": "2026-12-05T20:24:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
+    "summary": "Xiaomi prevé que los usuarios mantendrán sus teléfonos dos años más. La crisis de memoria NAND y DRAM ha impactado precios en toda la cadena de suministro tecnológica.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
+    "published": "2026-12-06T12:30:23+00:00",
+    "event_id": "3020862a517a",
+    "sources": [
+     {
+      "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
+      "summary": "Xiaomi prevé que los usuarios mantendrán sus teléfonos dos años más. La crisis de memoria NAND y DRAM ha impactado precios en toda la cadena de suministro tecnológica.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
+      "published": "2026-12-06T12:30:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
+    "summary": "數位產業署澄清Taiwan Tongues ASR CE語音資料集爭議。示範語料取自國際開放語料庫，未用於模型訓練，授權改為CC0釋出。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181049",
+    "published": "2026-12-05T11:12:01+00:00",
+    "event_id": "3086959cd918",
+    "sources": [
+     {
+      "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
+      "summary": "數位產業署澄清Taiwan Tongues ASR CE語音資料集爭議。示範語料取自國際開放語料庫，未用於模型訓練，授權改為CC0釋出。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181049",
+      "published": "2026-12-05T11:12:01+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-05",
+    "previous_event_id": "3086959cd918"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "summary": "Hamas military chief Nafez Sabih was killed in a Gaza airstrike by the IDF. The military operation aimed to eliminate the threat he posed.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-06T12:17:02+00:00",
+    "event_id": "859a57d09925",
+    "sources": [
+     {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "Hamas military chief Nafez Sabih was killed in a Gaza airstrike by the IDF. The military operation aimed to eliminate the threat he posed.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T12:17:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "中國海警船發射水砲阻撓執法 菲律賓提出外交抗議",
+    "summary": "菲律賓海岸防衛隊在專屬經濟海域遭中國海警船危險逼近並發射水砲。菲律賓外交部已向中國提出外交抗議。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612060180.aspx",
+    "published": "2026-12-06T12:51:02+00:00",
+    "event_id": "affa1fa98a5f",
+    "sources": [
+     {
+      "title": "中國海警船發射水砲阻撓執法 菲律賓提出外交抗議",
+      "summary": "菲律賓海岸防衛隊在專屬經濟海域遭中國海警船危險逼近並發射水砲。菲律賓外交部已向中國提出外交抗議。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612060180.aspx",
+      "published": "2026-12-06T12:51:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+    "summary": "Israel's Eisenkot faces a Sunday deadline to form a government and end the Netanyahu era. If unsuccessful, he can request a 14-day extension from President Isaac Herzog.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+    "published": "2026-12-06T08:59:00+00:00",
+    "event_id": "2674a534da80",
+    "sources": [
+     {
+      "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+      "summary": "Israel's Eisenkot faces a Sunday deadline to form a government and end the Netanyahu era. If unsuccessful, he can request a 14-day extension from President Isaac Herzog.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+      "published": "2026-12-06T08:59:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Hezbollah says it is launching political campaign to defend its existence",
+    "summary": "Hezbollah announced a political campaign to defend its existence following days of supporter protests. The move marks a significant escalation of political tensions in Lebanon.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T18:55:01+00:00",
+    "event_id": "5512baa365ae",
+    "sources": [
+     {
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "summary": "Hezbollah announced a political campaign to defend its existence following days of supporter protests. The move marks a significant escalation of political tensions in Lebanon.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:55:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Syrian general behind 2013 chemical attacks detained in France",
+    "summary": "Syrian General Bassam Al-Hassan was detained in France on December 3 for his role in 2013 chemical attacks. He is the highest-ranking official prosecuted for the chemical weapons incidents.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/06/syrian-general-behind-2013-chemical-attacks-detained-in-france_6796132_4.html",
+    "published": "2026-12-06T00:23:52+00:00",
+    "event_id": "0cabde2abf6b",
+    "sources": [
+     {
+      "title": "Syrian general behind 2013 chemical attacks detained in France",
+      "summary": "Syrian General Bassam Al-Hassan was detained in France on December 3 for his role in 2013 chemical attacks. He is the highest-ranking official prosecuted for the chemical weapons incidents.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/06/syrian-general-behind-2013-chemical-attacks-detained-in-france_6796132_4.html",
+      "published": "2026-12-06T00:23:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "A US fighter jet pilot was rescued after being downed in the Strait of Hormuz. President Trump said the pilot is in good condition and the cause of the incident remains unclear.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T19:04:15+00:00",
+    "event_id": "00d160a730dc",
+    "sources": [
+     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "A US fighter jet pilot was rescued after being downed in the Strait of Hormuz. President Trump said the pilot is in good condition and the cause of the incident remains unclear.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T19:04:15+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-05",
+    "previous_event_id": "00d160a730dc"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Europe has 'no intention' of blockading Russia exclave, says French foreign minister",
+    "summary": "French Foreign Minister Jean-Noël Barrot stated Europe has no intention of blockading Russia's Kaliningrad exclave. The statement was made during a trip to Lithuania.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/06/europe-has-no-intention-of-blockading-russia-exclave-says-french-foreign-minister_6796497_4.html",
+    "published": "2026-12-06T13:44:22+00:00",
+    "event_id": "354b34cf7dc5",
+    "sources": [
+     {
+      "title": "Europe has 'no intention' of blockading Russia exclave, says French foreign minister",
+      "summary": "French Foreign Minister Jean-Noël Barrot stated Europe has no intention of blockading Russia's Kaliningrad exclave. The statement was made during a trip to Lithuania.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/06/europe-has-no-intention-of-blockading-russia-exclave-says-french-foreign-minister_6796497_4.html",
+      "published": "2026-12-06T13:44:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "823 migrants arrive in UK on small boats in daily record for 2026",
+    "summary": "A record 823 migrants arrived in the UK on small boats in a single day during 2026. The figure represents a surge despite overall small boat arrivals declining over a third compared to 2025.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/06/823-migrants-arrive-in-uk-on-small-boats-in-daily-record-for-2026_6796498_4.html",
+    "published": "2026-12-06T13:53:34+00:00",
+    "event_id": "f83597aef1f0",
+    "sources": [
+     {
+      "title": "823 migrants arrive in UK on small boats in daily record for 2026",
+      "summary": "A record 823 migrants arrived in the UK on small boats in a single day during 2026. The figure represents a surge despite overall small boat arrivals declining over a third compared to 2025.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/06/823-migrants-arrive-in-uk-on-small-boats-in-daily-record-for-2026_6796498_4.html",
+      "published": "2026-12-06T13:53:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
+    "summary": "TikTok retiró videos que promovían viajes irregulares en cayuco a Canarias tras un naufragio. La Policía Nacional de Senegal solicitó la eliminación de contenidos sobre migración irregular por mar.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
+    "published": "2026-12-06T12:17:00+00:00",
+    "event_id": "0a434238e7d7",
+    "sources": [
+     {
+      "title": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
+      "summary": "TikTok retiró videos que promovían viajes irregulares en cayuco a Canarias tras un naufragio. La Policía Nacional de Senegal solicitó la eliminación de contenidos sobre migración irregular por mar.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
+      "published": "2026-12-06T12:17:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+    "summary": "US Senate Democratic leader Chuck Schumer told the New York Times he will retire in 2028. Some Democrats have questioned his ability to win another term in New York.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+    "published": "2026-12-06T12:26:00+00:00",
+    "event_id": "b8d78b887cc4",
+    "sources": [
+     {
+      "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+      "summary": "US Senate Democratic leader Chuck Schumer told the New York Times he will retire in 2028. Some Democrats have questioned his ability to win another term in New York.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+      "published": "2026-12-06T12:26:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "summary": "The US military executed Fort Hood attacker Ivan Lopez by firing squad, the first military execution since 1961. The execution concluded a years-long legal battle.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T21:48:29+00:00",
+    "event_id": "65b4340dd35e",
+    "sources": [
+     {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The US military executed Fort Hood attacker Ivan Lopez by firing squad, the first military execution since 1961. The execution concluded a years-long legal battle.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T21:48:29+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US military executes Fort Hood attacker by firing squad",
+    "previous_date": "2026-12-05",
+    "previous_event_id": "65b4340dd35e"
+   },
+   {
+    "title": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+    "summary": "María Corina Machado y Edmundo González realizaron su primera convocatoria popular en Venezuela. Se registraron enfrentamientos entre chavistas y opositores durante el evento.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+    "published": "2026-12-06T01:36:52+00:00",
+    "event_id": "9b902982e6b6",
+    "sources": [
+     {
+      "title": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+      "summary": "María Corina Machado y Edmundo González realizaron su primera convocatoria popular en Venezuela. Se registraron enfrentamientos entre chavistas y opositores durante el evento.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+      "published": "2026-12-06T01:36:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
+    "summary": "普林斯頓大學研究團隊開發活體神經元運算系統，耗電量僅為AI的百萬分之一。該系統結合腦細胞與微電子技術。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
+    "published": "2026-12-06T09:00:16+00:00",
+    "event_id": "06a5e6dc6cd5",
+    "sources": [
+     {
+      "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
+      "summary": "普林斯頓大學研究團隊開發活體神經元運算系統，耗電量僅為AI的百萬分之一。該系統結合腦細胞與微電子技術。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
+      "published": "2026-12-06T09:00:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement on recently discovered cryptography vulnerabilities. Both companies stated the vulnerabilities pose no immediate threat despite federal agency concerns.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "published": "2026-12-05T20:22:40+00:00",
+    "event_id": "03ab832ce195",
+    "sources": [
+     {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement on recently discovered cryptography vulnerabilities. Both companies stated the vulnerabilities pose no immediate threat despite federal agency concerns.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-05T20:22:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped paying subscription revenue to fully AI-generated music tracks. The platform has not removed or completely demonetized AI-generated music content.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "published": "2026-12-05T18:51:03+00:00",
+    "event_id": "ad0bab3d154f",
+    "sources": [
+     {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped paying subscription revenue to fully AI-generated music tracks. The platform has not removed or completely demonetized AI-generated music content.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-05T18:51:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+    "summary": "The James Webb Space Telescope discovered the universe's oldest mysterious 'little red dot' yet recorded. Scientists remain uncertain about the nature and composition of these enigmatic cosmic structures.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+    "published": "2026-12-05T12:00:00+00:00",
+    "event_id": "a3a2f9c1c809",
+    "sources": [
+     {
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "summary": "The James Webb Space Telescope discovered the universe's oldest mysterious 'little red dot' yet recorded. Scientists remain uncertain about the nature and composition of these enigmatic cosmic structures.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+      "published": "2026-12-05T12:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "summary": "Steam's cancellation of Next Fest has left indie developers in financial crisis. Developers near insolvency cannot wait four months for the next opportunity to showcase their games.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "published": "2026-12-06T12:15:42+00:00",
+    "event_id": "35b2ebacda12",
+    "sources": [
+     {
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Steam's cancellation of Next Fest has left indie developers in financial crisis. Developers near insolvency cannot wait four months for the next opportunity to showcase their games.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published": "2026-12-06T12:15:42+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
