@@ -1,0 +1,843 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T17:26:59.661040+00:00",
+ "mode": "full",
+ "cost_usd": 0.05,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0195
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-06",
+  "articles": 36,
+  "uncompared_articles": 0,
+  "events": 34,
+  "cost_usd": 0.0176
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows",
+    "summary": "OPEC's crude oil production declined last month as Saudi Arabia reduced output amid Persian Gulf tensions. The drop marks a retreat from recent wartime production highs.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows",
+    "published": "2026-12-07T17:06:21+00:00",
+    "event_id": "1c860870b8a6",
+    "sources": [
+     {
+      "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows",
+      "summary": "OPEC's crude oil production declined last month as Saudi Arabia reduced output amid Persian Gulf tensions. The drop marks a retreat from recent wartime production highs.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows",
+      "published": "2026-12-07T17:06:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japanese state-backed lender partners with Temasek for ASEAN buyout fund",
+    "summary": "Japan's state-backed lender partnered with Temasek to establish an ASEAN buyout fund. The collaboration aims to expand investment opportunities in Southeast Asian markets.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/finance/japanese-state-backed-lender-partners-with-temasek-for-asean-buyout-fund",
+    "published": null,
+    "event_id": "0ab8d6c595fa",
+    "sources": [
+     {
+      "title": "Japanese state-backed lender partners with Temasek for ASEAN buyout fund",
+      "summary": "Japan's state-backed lender partnered with Temasek to establish an ASEAN buyout fund. The collaboration aims to expand investment opportunities in Southeast Asian markets.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/japanese-state-backed-lender-partners-with-temasek-for-asean-buyout-fund",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "七千亿市值泡汤 恒大汽车难逃退市命运",
+    "summary": "恒大汽车市值蒸发超7000亿港元，已停止造车业务并背负数百亿元债务。从港交所退市的可能性极大。",
+    "lang": "zh",
+    "source": "FT中文网",
+    "url": "https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52",
+    "published": "2026-12-06T16:00:00+00:00",
+    "event_id": "ac332b186b4f",
+    "sources": [
+     {
+      "title": "七千亿市值泡汤 恒大汽车难逃退市命运",
+      "summary": "恒大汽车市值蒸发超7000亿港元，已停止造车业务并背负数百亿元债务。从港交所退市的可能性极大。",
+      "lang": "zh",
+      "source": "FT中文网",
+      "url": "https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52",
+      "published": "2026-12-06T16:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Vice-Premier Zhang Guoqing replaces ousted Shanghai party chief",
+    "summary": "Vice-Premier Zhang Guoqing was appointed Shanghai Communist Party secretary, replacing Chen Jining. Chen has been placed under investigation for undisclosed reasons.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
+    "published": "2026-12-07T10:09:38+00:00",
+    "event_id": "a82fa47bf47d",
+    "sources": [
+     {
+      "title": "Vice-Premier Zhang Guoqing replaces ousted Shanghai party chief",
+      "summary": "Vice-Premier Zhang Guoqing was appointed Shanghai Communist Party secretary, replacing Chen Jining. Chen has been placed under investigation for undisclosed reasons.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
+      "published": "2026-12-07T10:09:38+00:00"
+     },
+     {
+      "title": "China picks Vice Premier Zhang to replace ousted Shanghai party chief",
+      "summary": "China appointed Vice Premier Zhang to replace the ousted Shanghai party chief. The move reflects leadership changes within the Communist Party structure.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/china-picks-vice-premier-zhang-to-replace-ousted-shanghai-party-chief",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Eisenkot succeeds in forming new Israeli government to succeed Netanyahu",
+    "summary": "Former Israeli military chief Eisenkot secured government formation, poised to become prime minister. He will replace Benjamin Netanyahu if Knesset confirms the transition.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/07/eisenkot-succeeds-in-forming-new-israeli-government-to-succeed-netanyahu_6797122_4.html",
+    "published": "2026-12-07T07:50:48+00:00",
+    "event_id": "2674a534da80",
+    "sources": [
+     {
+      "title": "Eisenkot succeeds in forming new Israeli government to succeed Netanyahu",
+      "summary": "Former Israeli military chief Eisenkot secured government formation, poised to become prime minister. He will replace Benjamin Netanyahu if Knesset confirms the transition.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/07/eisenkot-succeeds-in-forming-new-israeli-government-to-succeed-netanyahu_6797122_4.html",
+      "published": "2026-12-07T07:50:48+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Eisenkot succeeds in forming new Israeli government to succeed Netanyahu",
+    "previous_date": "2026-12-06",
+    "previous_event_id": "2674a534da80"
+   },
+   {
+    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "summary": "Iran-backed Houthis attacked a Riyadh skyscraper in their latest high-profile strike. The assault marks continued rebel activity from neighboring Yemen.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "published": "2026-12-06T17:13:38+00:00",
+    "event_id": "8fddb83a77c5",
+    "sources": [
+     {
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "summary": "Iran-backed Houthis attacked a Riyadh skyscraper in their latest high-profile strike. The assault marks continued rebel activity from neighboring Yemen.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "published": "2026-12-06T17:13:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israeli strike kills Hamas military chief in Gaza",
+    "summary": "An Israeli military strike killed a Hamas military chief in Gaza. The operation occurs as Trump administration negotiates potential disarmament and troop withdrawal terms.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "published": "2026-12-06T14:55:35+00:00",
+    "event_id": "859a57d09925",
+    "sources": [
+     {
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "summary": "An Israeli military strike killed a Hamas military chief in Gaza. The operation occurs as Trump administration negotiates potential disarmament and troop withdrawal terms.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "published": "2026-12-06T14:55:35+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-06",
+    "previous_event_id": "859a57d09925"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+    "summary": "The incoming ECB president pledged decisive action to combat bond market turmoil. He stressed that inflation-fighting efforts cannot be compromised by government financing needs.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+    "published": "2026-12-07T16:20:11+00:00",
+    "event_id": "759660a0fa7b",
+    "sources": [
+     {
+      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+      "summary": "The incoming ECB president pledged decisive action to combat bond market turmoil. He stressed that inflation-fighting efforts cannot be compromised by government financing needs.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+      "published": "2026-12-07T16:20:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bruselas culmina la reforma que facilitará las fusiones para crear grandes empresas europeas",
+    "summary": "Bruselas culmina una reforma que facilitará fusiones corporativas en Europa. Ribera presenta los nuevos criterios de la Comisión para examinar operaciones empresariales.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
+    "published": "2026-12-07T04:45:01+00:00",
+    "event_id": "073fc1cb9e6d",
+    "sources": [
+     {
+      "title": "Bruselas culmina la reforma que facilitará las fusiones para crear grandes empresas europeas",
+      "summary": "Bruselas culmina una reforma que facilitará fusiones corporativas en Europa. Ribera presenta los nuevos criterios de la Comisión para examinar operaciones empresariales.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
+      "published": "2026-12-07T04:45:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "France’s Lecornu Pledges Student Spending in Budget Endgame",
+    "summary": "French Prime Minister Lecornu pledged increased education spending to address student protests. The measure aims to prevent budget crisis and government collapse.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/france-s-lecornu-pledges-student-spending-in-budget-endgame",
+    "published": "2026-12-07T17:04:50+00:00",
+    "event_id": "a01f4a1f2433",
+    "sources": [
+     {
+      "title": "France’s Lecornu Pledges Student Spending in Budget Endgame",
+      "summary": "French Prime Minister Lecornu pledged increased education spending to address student protests. The measure aims to prevent budget crisis and government collapse.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/france-s-lecornu-pledges-student-spending-in-budget-endgame",
+      "published": "2026-12-07T17:04:50+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia Business Lobby Head Open to Lifting Nabiullina Term Limit",
+    "summary": "Russia's business lobby head expressed openness to lifting term limits for central bank Governor Nabiullina. Growing official support suggests potential legal changes ahead.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/russia-business-lobby-head-open-to-lifting-nabiullina-term-limit",
+    "published": "2026-12-07T14:16:21+00:00",
+    "event_id": "d1c2c55542d7",
+    "sources": [
+     {
+      "title": "Russia Business Lobby Head Open to Lifting Nabiullina Term Limit",
+      "summary": "Russia's business lobby head expressed openness to lifting term limits for central bank Governor Nabiullina. Growing official support suggests potential legal changes ahead.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/russia-business-lobby-head-open-to-lifting-nabiullina-term-limit",
+      "published": "2026-12-07T14:16:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+    "summary": "Germany's far-right AfD prepares to govern its first state amid growing resistance. Immigrants, churches and civil society organizations are mobilizing in opposition.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+    "published": "2026-12-07T15:38:13+00:00",
+    "event_id": "50ad4f59abb1",
+    "sources": [
+     {
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "summary": "Germany's far-right AfD prepares to govern its first state amid growing resistance. Immigrants, churches and civil society organizations are mobilizing in opposition.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "published": "2026-12-07T15:38:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+    "summary": "Romania rejected Russian demands for NATO troops to leave Eastern Europe. Moscow seeks to include broader European security discussions in Ukraine peace negotiations.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
+    "published": "2026-12-07T17:03:30+00:00",
+    "event_id": "b6943af55df4",
+    "sources": [
+     {
+      "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+      "summary": "Romania rejected Russian demands for NATO troops to leave Eastern Europe. Moscow seeks to include broader European security discussions in Ukraine peace negotiations.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
+      "published": "2026-12-07T17:03:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Zelenskyy says Russia 'now at its weakest on the battlefield in years'",
+    "summary": "Ukrainian President Zelenskyy visited the UK and stated Russia is now weakest on the battlefield in years. The visit aims to strengthen cooperation with London.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/world/zelenskyy-russia-ukraine-uk-visit-burnham-weakest-6618186",
+    "published": "2026-12-07T16:39:26+00:00",
+    "event_id": "ec6b5ccc1aef",
+    "sources": [
+     {
+      "title": "Zelenskyy says Russia 'now at its weakest on the battlefield in years'",
+      "summary": "Ukrainian President Zelenskyy visited the UK and stated Russia is now weakest on the battlefield in years. The visit aims to strengthen cooperation with London.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/world/zelenskyy-russia-ukraine-uk-visit-burnham-weakest-6618186",
+      "published": "2026-12-07T16:39:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "UK to supply Ukraine with more long-range missiles, Burnham says during Zelensky visit",
+    "summary": "UK Prime Minister Burnham announced a significant package of long-range cruise missiles for Ukraine starting next month. The commitment strengthens British military support.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit",
+    "published": "2026-12-07T17:06:52+00:00",
+    "event_id": "d21d4883ccb3",
+    "sources": [
+     {
+      "title": "UK to supply Ukraine with more long-range missiles, Burnham says during Zelensky visit",
+      "summary": "UK Prime Minister Burnham announced a significant package of long-range cruise missiles for Ukraine starting next month. The commitment strengthens British military support.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit",
+      "published": "2026-12-07T17:06:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "summary": "Tesla and SpaceX ended merger discussions due to valuation disagreements. Tesla dissolved its special merger committee formed to handle the transaction.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "published": "2026-12-07T14:09:15+00:00",
+    "event_id": "f2ab25699fe3",
+    "sources": [
+     {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla and SpaceX ended merger discussions due to valuation disagreements. Tesla dissolved its special merger committee formed to handle the transaction.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "published": "2026-12-07T14:09:15+00:00"
+     },
+     {
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "summary": "Tesla and SpaceX ended merger talks over disagreements on company valuation. Elon Musk's companies failed to reach consensus on transaction terms.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+      "published": "2026-12-07T15:52:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nvidia shares fall 5% after delay to quarterly report",
+    "summary": "Nvidia shares fell 5% following a delayed quarterly report filing. The decline adds pressure on broader technology sector valuations.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+    "published": "2026-12-07T16:00:23+00:00",
+    "event_id": "256a016885e2",
+    "sources": [
+     {
+      "title": "Nvidia shares fall 5% after delay to quarterly report",
+      "summary": "Nvidia shares fell 5% following a delayed quarterly report filing. The decline adds pressure on broader technology sector valuations.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "published": "2026-12-07T16:00:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "官员称中国借助AI技术攻击多个美国机构",
+    "summary": "中国借助人工智能技术攻击美国中情局和联邦调查局等多个机构的敏感网络。多地同时成功入侵表明AI正增强中国黑客的攻击能力。",
+    "lang": "zh",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/usa/20261207/ai-china-computer-security/?utm_source=RSS",
+    "published": "2026-12-07T04:10:53+00:00",
+    "event_id": "597a467c9ad3",
+    "sources": [
+     {
+      "title": "官员称中国借助AI技术攻击多个美国机构",
+      "summary": "中国借助人工智能技术攻击美国中情局和联邦调查局等多个机构的敏感网络。多地同时成功入侵表明AI正增强中国黑客的攻击能力。",
+      "lang": "zh",
+      "source": "纽约时报中文网",
+      "url": "https://cn.nytimes.com/usa/20261207/ai-china-computer-security/?utm_source=RSS",
+      "published": "2026-12-07T04:10:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+    "summary": "电商数据服务商Triple Whale遭黑客利用ARTEX框架发动攻击，约三分之一企业客户受波及。黑客可能获得7.4万家商家的员工邮箱地址。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181081",
+    "published": "2026-12-07T08:12:02+00:00",
+    "event_id": "5da78a27eecc",
+    "sources": [
+     {
+      "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+      "summary": "电商数据服务商Triple Whale遭黑客利用ARTEX框架发动攻击，约三分之一企业客户受波及。黑客可能获得7.4万家商家的员工邮箱地址。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181081",
+      "published": "2026-12-07T08:12:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+    "summary": "MCP参考服务器发布2.7版本，修补32项安全漏洞包括5项重大漏洞。攻击者可利用篡改Git库配置在AI代理执行操作时运行未授权程序。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181084",
+    "published": "2026-12-07T10:12:59+00:00",
+    "event_id": "0c4021590499",
+    "sources": [
+     {
+      "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+      "summary": "MCP参考服务器发布2.7版本，修补32项安全漏洞包括5项重大漏洞。攻击者可利用篡改Git库配置在AI代理执行操作时运行未授权程序。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181084",
+      "published": "2026-12-07T10:12:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "尋找第二個地球的眼睛，NASA 揭露宜居世界天文台高解析成像儀設計概念",
+    "summary": "NASA公布宜居世界天文台高解析成像仪设计概念，用于寻找第二个地球。该项目是NASA规划的下一代旗舰天文物理任务。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/07/nasa-habitable-worlds-observatory/",
+    "published": "2026-12-07T13:26:39+00:00",
+    "event_id": "e5be6d6eab8e",
+    "sources": [
+     {
+      "title": "尋找第二個地球的眼睛，NASA 揭露宜居世界天文台高解析成像儀設計概念",
+      "summary": "NASA公布宜居世界天文台高解析成像仪设计概念，用于寻找第二个地球。该项目是NASA规划的下一代旗舰天文物理任务。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/07/nasa-habitable-worlds-observatory/",
+      "published": "2026-12-07T13:26:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "summary": "OpenAI's chief scientist warned about establishing limits on AI development progress. He expressed growing concerns about future technological scenarios.",
+    "lang": "en",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "published": "2026-12-07T11:21:08+00:00",
+    "event_id": "c3e2f9fc7676",
+    "sources": [
+     {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "OpenAI's chief scientist warned about establishing limits on AI development progress. He expressed growing concerns about future technological scenarios.",
+      "lang": "en",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "published": "2026-12-07T11:21:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "DoorDash data breach leaks over 273M users’ addresses",
+    "summary": "DoorDash data breach exposed over 273 million users' addresses and contact information. The leaked data included names, home addresses, emails and phone numbers.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+    "published": "2026-12-07T14:33:53+00:00",
+    "event_id": "2f20601620fd",
+    "sources": [
+     {
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "summary": "DoorDash data breach exposed over 273 million users' addresses and contact information. The leaked data included names, home addresses, emails and phone numbers.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "published": "2026-12-07T14:33:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "summary": "OpenAI sought to dismiss school shooting lawsuits after a judge rejected sealing ChatGPT conversations. The company denied legal responsibility in the litigation.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "published": "2026-12-07T15:47:33+00:00",
+    "event_id": "01fef3f40621",
+    "sources": [
+     {
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI sought to dismiss school shooting lawsuits after a judge rejected sealing ChatGPT conversations. The company denied legal responsibility in the litigation.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "published": "2026-12-07T15:47:33+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Mexico raises minimum wage by double digits for ninth time",
+    "summary": "Mexico raised minimum wage by double digits for the ninth consecutive time, reaching $17.55 daily. Some economists warn rapid increases could harm formal job creation.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
+    "published": "2026-12-07T16:06:58+00:00",
+    "event_id": "67fe103eac4b",
+    "sources": [
+     {
+      "title": "Mexico raises minimum wage by double digits for ninth time",
+      "summary": "Mexico raised minimum wage by double digits for the ninth consecutive time, reaching $17.55 daily. Some economists warn rapid increases could harm formal job creation.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
+      "published": "2026-12-07T16:06:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chile Prices Rise More Than Forecast Ahead of Rate Decision",
+    "summary": "Chile's November consumer prices rose above forecast, pressuring the central bank toward rate increases. The inflation surge contradicts ongoing economic downturn concerns.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/chile-prices-rise-more-than-forecast-before-key-rate-decision",
+    "published": "2026-12-07T11:15:15+00:00",
+    "event_id": "496c3012f757",
+    "sources": [
+     {
+      "title": "Chile Prices Rise More Than Forecast Ahead of Rate Decision",
+      "summary": "Chile's November consumer prices rose above forecast, pressuring the central bank toward rate increases. The inflation surge contradicts ongoing economic downturn concerns.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/chile-prices-rise-more-than-forecast-before-key-rate-decision",
+      "published": "2026-12-07T11:15:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "U.S. to allow Chinese critical minerals despite Trump ban",
+    "summary": "The US will allow Chinese critical minerals imports despite Trump administration priorities. Industry capacity constraints have necessitated the exception to the broader ban policy.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/",
+    "published": "2026-12-07T11:24:00+00:00",
+    "event_id": "c1d98ebde3b9",
+    "sources": [
+     {
+      "title": "U.S. to allow Chinese critical minerals despite Trump ban",
+      "summary": "The US will allow Chinese critical minerals imports despite Trump administration priorities. Industry capacity constraints have necessitated the exception to the broader ban policy.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/",
+      "published": "2026-12-07T11:24:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Dutch minister to make urgent trip to Washington over ASML curbs",
+    "summary": "Dutch trade minister will urgently visit Washington this week regarding ASML curbs. The trip aims to convince US officials to abandon proposed restrictions on the tech company.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377189/dutch-minister-make-urgent-trip-washington-over-asml-curbs",
+    "published": "2026-12-07T16:32:45+00:00",
+    "event_id": "2ed9b95458ae",
+    "sources": [
+     {
+      "title": "Dutch minister to make urgent trip to Washington over ASML curbs",
+      "summary": "Dutch trade minister will urgently visit Washington this week regarding ASML curbs. The trip aims to convince US officials to abandon proposed restrictions on the tech company.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377189/dutch-minister-make-urgent-trip-washington-over-asml-curbs",
+      "published": "2026-12-07T16:32:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "US Federal Government Employment Drops to Lowest Since 1960s",
+    "summary": "US federal employment fell to its lowest level since the 1960s in November. The decline reflects President Trump's efforts to reshape the government workforce.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-federal-government-employment-drops-to-lowest-since-1960s",
+    "published": "2026-12-07T14:45:02+00:00",
+    "event_id": "ab1bd04fe756",
+    "sources": [
+     {
+      "title": "US Federal Government Employment Drops to Lowest Since 1960s",
+      "summary": "US federal employment fell to its lowest level since the 1960s in November. The decline reflects President Trump's efforts to reshape the government workforce.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-federal-government-employment-drops-to-lowest-since-1960s",
+      "published": "2026-12-07T14:45:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump’s fee, China strategy, security lapses: inside Nvidia CEO’s closed-door grilling",
+    "summary": "A 253-page congressional transcript of Nvidia CEO Jensen Huang's testimony revealed inquiries into the chipmaker's practices. The documents fuel ongoing legislative investigations.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+    "published": "2026-12-07T14:30:12+00:00",
+    "event_id": "8846fd34e5d7",
+    "sources": [
+     {
+      "title": "Trump’s fee, China strategy, security lapses: inside Nvidia CEO’s closed-door grilling",
+      "summary": "A 253-page congressional transcript of Nvidia CEO Jensen Huang's testimony revealed inquiries into the chipmaker's practices. The documents fuel ongoing legislative investigations.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+      "published": "2026-12-07T14:30:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Windows免費工具Q-Dir及DesktopOK遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
+    "summary": "Windows免费工具Q-Dir和DesktopOK遭供应链攻击，微软揭露攻击者分阶段部署两种后门程序。黑客通过篡改官方安装档散布Python远程访问木马。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181085",
+    "published": "2026-12-07T09:12:01+00:00",
+    "event_id": "e220f2a8a3f4",
+    "sources": [
+     {
+      "title": "Windows免費工具Q-Dir及DesktopOK遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
+      "summary": "Windows免费工具Q-Dir和DesktopOK遭供应链攻击，微软揭露攻击者分阶段部署两种后门程序。黑客通过篡改官方安装档散布Python远程访问木马。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181085",
+      "published": "2026-12-07T09:12:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "LG’s battery business resumes partial production after cyberattack",
+    "summary": "LG Energy Solution resumed partial production at seven of fifteen facilities after a cyberattack. The global shutdown forced significant operational disruptions.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+    "published": "2026-12-07T14:18:44+00:00",
+    "event_id": "a8cad609b240",
+    "sources": [
+     {
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "summary": "LG Energy Solution resumed partial production at seven of fifteen facilities after a cyberattack. The global shutdown forced significant operational disruptions.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "published": "2026-12-07T14:18:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Huawei ya tiene 100 millones de dispositivos sin Android ni iOS: ahora viene verdaderamente lo difícil",
+    "summary": "Huawei alcanzó 100 millones de dispositivos sin Android ni iOS tras el veto estadounidense. La empresa enfrenta ahora desafíos significativos en su ecosistema propio.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+    "published": "2026-12-07T16:00:21+00:00",
+    "event_id": "831647775961",
+    "sources": [
+     {
+      "title": "Huawei ya tiene 100 millones de dispositivos sin Android ni iOS: ahora viene verdaderamente lo difícil",
+      "summary": "Huawei alcanzó 100 millones de dispositivos sin Android ni iOS tras el veto estadounidense. La empresa enfrenta ahora desafíos significativos en su ecosistema propio.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+      "published": "2026-12-07T16:00:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "El CNI descarta riesgos inmediatos por el hallazgo de Anthropic sobre el cifrado. Lo que le preocupa es el calendario",
+    "summary": "El CNI descarta riesgos inmediatos por el hallazgo de Anthropic sobre cifrado. El organismo cripta preocupaciones sobre el calendario de seguridad.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+    "published": "2026-12-07T13:30:27+00:00",
+    "event_id": "03ab832ce195",
+    "sources": [
+     {
+      "title": "El CNI descarta riesgos inmediatos por el hallazgo de Anthropic sobre el cifrado. Lo que le preocupa es el calendario",
+      "summary": "El CNI descarta riesgos inmediatos por el hallazgo de Anthropic sobre cifrado. El organismo cripta preocupaciones sobre el calendario de seguridad.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+      "published": "2026-12-07T13:30:27+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-06",
+    "previous_event_id": "03ab832ce195"
+   }
+  ]
+ }
+}
