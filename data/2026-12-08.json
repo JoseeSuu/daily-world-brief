@@ -1,0 +1,881 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T17:02:40.203877+00:00",
+ "mode": "full",
+ "cost_usd": 0.0498,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0188
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-07",
+  "articles": 37,
+  "uncompared_articles": 0,
+  "events": 36,
+  "cost_usd": 0.0186
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|europa": [
+   {
+    "title": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+    "summary": "La Comisión Europea impone regulaciones más estrictas a los servicios en nube de Microsoft y Amazon para prevenir abuso de mercado dado su dominio actual.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+    "published": "2026-12-08T12:19:20+00:00",
+    "event_id": "44d9c69c3c51",
+    "sources": [
+     {
+      "title": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+      "summary": "La Comisión Europea impone regulaciones más estrictas a los servicios en nube de Microsoft y Amazon para prevenir abuso de mercado dado su dominio actual.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+      "published": "2026-12-08T12:19:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Ireland Dismisses Proposed EU-Wide Digital Tax as Nonstarter",
+    "summary": "Ireland's Minister Richmond opposed proposed EU-wide digital services tax as funding mechanism for the bloc's next seven-year budget framework.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/ireland-dismisses-proposed-eu-wide-digital-tax-as-nonstarter",
+    "published": "2026-12-08T15:31:55+00:00",
+    "event_id": "b351d89e3269",
+    "sources": [
+     {
+      "title": "Ireland Dismisses Proposed EU-Wide Digital Tax as Nonstarter",
+      "summary": "Ireland's Minister Richmond opposed proposed EU-wide digital services tax as funding mechanism for the bloc's next seven-year budget framework.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/ireland-dismisses-proposed-eu-wide-digital-tax-as-nonstarter",
+      "published": "2026-12-08T15:31:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Europe Faces Competition to Retain BIS Top Job After De Cos",
+    "summary": "Europe faces competition to retain top position at Bank for International Settlements after Pablo Hernandez de Cos departs to lead European Central Bank.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/europe-faces-competition-to-retain-bis-top-job-after-de-cos",
+    "published": "2026-12-08T15:28:15+00:00",
+    "event_id": "630aba2ccdee",
+    "sources": [
+     {
+      "title": "Europe Faces Competition to Retain BIS Top Job After De Cos",
+      "summary": "Europe faces competition to retain top position at Bank for International Settlements after Pablo Hernandez de Cos departs to lead European Central Bank.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/europe-faces-competition-to-retain-bis-top-job-after-de-cos",
+      "published": "2026-12-08T15:28:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+    "summary": "La Reserva Federal se prepara para subir tipos de interés mientras enfrenta señales contradictorias del mercado laboral e inflación persistente, a pesar de presión política para bajarlos.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+    "published": "2026-12-08T04:30:01+00:00",
+    "event_id": "57c713f70b05",
+    "sources": [
+     {
+      "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+      "summary": "La Reserva Federal se prepara para subir tipos de interés mientras enfrenta señales contradictorias del mercado laboral e inflación persistente, a pesar de presión política para bajarlos.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+      "published": "2026-12-08T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
+    "summary": "New York's socialist mayor proposed $8 billion in new taxes on the city's wealthiest residents to address cost-of-living crisis.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
+    "published": "2026-12-08T15:54:34+00:00",
+    "event_id": "b1cfb45329ee",
+    "sources": [
+     {
+      "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
+      "summary": "New York's socialist mayor proposed $8 billion in new taxes on the city's wealthiest residents to address cost-of-living crisis.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
+      "published": "2026-12-08T15:54:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Trade Deficit Widens as Technology Import Surge Continues",
+    "summary": "US trade deficit widened in October as technology-related capital goods imports continued to surge, outpacing exports.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues",
+    "published": "2026-12-08T13:32:28+00:00",
+    "event_id": "5f6e3713b046",
+    "sources": [
+     {
+      "title": "US Trade Deficit Widens as Technology Import Surge Continues",
+      "summary": "US trade deficit widened in October as technology-related capital goods imports continued to surge, outpacing exports.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues",
+      "published": "2026-12-08T13:32:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Labor Productivity Increases at Fastest Pace Since 2020",
+    "summary": "US labor productivity rose in third quarter at fastest pace since 2020, signaling AI investments increasingly drive economic growth.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020",
+    "published": "2026-12-08T15:19:36+00:00",
+    "event_id": "fc3b58c9ce7b",
+    "sources": [
+     {
+      "title": "US Labor Productivity Increases at Fastest Pace Since 2020",
+      "summary": "US labor productivity rose in third quarter at fastest pace since 2020, signaling AI investments increasingly drive economic growth.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020",
+      "published": "2026-12-08T15:19:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+    "summary": "Brazilian assets slumped after President Lula's fiscal package was deemed insufficient to address the country's mounting budget concerns.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints",
+    "published": "2026-12-08T13:57:30+00:00",
+    "event_id": "4d23255a43da",
+    "sources": [
+     {
+      "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+      "summary": "Brazilian assets slumped after President Lula's fiscal package was deemed insufficient to address the country's mounting budget concerns.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints",
+      "published": "2026-12-08T13:57:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel",
+    "summary": "Eisenkot inicia su proceso de investidura en Israel, aunque algunos diputados de su bloque consideran votar en contra debido a pactos con partidos ultraortodoxos y árabes.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-07/eisenkot-inicia-el-tortuoso-camino-para-asegurarse-la-investidura-en-israel.html",
+    "published": "2026-12-07T18:10:26+00:00",
+    "event_id": "2674a534da80",
+    "sources": [
+     {
+      "title": "Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel",
+      "summary": "Eisenkot inicia su proceso de investidura en Israel, aunque algunos diputados de su bloque consideran votar en contra debido a pactos con partidos ultraortodoxos y árabes.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-07/eisenkot-inicia-el-tortuoso-camino-para-asegurarse-la-investidura-en-israel.html",
+      "published": "2026-12-07T18:10:26+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel",
+    "previous_date": "2026-12-07",
+    "previous_event_id": "2674a534da80"
+   },
+   {
+    "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
+    "summary": "US Treasury Secretary Bessent warned Iran of a devastating response if it continues hostile actions against America and allies, escalating sanctions pressure.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
+    "published": "2026-12-08T16:10:35+00:00",
+    "event_id": "78d17f0dd4fb",
+    "sources": [
+     {
+      "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
+      "summary": "US Treasury Secretary Bessent warned Iran of a devastating response if it continues hostile actions against America and allies, escalating sanctions pressure.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
+      "published": "2026-12-08T16:10:35+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026",
+    "summary": "Xi Jinping and Donald Trump unlikely to announce breakthroughs when meeting in Miami next week amid renewed US-China tensions over key issues.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
+    "published": "2026-12-08T15:00:07+00:00",
+    "event_id": "a1e93b38912c",
+    "sources": [
+     {
+      "title": "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026",
+      "summary": "Xi Jinping and Donald Trump unlikely to announce breakthroughs when meeting in Miami next week amid renewed US-China tensions over key issues.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
+      "published": "2026-12-08T15:00:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+    "summary": "Hezbollah has protested for over a week in Beirut, blocking roads and burning tires, raising concerns about potential escalation into civil conflict.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-08T16:20:00+00:00",
+    "event_id": "1cc3ad245aba",
+    "sources": [
+     {
+      "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+      "summary": "Hezbollah has protested for over a week in Beirut, blocking roads and burning tires, raising concerns about potential escalation into civil conflict.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-08T16:20:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pakistan attacks Afghan site after terror attack on mine project",
+    "summary": "Pakistan struck an Afghan site in Nimroz province, claiming to kill dozens of militants after Islamabad blamed an assault on a Pakistani mining project.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-08T12:49:00+00:00",
+    "event_id": "37e478666936",
+    "sources": [
+     {
+      "title": "Pakistan attacks Afghan site after terror attack on mine project",
+      "summary": "Pakistan struck an Afghan site in Nimroz province, claiming to kill dozens of militants after Islamabad blamed an assault on a Pakistani mining project.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-08T12:49:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "French Premier Risks No-Confidence Vote to Pass Budget",
+    "summary": "French Prime Minister Lecornu will bypass parliamentary vote to adopt budget using decree, triggering no-confidence motions dependent on far-right support.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster",
+    "published": "2026-12-08T15:52:05+00:00",
+    "event_id": "a01f4a1f2433",
+    "sources": [
+     {
+      "title": "French Premier Risks No-Confidence Vote to Pass Budget",
+      "summary": "French Prime Minister Lecornu will bypass parliamentary vote to adopt budget using decree, triggering no-confidence motions dependent on far-right support.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster",
+      "published": "2026-12-08T15:52:05+00:00"
+     },
+     {
+      "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+      "summary": "El Gobierno francés recurre al decreto para aprobar presupuestos, arriesgándose a una moción de censura de la izquierda y dependiendo de la ultraderecha de Marine Le Pen para sobrevivir.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+      "published": "2026-12-08T16:51:08+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "French Premier Risks No-Confidence Vote to Pass Budget",
+    "previous_date": "2026-12-07",
+    "previous_event_id": "a01f4a1f2433"
+   },
+   {
+    "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
+    "summary": "British MPs backed legislation to overhaul Brexit and partially align UK with EU rules under Andy Burnham's deal, defeating Conservative and Reform UK opposition.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
+    "published": "2026-12-07T22:58:55+00:00",
+    "event_id": "32e7b6da3717",
+    "sources": [
+     {
+      "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
+      "summary": "British MPs backed legislation to overhaul Brexit and partially align UK with EU rules under Andy Burnham's deal, defeating Conservative and Reform UK opposition.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
+      "published": "2026-12-07T22:58:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Far right takes power in German state for first time since World War Two",
+    "summary": "Germany's far-right AfD took power in state for first time since WWII as Ulrich Siegmund became Saxony-Anhalt leader, prompting chancellor's warning.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T16:56:50+00:00",
+    "event_id": "50ad4f59abb1",
+    "sources": [
+     {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's far-right AfD took power in state for first time since WWII as Ulrich Siegmund became Saxony-Anhalt leader, prompting chancellor's warning.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:56:50+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Far right takes power in German state for first time since World War Two",
+    "previous_date": "2026-12-07",
+    "previous_event_id": "50ad4f59abb1"
+   },
+   {
+    "title": "War in Ukraine: Russian strikes target Kyiv's essential infrastructure",
+    "summary": "Russia intensified strikes on Kyiv's infrastructure including water and sewage systems, raising public health crisis concerns beyond electricity and heating targets.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/08/war-in-ukraine-russian-strikes-target-kyiv-s-essential-infrastructure_6798475_4.html",
+    "published": "2026-12-08T11:05:18+00:00",
+    "event_id": "9417328d457e",
+    "sources": [
+     {
+      "title": "War in Ukraine: Russian strikes target Kyiv's essential infrastructure",
+      "summary": "Russia intensified strikes on Kyiv's infrastructure including water and sewage systems, raising public health crisis concerns beyond electricity and heating targets.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/08/war-in-ukraine-russian-strikes-target-kyiv-s-essential-infrastructure_6798475_4.html",
+      "published": "2026-12-08T11:05:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "Bank of Korea head defends raising rates in face of AI boom",
+    "summary": "South Korea's central bank head defended raising rates three times since July amid AI chip boom, seeking to distribute semiconductor windfall across the economy.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+    "published": "2026-12-08T12:42:10+00:00",
+    "event_id": "580a9933508c",
+    "sources": [
+     {
+      "title": "Bank of Korea head defends raising rates in face of AI boom",
+      "summary": "South Korea's central bank head defended raising rates three times since July amid AI chip boom, seeking to distribute semiconductor windfall across the economy.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+      "published": "2026-12-08T12:42:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China’s exports jump by a third despite pushback from EU and US",
+    "summary": "China's exports jumped one-third despite pushback from EU and US, while Trump's tariffs reportedly threaten Beijing harder than other trading partners.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+    "published": "2026-12-08T03:14:05+00:00",
+    "event_id": "a80a40d7318c",
+    "sources": [
+     {
+      "title": "China’s exports jump by a third despite pushback from EU and US",
+      "summary": "China's exports jumped one-third despite pushback from EU and US, while Trump's tariffs reportedly threaten Beijing harder than other trading partners.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+      "published": "2026-12-08T03:14:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan plans 80% tax deferral on business divestments to spur restructuring",
+    "summary": "Japan plans 80% tax deferral on business divestments to incentivize corporate restructuring and capital reallocation.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/equities/japan-plans-80-tax-deferral-on-business-divestments-to-spur-restructuring",
+    "published": null,
+    "event_id": "d1230c60a236",
+    "sources": [
+     {
+      "title": "Japan plans 80% tax deferral on business divestments to spur restructuring",
+      "summary": "Japan plans 80% tax deferral on business divestments to incentivize corporate restructuring and capital reallocation.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/equities/japan-plans-80-tax-deferral-on-business-divestments-to-spur-restructuring",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Korean won strengthens against dollar, yen on rising chip exports",
+    "summary": "South Korea's won strengthened against dollar and yen as chip exports rise, reflecting improved economic outlook from semiconductor sector growth.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+    "published": null,
+    "event_id": "9c894675dd28",
+    "sources": [
+     {
+      "title": "Korean won strengthens against dollar, yen on rising chip exports",
+      "summary": "South Korea's won strengthened against dollar and yen as chip exports rise, reflecting improved economic outlook from semiconductor sector growth.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+    "summary": "US lifting sanctions on Iran's shadow fleet risks benefiting oil-exporting countries without significantly reducing global energy prices, experts warn.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+    "published": "2026-12-08T15:51:59+00:00",
+    "event_id": "774e406b2e03",
+    "sources": [
+     {
+      "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+      "summary": "US lifting sanctions on Iran's shadow fleet risks benefiting oil-exporting countries without significantly reducing global energy prices, experts warn.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+      "published": "2026-12-08T15:51:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "Pentagon prepared to withdraw troops from Europe and halt Ukraine aid if US government shuts down, pressuring lawmakers toward budget agreement by December 11.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T12:18:11+00:00",
+    "event_id": "57c548053676",
+    "sources": [
+     {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "Pentagon prepared to withdraw troops from Europe and halt Ukraine aid if US government shuts down, pressuring lawmakers toward budget agreement by December 11.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T12:18:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "summary": "Alexandria Ocasio-Cortez announced she will run for Senate in 2028 to replace retiring Minority Leader Chuck Schumer.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T15:59:24+00:00",
+    "event_id": "342aec99d0d6",
+    "sources": [
+     {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "Alexandria Ocasio-Cortez announced she will run for Senate in 2028 to replace retiring Minority Leader Chuck Schumer.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T15:59:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Recovered files expose years of bar exam tampering in Arkansas",
+    "summary": "Recovered files exposed five years of bar exam tampering in Arkansas, prompting investigation into exam integrity and testing procedures.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+    "published": "2026-12-07T22:30:19+00:00",
+    "event_id": "4bb76ab883e9",
+    "sources": [
+     {
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "summary": "Recovered files exposed five years of bar exam tampering in Arkansas, prompting investigation into exam integrity and testing procedures.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "published": "2026-12-07T22:30:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+    "summary": "Nvidia's general counsel told Congress the company made non-public agreements with China when acquiring an Israeli firm, raising compliance questions.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T10:17:17+00:00",
+    "event_id": "556a7988fb22",
+    "sources": [
+     {
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "summary": "Nvidia's general counsel told Congress the company made non-public agreements with China when acquiring an Israeli firm, raising compliance questions.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T10:17:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "summary": "New York Times sued SpaceX's Grok, OpenAI, Microsoft, and Perplexity for allegedly training AI systems on copyrighted journalistic content.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "published": "2026-12-08T15:01:22+00:00",
+    "event_id": "735d35294e09",
+    "sources": [
+     {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "New York Times sued SpaceX's Grok, OpenAI, Microsoft, and Perplexity for allegedly training AI systems on copyrighted journalistic content.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "published": "2026-12-08T15:01:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "summary": "Nvidia executives learned about chip diversion problems at Megaspeed from New York Times reporting rather than internal channels, raising governance concerns.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "published": "2026-12-08T15:47:40+00:00",
+    "event_id": "dd2c7da6bb0e",
+    "sources": [
+     {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "summary": "Nvidia executives learned about chip diversion problems at Megaspeed from New York Times reporting rather than internal channels, raising governance concerns.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "published": "2026-12-08T15:47:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "summary": "NASA's Roman telescope began observations revealing vast galactic wonders, marking successful deployment of advanced space observatory.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+    "published": "2026-12-08T02:25:21+00:00",
+    "event_id": "daa6a3d779a2",
+    "sources": [
+     {
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "summary": "NASA's Roman telescope began observations revealing vast galactic wonders, marking successful deployment of advanced space observatory.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "published": "2026-12-08T02:25:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "芯片之争日益激烈，特朗普参观台积电菲尼克斯工厂",
+    "summary": "特朗普访问台积电菲尼克斯工厂，台积电为英伟达等代工芯片。美国生产基地有望实现供应链多元化，缓解美中芯片地缘竞争加剧带来的风险。",
+    "lang": "zh",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/technology/20261208/taiwan-tsmc-ai-chips-arizona-trump/?utm_source=RSS",
+    "published": "2026-12-07T17:29:14+00:00",
+    "event_id": "3d6cc4121dbf",
+    "sources": [
+     {
+      "title": "芯片之争日益激烈，特朗普参观台积电菲尼克斯工厂",
+      "summary": "特朗普访问台积电菲尼克斯工厂，台积电为英伟达等代工芯片。美国生产基地有望实现供应链多元化，缓解美中芯片地缘竞争加剧带来的风险。",
+      "lang": "zh",
+      "source": "纽约时报中文网",
+      "url": "https://cn.nytimes.com/technology/20261208/taiwan-tsmc-ai-chips-arizona-trump/?utm_source=RSS",
+      "published": "2026-12-07T17:29:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+    "summary": "TeamViewer urged immediate software update after discovering bug allowing hackers to control devices, implementing server-side security improvements.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+    "published": "2026-12-08T14:56:14+00:00",
+    "event_id": "df0676b386b4",
+    "sources": [
+     {
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "summary": "TeamViewer urged immediate software update after discovering bug allowing hackers to control devices, implementing server-side security improvements.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "published": "2026-12-08T14:56:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "尋求AI與永續發展的平衡，ITU啟動AI與能源國際標準研究",
+    "summary": "国际电信联盟成立AI与能源焦点小组，研究如何平衡AI发展与能源可持续性，为国际标准制定奠定基础。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181118",
+    "published": "2026-12-08T04:12:47+00:00",
+    "event_id": "bdb311133486",
+    "sources": [
+     {
+      "title": "尋求AI與永續發展的平衡，ITU啟動AI與能源國際標準研究",
+      "summary": "国际电信联盟成立AI与能源焦点小组，研究如何平衡AI发展与能源可持续性，为国际标准制定奠定基础。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181118",
+      "published": "2026-12-08T04:12:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國就業及退休金部遭疑似AI驅動網攻，造成部分線上服務中斷",
+    "summary": "英国就业及退休金部遭疑似AI驱动网络攻击，部分在线服务中断。调查中尚无证据表明民众个资遭窃。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181135",
+    "published": "2026-12-08T06:12:59+00:00",
+    "event_id": "97ba7aa7d95a",
+    "sources": [
+     {
+      "title": "英國就業及退休金部遭疑似AI驅動網攻，造成部分線上服務中斷",
+      "summary": "英国就业及退休金部遭疑似AI驱动网络攻击，部分在线服务中断。调查中尚无证据表明民众个资遭窃。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181135",
+      "published": "2026-12-08T06:12:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "韓國NHN Cloud遭駭波及同集團支付服務PAYCO，逾600萬會員資料外洩",
+    "summary": "韩国NHN Cloud遭黑客入侵，导致旗下电子支付服务PAYCO超过600万会员资料外泄，影响范围不断扩大。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181119",
+    "published": "2026-12-08T04:12:09+00:00",
+    "event_id": "522b4b98272b",
+    "sources": [
+     {
+      "title": "韓國NHN Cloud遭駭波及同集團支付服務PAYCO，逾600萬會員資料外洩",
+      "summary": "韩国NHN Cloud遭黑客入侵，导致旗下电子支付服务PAYCO超过600万会员资料外泄，影响范围不断扩大。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181119",
+      "published": "2026-12-08T04:12:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "多家機械鍵盤品牌共用的第三方設定軟體傳出漏洞，駭客恐藉由惡意網頁植入巨集",
+    "summary": "多家机械键盘品牌共用的第三方配置软件存在漏洞，黑客可通过恶意网页植入宏程序危害用户安全。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181113",
+    "published": "2026-12-08T03:12:09+00:00",
+    "event_id": "570886623b30",
+    "sources": [
+     {
+      "title": "多家機械鍵盤品牌共用的第三方設定軟體傳出漏洞，駭客恐藉由惡意網頁植入巨集",
+      "summary": "多家机械键盘品牌共用的第三方配置软件存在漏洞，黑客可通过恶意网页植入宏程序危害用户安全。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181113",
+      "published": "2026-12-08T03:12:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工",
+    "summary": "全球电动车电池制造商LG新能源遭网络攻击，全球15处生产据点一度停工，其中13处已恢复生产。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181102",
+    "published": "2026-12-08T03:12:01+00:00",
+    "event_id": "a8cad609b240",
+    "sources": [
+     {
+      "title": "韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工",
+      "summary": "全球电动车电池制造商LG新能源遭网络攻击，全球15处生产据点一度停工，其中13处已恢复生产。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181102",
+      "published": "2026-12-08T03:12:01+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-07",
+    "previous_event_id": "a8cad609b240"
+   }
+  ]
+ }
+}
