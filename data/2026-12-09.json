@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T19:17:42.963234+00:00",
+ "mode": "full",
+ "cost_usd": 0.051,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0204
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-08",
+  "articles": 35,
+  "uncompared_articles": 0,
+  "events": 30,
+  "cost_usd": 0.0177
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Japan protests to Lutnick as row over $550bn funding escalates",
+    "summary": "Japan's trade minister sent letters to US Commerce Secretary Lutnick opposing demands for $550 billion in funding. The dispute escalates tensions over US-Japan economic cooperation.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
+    "published": "2026-12-09T05:00:23+00:00",
+    "event_id": "6c42494486aa",
+    "sources": [
+     {
+      "title": "Japan protests to Lutnick as row over $550bn funding escalates",
+      "summary": "Japan's trade minister sent letters to US Commerce Secretary Lutnick opposing demands for $550 billion in funding. The dispute escalates tensions over US-Japan economic cooperation.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
+      "published": "2026-12-09T05:00:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "2027年中央经济工作会议和政策展望",
+    "summary": "经济学家沈建光指出2027年需关注外部形势恶化和出口增长风险。政策应更迫切地支持内需，应对日益严峻的外部环境。",
+    "lang": "zh",
+    "source": "FT中文网",
+    "url": "https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3",
+    "published": "2026-12-08T16:00:00+00:00",
+    "event_id": "452ded85dc07",
+    "sources": [
+     {
+      "title": "2027年中央经济工作会议和政策展望",
+      "summary": "经济学家沈建光指出2027年需关注外部形势恶化和出口增长风险。政策应更迫切地支持内需，应对日益严峻的外部环境。",
+      "lang": "zh",
+      "source": "FT中文网",
+      "url": "https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3",
+      "published": "2026-12-08T16:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers",
+    "summary": "Google secured a hydroelectric power deal with TEPCO and Sumitomo for Japan data centers. The agreement supports Google's expansion of AI and data infrastructure in Japan.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
+    "published": null,
+    "event_id": "a888a7abbad3",
+    "sources": [
+     {
+      "title": "Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers",
+      "summary": "Google secured a hydroelectric power deal with TEPCO and Sumitomo for Japan data centers. The agreement supports Google's expansion of AI and data infrastructure in Japan.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+    "summary": "韩国云计算公司NHN Cloud遭到黑客入侵，攻击者疑似利用英伟达驱动程序漏洞。英国就业部也遭遇疑似AI驱动的网络攻击。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181161",
+    "published": "2026-12-09T02:12:18+00:00",
+    "event_id": "97ba7aa7d95a",
+    "sources": [
+     {
+      "title": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+      "summary": "韩国云计算公司NHN Cloud遭到黑客入侵，攻击者疑似利用英伟达驱动程序漏洞。英国就业部也遭遇疑似AI驱动的网络攻击。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181161",
+      "published": "2026-12-09T02:12:18+00:00"
+     },
+     {
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "summary": "A special forces soldier faces trial for allegedly earning $400,000 by betting on a Maduro raid on Polymarket. Jurors will decide if he violated insider trading laws.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+      "published": "2026-12-09T14:58:49+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+    "previous_date": "2026-12-08",
+    "previous_event_id": "97ba7aa7d95a"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Lagarde Says Measured Response on Rates Has ECB Well Placed",
+    "summary": "ECB President Lagarde said the central bank's interest rate increases have positioned it well to return inflation to 2%. The measured approach provides flexibility to manage future economic risks.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/lagarde-says-measured-response-on-rates-has-ecb-in-good-position",
+    "published": "2026-12-09T09:26:31+00:00",
+    "event_id": "25baeb868dd2",
+    "sources": [
+     {
+      "title": "Lagarde Says Measured Response on Rates Has ECB Well Placed",
+      "summary": "ECB President Lagarde said the central bank's interest rate increases have positioned it well to return inflation to 2%. The measured approach provides flexibility to manage future economic risks.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/lagarde-says-measured-response-on-rates-has-ecb-in-good-position",
+      "published": "2026-12-09T09:26:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+    "summary": "La recaudación del impuesto de sociedades en España alcanzó 42.500 millones entre enero y octubre, superando el récord histórico de 2007. Este incremento refleja una mayor actividad económica y tributaria respecto a la crisis anterior.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+    "published": "2026-12-09T04:45:01+00:00",
+    "event_id": "9ee6000295ec",
+    "sources": [
+     {
+      "title": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+      "summary": "La recaudación del impuesto de sociedades en España alcanzó 42.500 millones entre enero y octubre, superando el récord histórico de 2007. Este incremento refleja una mayor actividad económica y tributaria respecto a la crisis anterior.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "published": "2026-12-09T04:45:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "'Made in EU' incentives to hit Toyota suppliers in Turkey",
+    "summary": "EU incentives for 'Made in EU' production will negatively impact Toyota's suppliers in Turkey. The policy shift redirects investment and manufacturing toward European-based companies.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/made-in-eu-incentives-to-hit-toyota-suppliers-in-turkey2",
+    "published": null,
+    "event_id": "e22f476d82b8",
+    "sources": [
+     {
+      "title": "'Made in EU' incentives to hit Toyota suppliers in Turkey",
+      "summary": "EU incentives for 'Made in EU' production will negatively impact Toyota's suppliers in Turkey. The policy shift redirects investment and manufacturing toward European-based companies.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/made-in-eu-incentives-to-hit-toyota-suppliers-in-turkey2",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports",
+    "summary": "Brussels will unveil a 'kill switch' and other regulatory tools to curb Chinese exports. The measures reflect escalating EU-China trade tensions and stalled negotiations on vehicle deals.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+    "published": "2026-12-09T06:00:03+00:00",
+    "event_id": "01bcd002b11d",
+    "sources": [
+     {
+      "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports",
+      "summary": "Brussels will unveil a 'kill switch' and other regulatory tools to curb Chinese exports. The measures reflect escalating EU-China trade tensions and stalled negotiations on vehicle deals.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+      "published": "2026-12-09T06:00:03+00:00"
+     },
+     {
+      "title": "EU presents tools to fight back in the event of trade war with China",
+      "summary": "The European Union unveiled proposals to strengthen its ability to respond to imports during potential trade wars. The measures aim to make the bloc more reactive in controlling external trade.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/09/eu-presents-tools-to-fight-back-in-the-event-of-trade-war-with-china_6799663_4.html",
+      "published": "2026-12-09T14:34:42+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Audi quiere despedir a 20.000 empleados en Alemania y bajar el salario un 20% a los que se queden",
+    "summary": "Audi planea despedir a 20.000 empleados en Alemania y reducir salarios un 20% a quienes permanezcan. Las medidas buscan reducir costos ante la transición hacia vehículos eléctricos.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/movilidad/audi-quiere-despedir-a-20-000-empleados-alemania-bajar-salario-20-a-que-se-queden",
+    "published": "2026-12-09T16:28:00+00:00",
+    "event_id": "c3a006564a1c",
+    "sources": [
+     {
+      "title": "Audi quiere despedir a 20.000 empleados en Alemania y bajar el salario un 20% a los que se queden",
+      "summary": "Audi planea despedir a 20.000 empleados en Alemania y reducir salarios un 20% a quienes permanezcan. Las medidas buscan reducir costos ante la transición hacia vehículos eléctricos.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/movilidad/audi-quiere-despedir-a-20-000-empleados-alemania-bajar-salario-20-a-que-se-queden",
+      "published": "2026-12-09T16:28:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Federal Reserve issues FOMC statement",
+    "summary": "The Federal Reserve issued a statement on monetary policy at its latest FOMC meeting. The decision affects interest rates and economic guidance for markets and consumers.",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "published": "2026-12-09T19:00:00+00:00",
+    "event_id": "57c713f70b05",
+    "sources": [
+     {
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "The Federal Reserve issued a statement on monetary policy at its latest FOMC meeting. The decision affects interest rates and economic guidance for markets and consumers.",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published": "2026-12-09T19:00:00+00:00"
+     },
+     {
+      "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+      "summary": "Trump aide Natalie Harp emailed Federal Reserve officials demanding interest rate cuts. The action renews concerns about political pressure on the central bank's independence.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+      "published": "2026-12-09T14:29:43+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Federal Reserve issues FOMC statement",
+    "previous_date": "2026-12-08",
+    "previous_event_id": "57c713f70b05"
+   },
+   {
+    "title": "Bank of Canada Hikes to 2.75%, Signals Neutral Policy Stance",
+    "summary": "Canada's central bank raised rates to 2.75% and signaled a neutral policy stance. The move aims to position officials to manage economic risks ahead.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+    "published": "2026-12-09T14:45:00+00:00",
+    "event_id": "8adffc5ab8d9",
+    "sources": [
+     {
+      "title": "Bank of Canada Hikes to 2.75%, Signals Neutral Policy Stance",
+      "summary": "Canada's central bank raised rates to 2.75% and signaled a neutral policy stance. The move aims to position officials to manage economic risks ahead.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+      "published": "2026-12-09T14:45:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US existing home sales hit 16-year low in sign of housing market stress",
+    "summary": "US existing home sales fell to a 16-year low, with transaction volumes at their lowest since 2010. High borrowing costs continue to squeeze the housing market.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+    "published": "2026-12-09T18:47:55+00:00",
+    "event_id": "e8f942da95ef",
+    "sources": [
+     {
+      "title": "US existing home sales hit 16-year low in sign of housing market stress",
+      "summary": "US existing home sales fell to a 16-year low, with transaction volumes at their lowest since 2010. High borrowing costs continue to squeeze the housing market.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+      "published": "2026-12-09T18:47:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+    "summary": "Trump media group's $2.5 billion bitcoin investment is unraveling as cryptocurrency prices decline sharply. Multiple margin calls are pressuring the company's financial position.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+    "published": "2026-12-09T05:00:13+00:00",
+    "event_id": "9aa1a15d14aa",
+    "sources": [
+     {
+      "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+      "summary": "Trump media group's $2.5 billion bitcoin investment is unraveling as cryptocurrency prices decline sharply. Multiple margin calls are pressuring the company's financial position.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+      "published": "2026-12-09T05:00:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "summary": "Opposition leader Eisenkot expanded his coalition by reaching a deal with an ultra-Orthodox party ahead of a confidence vote. He needs a simple majority to replace Prime Minister Netanyahu.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T18:53:01+00:00",
+    "event_id": "2674a534da80",
+    "sources": [
+     {
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "Opposition leader Eisenkot expanded his coalition by reaching a deal with an ultra-Orthodox party ahead of a confidence vote. He needs a simple majority to replace Prime Minister Netanyahu.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T18:53:01+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "previous_date": "2026-12-08",
+    "previous_event_id": "2674a534da80"
+   },
+   {
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "summary": "Houthi rebels fired a projectile that struck a Riyadh skyscraper, injuring at least 13 people. The Iran-backed group had warned of plans to target the Kingdom Tower.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T10:33:42+00:00",
+    "event_id": "4de71e58e8cf",
+    "sources": [
+     {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Houthi rebels fired a projectile that struck a Riyadh skyscraper, injuring at least 13 people. The Iran-backed group had warned of plans to target the Kingdom Tower.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T10:33:42+00:00"
+     },
+     {
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "summary": "Saudi-led coalition and Yemeni government forces launched air strikes against Houthis following the Riyadh attack. Targets reportedly included Sanaa, Taiz, and Saada.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+      "published": "2026-12-09T17:40:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "North Korea launches ‘multiple’ short-range ballistic missiles",
+    "summary": "North Korea launched multiple short-range ballistic missiles in its first weapons test in about a month. The launches coincide with recent diplomatic activity in the region.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+    "published": "2026-12-09T08:49:00+00:00",
+    "event_id": "4d58270ddd32",
+    "sources": [
+     {
+      "title": "North Korea launches ‘multiple’ short-range ballistic missiles",
+      "summary": "North Korea launched multiple short-range ballistic missiles in its first weapons test in about a month. The launches coincide with recent diplomatic activity in the region.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+      "published": "2026-12-09T08:49:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
+    "summary": "Putin vowed to seize two Ukrainian regions Russia has struggled to conquer since 2022. The statement reaffirms Russia's military objectives in the ongoing conflict.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/world/putin-russia-ukraine-regions-war-take-cia-6659816",
+    "published": "2026-12-09T18:35:21+00:00",
+    "event_id": "9417328d457e",
+    "sources": [
+     {
+      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
+      "summary": "Putin vowed to seize two Ukrainian regions Russia has struggled to conquer since 2022. The statement reaffirms Russia's military objectives in the ongoing conflict.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/world/putin-russia-ukraine-regions-war-take-cia-6659816",
+      "published": "2026-12-09T18:35:21+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-08",
+    "previous_event_id": "9417328d457e"
+   },
+   {
+    "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+    "summary": "Azerbaijani opposition leader Karimli was sentenced to 17 years in prison by a Baku court. He has been detained for over a year as a political opponent of President Aliyev.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-09T18:00:00+00:00",
+    "event_id": "8464fff630ec",
+    "sources": [
+     {
+      "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+      "summary": "Azerbaijani opposition leader Karimli was sentenced to 17 years in prison by a Baku court. He has been detained for over a year as a political opponent of President Aliyev.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-09T18:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+    "summary": "The UK plans to equip police with £120 million in 'less lethal' weapons including impact launchers and pepper balls. The UN warns these weapons can cause serious harm despite their classification.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+    "published": "2026-12-09T14:02:25+00:00",
+    "event_id": "524139bf644a",
+    "sources": [
+     {
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "summary": "The UK plans to equip police with £120 million in 'less lethal' weapons including impact launchers and pepper balls. The UN warns these weapons can cause serious harm despite their classification.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "published": "2026-12-09T14:02:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+    "summary": "Germany's Merz faced heavy criticism after the far-right AfD took control of Saxony-Anhalt in a vote. Opponents accused him of failing leadership in response to the AfD's electoral success.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T15:45:58+00:00",
+    "event_id": "50ad4f59abb1",
+    "sources": [
+     {
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "summary": "Germany's Merz faced heavy criticism after the far-right AfD took control of Saxony-Anhalt in a vote. Opponents accused him of failing leadership in response to the AfD's electoral success.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T15:45:58+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-08",
+    "previous_event_id": "50ad4f59abb1"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+    "summary": "The Supreme Court will decide if the White House can deport migrants to third countries without judicial review. The US also indicted a Chinese executive for allegedly diverting Nvidia technology.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+    "published": "2026-12-09T12:10:33+00:00",
+    "event_id": "dd2c7da6bb0e",
+    "sources": [
+     {
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "summary": "The Supreme Court will decide if the White House can deport migrants to third countries without judicial review. The US also indicted a Chinese executive for allegedly diverting Nvidia technology.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+      "published": "2026-12-09T12:10:33+00:00"
+     },
+     {
+      "title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
+      "summary": "美国起诉超速国际公司相关人士涉嫌向中国转运大量英伟达芯片。该公司因芯片走私丑闻成为焦点。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T03:40:19+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+    "previous_date": "2026-12-08",
+    "previous_event_id": "dd2c7da6bb0e"
+   },
+   {
+    "title": "MIT從模型架構著手降低AI耗電，有望減少訓練及推論電力需求",
+    "summary": "麻省理工学院提出Network of Theseus模型架构方法，可降低AI训练和推论的能耗。该技术有望减少AI时间成本和电力消耗。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181165",
+    "published": "2026-12-09T04:12:52+00:00",
+    "event_id": "3531a4b8c932",
+    "sources": [
+     {
+      "title": "MIT從模型架構著手降低AI耗電，有望減少訓練及推論電力需求",
+      "summary": "麻省理工学院提出Network of Theseus模型架构方法，可降低AI训练和推论的能耗。该技术有望减少AI时间成本和电力消耗。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181165",
+      "published": "2026-12-09T04:12:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+    "summary": "Security firm Dragos discovered Turntag, unsophisticated malware used by Iran to hack US water utilities. The simple but disruptive tool likely used AI coding in Iran's campaign against over 100 targets.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+    "published": "2026-12-09T13:00:00+00:00",
+    "event_id": "7e8e166acad0",
+    "sources": [
+     {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "summary": "Security firm Dragos discovered Turntag, unsophisticated malware used by Iran to hack US water utilities. The simple but disruptive tool likely used AI coding in Iran's campaign against over 100 targets.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "published": "2026-12-09T13:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "summary": "AI search startup Exa raised $500 million at a $7 billion valuation, tripling its value in seven months. The company aims to 'organize all the world's information' for AI agents.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "published": "2026-12-09T19:11:23+00:00",
+    "event_id": "3890e33a6f13",
+    "sources": [
+     {
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "summary": "AI search startup Exa raised $500 million at a $7 billion valuation, tripling its value in seven months. The company aims to 'organize all the world's information' for AI agents.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "published": "2026-12-09T19:11:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+    "summary": "The House Intelligence Committee found CIA officials dismissed medical findings on 'Havana syndrome' brain injuries and mocked victims. The report alleges interference in intelligence assessments of the mysterious ailment.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+    "published": "2026-12-09T06:49:16+00:00",
+    "event_id": "663d6db18d73",
+    "sources": [
+     {
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "summary": "The House Intelligence Committee found CIA officials dismissed medical findings on 'Havana syndrome' brain injuries and mocked victims. The report alleges interference in intelligence assessments of the mysterious ailment.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+      "published": "2026-12-09T06:49:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Greenland awaits US plans for new military bases: PM to AFP",
+    "summary": "Greenland's PM said two new US military bases will be located in southern and eastern Greenland. Discussions continue among Greenland, Denmark, and the US on the deployment plans.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/world/greenland-us-military-bases-denmark-deal-6659646",
+    "published": "2026-12-09T18:25:38+00:00",
+    "event_id": "7cd1541bca27",
+    "sources": [
+     {
+      "title": "Greenland awaits US plans for new military bases: PM to AFP",
+      "summary": "Greenland's PM said two new US military bases will be located in southern and eastern Greenland. Discussions continue among Greenland, Denmark, and the US on the deployment plans.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/world/greenland-us-military-bases-denmark-deal-6659646",
+      "published": "2026-12-09T18:25:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years",
+    "summary": "Canada unveiled 'North Star,' its first comprehensive foreign policy strategy in over 20 years. The plan outlines a 'responsible' China policy amid growing concerns over Beijing's actions.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years",
+    "published": "2026-12-09T15:34:43+00:00",
+    "event_id": "62c0da808a1b",
+    "sources": [
+     {
+      "title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years",
+      "summary": "Canada unveiled 'North Star,' its first comprehensive foreign policy strategy in over 20 years. The plan outlines a 'responsible' China policy amid growing concerns over Beijing's actions.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years",
+      "published": "2026-12-09T15:34:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+    "summary": "A US judge ruled the Trump administration cannot block Utah's gambling laws in the Kalshi case. The prediction market platform's legal challenge to the state ban was unsuccessful.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+    "published": "2026-12-08T20:04:38+00:00",
+    "event_id": "ffe6e2864389",
+    "sources": [
+     {
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "summary": "A US judge ruled the Trump administration cannot block Utah's gambling laws in the Kalshi case. The prediction market platform's legal challenge to the state ban was unsuccessful.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "published": "2026-12-08T20:04:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+    "summary": "Polymarket launched a First Amendment legal challenge against Utah's attempted ban, claiming traders' free speech rights are protected. The prediction market filed the defense to avoid being shut down.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+    "published": "2026-12-09T17:25:52+00:00",
+    "event_id": "b3f76a343643",
+    "sources": [
+     {
+      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+      "summary": "Polymarket launched a First Amendment legal challenge against Utah's attempted ban, claiming traders' free speech rights are protected. The prediction market filed the defense to avoid being shut down.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+      "published": "2026-12-09T17:25:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "雀巢傳出遭到入侵，勒索軟體駭客聲稱竊得近100萬筆員工紀錄",
+    "summary": "食品公司雀巢遭勒索软件黑客入侵，攻击者声称窃取近100万员工记录并索要8000万美元赎金。黑客威胁若不支付将于12月26日公开数据。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181167",
+    "published": "2026-12-09T04:12:55+00:00",
+    "event_id": "1553b2d9e0b6",
+    "sources": [
+     {
+      "title": "雀巢傳出遭到入侵，勒索軟體駭客聲稱竊得近100萬筆員工紀錄",
+      "summary": "食品公司雀巢遭勒索软件黑客入侵，攻击者声称窃取近100万员工记录并索要8000万美元赎金。黑客威胁若不支付将于12月26日公开数据。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181167",
+      "published": "2026-12-09T04:12:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
