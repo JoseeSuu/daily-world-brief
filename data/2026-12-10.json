@@ -1,0 +1,912 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T21:13:41.750094+00:00",
+ "mode": "full",
+ "cost_usd": 0.0524,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0182
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-09",
+  "articles": 39,
+  "uncompared_articles": 0,
+  "events": 37,
+  "cost_usd": 0.0186
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Trump says US and China will extend trade truce",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+    "published": "2026-12-10T14:36:18+00:00",
+    "event_id": "48acfc95a597",
+    "sources": [
+     {
+      "title": "Trump says US and China will extend trade truce",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+      "published": "2026-12-10T14:36:18+00:00"
+     },
+     {
+      "title": "Trump says expects to extend China trade truce",
+      "summary": "",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+      "published": "2026-12-10T19:34:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
+    "published": "2026-12-10T21:00:00+00:00",
+    "event_id": "be11a0ba5c44",
+    "sources": [
+     {
+      "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
+      "published": "2026-12-10T21:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India’s Modi kicks off global trade diplomacy tour",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/6200b9e7-2577-4867-9018-696b197abaab?syn-25a6b1a6=1",
+    "published": "2026-12-10T07:16:33+00:00",
+    "event_id": "3a9cb7d71dff",
+    "sources": [
+     {
+      "title": "India’s Modi kicks off global trade diplomacy tour",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/6200b9e7-2577-4867-9018-696b197abaab?syn-25a6b1a6=1",
+      "published": "2026-12-10T07:16:33+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "台積營收締造最強11月 法人預期Q4美元財測可望達標",
+    "summary": "台積電11月合併營收創同期新高，達5,619億元。法人預期第四季度美元財測可望順利達標，帶動全年營收改寫新高。",
+    "lang": "zh",
+    "source": "經濟日報 台灣",
+    "url": "https://money.udn.com/money/story/5612/9933212",
+    "published": "2026-12-10T19:00:05+00:00",
+    "event_id": "ea60edfbbec0",
+    "sources": [
+     {
+      "title": "台積營收締造最強11月 法人預期Q4美元財測可望達標",
+      "summary": "台積電11月合併營收創同期新高，達5,619億元。法人預期第四季度美元財測可望順利達標，帶動全年營收改寫新高。",
+      "lang": "zh",
+      "source": "經濟日報 台灣",
+      "url": "https://money.udn.com/money/story/5612/9933212",
+      "published": "2026-12-10T19:00:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+    "summary": "國際貨幣基金表示戰爭對伊朗經濟造成沉重打擊。美國海軍封鎖下伊朗石油海運出口已歸零。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612110009.aspx",
+    "published": "2026-12-10T19:39:05+00:00",
+    "event_id": "1b6ab9cb9c8b",
+    "sources": [
+     {
+      "title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+      "summary": "國際貨幣基金表示戰爭對伊朗經濟造成沉重打擊。美國海軍封鎖下伊朗石油海運出口已歸零。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612110009.aspx",
+      "published": "2026-12-10T19:39:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "首次突破千萬輛，中國汽車 1~11 月出口量年增 62.4%",
+    "summary": "中國1至11月汽車出口量首次突破千萬輛，達1,030.3萬輛。出口量同比增長62.4%，創歷史新高。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/10/china-auto-exports-exceed-10-million-up-62-percent/",
+    "published": "2026-12-10T10:20:54+00:00",
+    "event_id": "396cdd8b933f",
+    "sources": [
+     {
+      "title": "首次突破千萬輛，中國汽車 1~11 月出口量年增 62.4%",
+      "summary": "中國1至11月汽車出口量首次突破千萬輛，達1,030.3萬輛。出口量同比增長62.4%，創歷史新高。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/10/china-auto-exports-exceed-10-million-up-62-percent/",
+      "published": "2026-12-10T10:20:54+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Japan Wary of Being Hit by EU Protectionism That Targets China",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-wary-of-being-hit-by-eu-protectionism-that-targets-china",
+    "published": "2026-12-10T21:00:00+00:00",
+    "event_id": "44757ec0a566",
+    "sources": [
+     {
+      "title": "Japan Wary of Being Hit by EU Protectionism That Targets China",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-wary-of-being-hit-by-eu-protectionism-that-targets-china",
+      "published": "2026-12-10T21:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Turkey holds interest rates after foreign reserves drop",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+    "published": "2026-12-10T13:21:33+00:00",
+    "event_id": "d1d9ee0a08c7",
+    "sources": [
+     {
+      "title": "Turkey holds interest rates after foreign reserves drop",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+      "published": "2026-12-10T13:21:33+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "European Lawmakers Reach Key Breakthrough on Digital Euro",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+    "published": "2026-12-10T06:18:35+00:00",
+    "event_id": "037ed3f561fa",
+    "sources": [
+     {
+      "title": "European Lawmakers Reach Key Breakthrough on Digital Euro",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+      "published": "2026-12-10T06:18:35+00:00"
+     },
+     {
+      "title": "EU reaches key agreement on digital euro",
+      "summary": "",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-10T09:40:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "EU, IMF Aligned on Need for Fiscal Discipline, Dombrovskis Says",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/eu-imf-aligned-on-need-for-fiscal-discipline-dombrovskis-says",
+    "published": "2026-12-10T15:00:07+00:00",
+    "event_id": "a2637fbc6d2e",
+    "sources": [
+     {
+      "title": "EU, IMF Aligned on Need for Fiscal Discipline, Dombrovskis Says",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/eu-imf-aligned-on-need-for-fiscal-discipline-dombrovskis-says",
+      "published": "2026-12-10T15:00:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Ukrainian Central Banker Resigns Citing Tension With Zelenskyy",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
+    "published": "2026-12-10T20:24:37+00:00",
+    "event_id": "d7ba318b3955",
+    "sources": [
+     {
+      "title": "Ukrainian Central Banker Resigns Citing Tension With Zelenskyy",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
+      "published": "2026-12-10T20:24:37+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T19:23:11+00:00",
+    "event_id": "1c1e50ae857a",
+    "sources": [
+     {
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T19:23:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Zelensky says Russia plans to station 40,000 troops in Kaliningrad exclave",
+    "summary": "",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/10/zelensky-says-russia-plans-to-station-40-000-troops-in-kaliningrad-exclave_6800521_4.html",
+    "published": "2026-12-10T17:05:31+00:00",
+    "event_id": "6d59c127251d",
+    "sources": [
+     {
+      "title": "Zelensky says Russia plans to station 40,000 troops in Kaliningrad exclave",
+      "summary": "",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/10/zelensky-says-russia-plans-to-station-40-000-troops-in-kaliningrad-exclave_6800521_4.html",
+      "published": "2026-12-10T17:05:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T13:44:50+00:00",
+    "event_id": "9417328d457e",
+    "sources": [
+     {
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T13:44:50+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "9417328d457e"
+   },
+   {
+    "title": "Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo",
+    "summary": "El AfD ganó las elecciones en Sajonia-Anhalt alemana. Los historiadores advierten paralelismos preocupantes con la ascensión de Hitler al poder.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html",
+    "published": "2026-12-10T04:30:01+00:00",
+    "event_id": "50ad4f59abb1",
+    "sources": [
+     {
+      "title": "Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo",
+      "summary": "El AfD ganó las elecciones en Sajonia-Anhalt alemana. Los historiadores advierten paralelismos preocupantes con la ascensión de Hitler al poder.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html",
+      "published": "2026-12-10T04:30:01+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "50ad4f59abb1"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+    "published": "2026-12-10T16:51:44+00:00",
+    "event_id": "4a07b11c96af",
+    "sources": [
+     {
+      "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+      "published": "2026-12-10T16:51:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+    "summary": "",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+    "published": "2026-12-10T16:45:00+00:00",
+    "event_id": "9e93363e538c",
+    "sources": [
+     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "summary": "",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "published": "2026-12-10T16:45:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Fed ignores Trump’s demands for deep rate cuts",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
+    "published": "2026-12-10T14:00:09+00:00",
+    "event_id": "3c8baa50561e",
+    "sources": [
+     {
+      "title": "Fed ignores Trump’s demands for deep rate cuts",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
+      "published": "2026-12-10T14:00:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+    "published": "2026-12-10T15:36:41+00:00",
+    "event_id": "58790479df45",
+    "sources": [
+     {
+      "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+      "published": "2026-12-10T15:36:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Federal Reserve issues FOMC statement",
+    "summary": "",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "published": "2026-12-09T19:00:00+00:00",
+    "event_id": "57c713f70b05",
+    "sources": [
+     {
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published": "2026-12-09T19:00:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "57c713f70b05"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+    "summary": "",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+    "published": "2026-12-10T20:21:38+00:00",
+    "event_id": "2674a534da80",
+    "sources": [
+     {
+      "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+      "summary": "",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+      "published": "2026-12-10T20:21:38+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "2674a534da80"
+   },
+   {
+    "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
+    "summary": "",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
+    "published": "2026-12-10T10:03:00+00:00",
+    "event_id": "4d58270ddd32",
+    "sources": [
+     {
+      "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
+      "summary": "",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
+      "published": "2026-12-10T10:03:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "North Korea fires ballistic missiles for second straight day, Seoul says",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "4d58270ddd32"
+   },
+   {
+    "title": "South Korea parliament impeaches chief justice over martial law cases",
+    "summary": "",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
+    "published": "2026-12-10T10:38:00+00:00",
+    "event_id": "41dc28759991",
+    "sources": [
+     {
+      "title": "South Korea parliament impeaches chief justice over martial law cases",
+      "summary": "",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
+      "published": "2026-12-10T10:38:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Colombia president says he was targeted by drone strike",
+    "summary": "",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-10T04:04:00+00:00",
+    "event_id": "39364e25c95f",
+    "sources": [
+     {
+      "title": "Colombia president says he was targeted by drone strike",
+      "summary": "",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-10T04:04:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T18:01:01+00:00",
+    "event_id": "62c0da808a1b",
+    "sources": [
+     {
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T18:01:01+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "62c0da808a1b"
+   },
+   {
+    "title": "Salman Rushdie’s attacker sentenced to 10 years in federal prison over author’s stabbing",
+    "summary": "",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+    "published": "2026-12-10T19:53:36+00:00",
+    "event_id": "8c9af81cb633",
+    "sources": [
+     {
+      "title": "Salman Rushdie’s attacker sentenced to 10 years in federal prison over author’s stabbing",
+      "summary": "",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+      "published": "2026-12-10T19:53:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+    "summary": "",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+    "published": "2026-12-10T19:06:48+00:00",
+    "event_id": "ffe6e2864389",
+    "sources": [
+     {
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "summary": "",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "published": "2026-12-10T19:06:48+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-09",
+    "previous_event_id": "ffe6e2864389"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
+    "summary": "AI短劇競爭衝擊中國演員收入，片酬大幅下滑。部分演員日薪從數千元跌至2,000元人民幣。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
+    "published": "2026-12-10T10:10:56+00:00",
+    "event_id": "1fe08956c90c",
+    "sources": [
+     {
+      "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
+      "summary": "AI短劇競爭衝擊中國演員收入，片酬大幅下滑。部分演員日薪從數千元跌至2,000元人民幣。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
+      "published": "2026-12-10T10:10:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ChatGPT網頁版服務異常波及多項功能，OpenAI已修復但未公布故障原因",
+    "summary": "ChatGPT網頁版今日下午發生服務異常，影響歷史對話、AI代理人等功能。OpenAI已修復問題但未公布故障原因。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181213",
+    "published": "2026-12-10T07:12:40+00:00",
+    "event_id": "036d5857f341",
+    "sources": [
+     {
+      "title": "ChatGPT網頁版服務異常波及多項功能，OpenAI已修復但未公布故障原因",
+      "summary": "ChatGPT網頁版今日下午發生服務異常，影響歷史對話、AI代理人等功能。OpenAI已修復問題但未公布故障原因。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181213",
+      "published": "2026-12-10T07:12:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制",
+    "summary": "英國政府發布國家資安行動計畫，2028年前落實40餘項措施。將運用AI代理人防禦網攻，並建立失控AI應變機制。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181209",
+    "published": "2026-12-10T06:12:04+00:00",
+    "event_id": "35180273be2f",
+    "sources": [
+     {
+      "title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制",
+      "summary": "英國政府發布國家資安行動計畫，2028年前落實40餘項措施。將運用AI代理人防禦網攻，並建立失控AI應變機制。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181209",
+      "published": "2026-12-10T06:12:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國央行找來各大金融機構CEO推動四大韌性工作，AI資安威脅和密碼敏捷性都是重點",
+    "summary": "英國央行召集20家核心金融機構CEO推動韌性建設。AI資安威脅和密碼敏捷性成為四大工作重點。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181211",
+    "published": "2026-12-10T07:12:59+00:00",
+    "event_id": "cfab38a262a0",
+    "sources": [
+     {
+      "title": "英國央行找來各大金融機構CEO推動四大韌性工作，AI資安威脅和密碼敏捷性都是重點",
+      "summary": "英國央行召集20家核心金融機構CEO推動韌性建設。AI資安威脅和密碼敏捷性成為四大工作重點。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181211",
+      "published": "2026-12-10T07:12:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Los algoritmos ya han llegado a los departamentos de personal. Europa quiere evitar que también firmen los despidos",
+    "summary": "Las empresas utilizan algoritmos de IA para gestionar departamentos de personal. Europa busca regular su uso en decisiones de despido laboral.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/algoritmos-han-llegado-a-departamentos-personal-europa-quiere-evitar-que-tambien-firmen-despidos",
+    "published": "2026-12-10T17:46:03+00:00",
+    "event_id": "f0f351ea3c3d",
+    "sources": [
+     {
+      "title": "Los algoritmos ya han llegado a los departamentos de personal. Europa quiere evitar que también firmen los despidos",
+      "summary": "Las empresas utilizan algoritmos de IA para gestionar departamentos de personal. Europa busca regular su uso en decisiones de despido laboral.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/algoritmos-han-llegado-a-departamentos-personal-europa-quiere-evitar-que-tambien-firmen-despidos",
+      "published": "2026-12-10T17:46:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "summary": "",
+    "lang": "en",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "published": "2026-12-10T13:59:25+00:00",
+    "event_id": "59e896b56ef6",
+    "sources": [
+     {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "",
+      "lang": "en",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published": "2026-12-10T13:59:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries",
+    "summary": "",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "published": "2026-12-10T21:02:53+00:00",
+    "event_id": "bd9b3d478c77",
+    "sources": [
+     {
+      "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries",
+      "summary": "",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "published": "2026-12-10T21:02:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+    "summary": "",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "published": "2026-12-10T21:09:39+00:00",
+    "event_id": "862afd1dbf82",
+    "sources": [
+     {
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "summary": "",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "published": "2026-12-10T21:09:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+    "summary": "",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+    "published": "2026-12-10T17:01:08+00:00",
+    "event_id": "932b02e69783",
+    "sources": [
+     {
+      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "summary": "",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+      "published": "2026-12-10T17:01:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+    "summary": "",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "published": "2026-12-10T21:09:57+00:00",
+    "event_id": "e43ba28f5d88",
+    "sources": [
+     {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "summary": "",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "published": "2026-12-10T21:09:57+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
