@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T22:18:01.502504+00:00",
+ "mode": "full",
+ "cost_usd": 0.0543,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0218
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-10",
+  "articles": 40,
+  "uncompared_articles": 0,
+  "events": 38,
+  "cost_usd": 0.0187
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Oil tumbles to four-month low over Iran peace hopes",
+    "summary": "Brent crude falls 7.1% to four-month lows following Netanyahu's ousting and House resolution to restrict US military involvement in Middle East conflicts.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+    "published": "2026-12-11T21:04:24+00:00",
+    "event_id": "7cc5de3c53b1",
+    "sources": [
+     {
+      "title": "Oil tumbles to four-month low over Iran peace hopes",
+      "summary": "Brent crude falls 7.1% to four-month lows following Netanyahu's ousting and House resolution to restrict US military involvement in Middle East conflicts.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+      "published": "2026-12-11T21:04:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
+    "summary": "South Korea's SK Hynix to build chip-packaging plant in Malaysia, expanding its manufacturing footprint in Southeast Asia.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia",
+    "published": null,
+    "event_id": "34f26f861f40",
+    "sources": [
+     {
+      "title": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
+      "summary": "South Korea's SK Hynix to build chip-packaging plant in Malaysia, expanding its manufacturing footprint in Southeast Asia.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+    "summary": "Chinese demand for Tokyo condos drops due to tougher Japan visa rules, reducing foreign investor interest in Japanese real estate.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules",
+    "published": null,
+    "event_id": "8a8e616566c3",
+    "sources": [
+     {
+      "title": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+      "summary": "Chinese demand for Tokyo condos drops due to tougher Japan visa rules, reducing foreign investor interest in Japanese real estate.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+    "summary": "US Trade Representative accuses China and American allies of distorting global trade while defending Washington's tariff use ahead of G20 summit.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+    "published": "2026-12-11T18:59:20+00:00",
+    "event_id": "48acfc95a597",
+    "sources": [
+     {
+      "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+      "summary": "US Trade Representative accuses China and American allies of distorting global trade while defending Washington's tariff use ahead of G20 summit.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+      "published": "2026-12-11T18:59:20+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+    "previous_date": "2026-12-10",
+    "previous_event_id": "48acfc95a597"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Japan tightens controls on purchases of security-sensitive land",
+    "summary": "Japan tightens controls on purchases of security-sensitive land to address national security concerns amid foreign investment pressures.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land",
+    "published": null,
+    "event_id": "3e846a11aaae",
+    "sources": [
+     {
+      "title": "Japan tightens controls on purchases of security-sensitive land",
+      "summary": "Japan tightens controls on purchases of security-sensitive land to address national security concerns amid foreign investment pressures.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "summary": "Trump congratulates new Israeli PM Eisenkot and invites him to White House as Netanyahu vows to fight on after ouster.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T11:40:39+00:00",
+    "event_id": "2674a534da80",
+    "sources": [
+     {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "Trump congratulates new Israeli PM Eisenkot and invites him to White House as Netanyahu vows to fight on after ouster.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T11:40:39+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "previous_date": "2026-12-10",
+    "previous_event_id": "2674a534da80"
+   },
+   {
+    "title": "Japan to spend ¥66.3 trillion on defense over five-year period",
+    "summary": "Japan plans ¥66.3 trillion defense spending over five years to boost annual defense spending to 3% of GDP by fiscal 2031.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
+    "published": "2026-12-11T08:34:00+00:00",
+    "event_id": "6b6b4701b776",
+    "sources": [
+     {
+      "title": "Japan to spend ¥66.3 trillion on defense over five-year period",
+      "summary": "Japan plans ¥66.3 trillion defense spending over five years to boost annual defense spending to 3% of GDP by fiscal 2031.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
+      "published": "2026-12-11T08:34:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+    "summary": "India-Bangladesh water-sharing treaty set to expire with no deal; Bangladesh accuses India of stalling renewal negotiations.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T00:42:04+00:00",
+    "event_id": "5326eb9b9be6",
+    "sources": [
+     {
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "summary": "India-Bangladesh water-sharing treaty set to expire with no deal; Bangladesh accuses India of stalling renewal negotiations.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:42:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania",
+    "summary": "Israel reinstalará arrestos administrativos para judíos para combatir la violencia de colonos en Cisjordania. El nuevo ministro de Defensa mantiene continuidad en la política de Gaza.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html",
+    "published": "2026-12-11T17:16:50+00:00",
+    "event_id": "1d3d723cab3d",
+    "sources": [
+     {
+      "title": "Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania",
+      "summary": "Israel reinstalará arrestos administrativos para judíos para combatir la violencia de colonos en Cisjordania. El nuevo ministro de Defensa mantiene continuidad en la política de Gaza.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html",
+      "published": "2026-12-11T17:16:50+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+    "summary": "美国地震学家陈友麟在中国被秘密审判，妻子称10月进行闭门审理。陈曾从事美国政府资助的朝鲜核试验研究，2024年被控从事间谍活动被拘。",
+    "lang": "zh",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/?utm_source=RSS",
+    "published": "2026-12-11T03:19:27+00:00",
+    "event_id": "db57e760115e",
+    "sources": [
+     {
+      "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+      "summary": "美国地震学家陈友麟在中国被秘密审判，妻子称10月进行闭门审理。陈曾从事美国政府资助的朝鲜核试验研究，2024年被控从事间谍活动被拘。",
+      "lang": "zh",
+      "source": "纽约时报中文网",
+      "url": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/?utm_source=RSS",
+      "published": "2026-12-11T03:19:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "习近平将再会特朗普 本届G20有哪些看点？",
+    "summary": "二十国集团峰会下周在美国佛罗里达州举行。特朗普和习近平预计在峰会期间举行今年第四次会晤，俄罗斯总统普京再次缺席。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-11T13:53:00+00:00",
+    "event_id": "0c6c39f5015b",
+    "sources": [
+     {
+      "title": "习近平将再会特朗普 本届G20有哪些看点？",
+      "summary": "二十国集团峰会下周在美国佛罗里达州举行。特朗普和习近平预计在峰会期间举行今年第四次会晤，俄罗斯总统普京再次缺席。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-11T13:53:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+    "summary": "Trump and Putin agree to Ukraine holiday ceasefire over New Year and Orthodox Christmas after productive phone call, US president announces.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+    "published": "2026-12-11T20:24:53+00:00",
+    "event_id": "8b436d2f8571",
+    "sources": [
+     {
+      "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+      "summary": "Trump and Putin agree to Ukraine holiday ceasefire over New Year and Orthodox Christmas after productive phone call, US president announces.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+      "published": "2026-12-11T20:24:53+00:00"
+     },
+     {
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "summary": "Putin and Zelenskyy support Trump's proposal for Russia-Ukraine holiday ceasefires over New Year and Orthodox Christmas periods.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+      "published": "2026-12-11T21:26:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "summary": "Zelenskyy condemns Russian strike on bus as attacks kill 29 in Ukraine; three senior military figures die in Kyiv car explosion.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T21:09:39+00:00",
+    "event_id": "ca9a7cd206d4",
+    "sources": [
+     {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "Zelenskyy condemns Russian strike on bus as attacks kill 29 in Ukraine; three senior military figures die in Kyiv car explosion.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T21:09:39+00:00"
+     },
+     {
+      "title": "Car bomb kills three senior military officers in Kyiv",
+      "summary": "Car bomb kills three senior military officers in Kyiv and former National Guardsman; Ukraine blames Russia for attack.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
+      "published": "2026-12-11T14:05:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La batalla política española pone en riesgo el levantamiento de las sanciones de la UE a Delcy Rodríguez",
+    "summary": "La batalla política española pone en riesgo el levantamiento de sanciones de la UE a Delcy Rodríguez. El líder del PP reclama que el Gobierno en funciones se oponga a la decisión.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-11/la-batalla-politica-espanola-pone-en-riesgo-el-levantamiento-de-las-sanciones-de-la-ue-a-delcy-rodriguez.html",
+    "published": "2026-12-11T19:15:36+00:00",
+    "event_id": "209339479388",
+    "sources": [
+     {
+      "title": "La batalla política española pone en riesgo el levantamiento de las sanciones de la UE a Delcy Rodríguez",
+      "summary": "La batalla política española pone en riesgo el levantamiento de sanciones de la UE a Delcy Rodríguez. El líder del PP reclama que el Gobierno en funciones se oponga a la decisión.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-11/la-batalla-politica-espanola-pone-en-riesgo-el-levantamiento-de-las-sanciones-de-la-ue-a-delcy-rodriguez.html",
+      "published": "2026-12-11T19:15:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Lecornu supera dos mociones de censura gracias al apoyo de Le Pen y encarrila la aprobación del Presupuesto",
+    "summary": "El primer ministro francés Lecornu supera dos mociones de censura con apoyo de Le Pen y aprueba la primera parte del Presupuesto. Recurrirá a decreto para aprobar el resto.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html",
+    "published": "2026-12-11T18:29:57+00:00",
+    "event_id": "3a9fb771b80f",
+    "sources": [
+     {
+      "title": "Lecornu supera dos mociones de censura gracias al apoyo de Le Pen y encarrila la aprobación del Presupuesto",
+      "summary": "El primer ministro francés Lecornu supera dos mociones de censura con apoyo de Le Pen y aprueba la primera parte del Presupuesto. Recurrirá a decreto para aprobar el resto.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html",
+      "published": "2026-12-11T18:29:57+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "EU targets Russian athletes in latest sanctions over Ukraine conflict",
+    "summary": "EU member states agree to target Russian athletes, energy and financial sectors, and tighten travel restrictions in latest sanctions round over Ukraine conflict.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/11/eu-targets-russian-athletes-in-latest-sanctions-over-ukraine-conflict_6801478_4.html",
+    "published": "2026-12-11T17:07:15+00:00",
+    "event_id": "b42c4c3b0b03",
+    "sources": [
+     {
+      "title": "EU targets Russian athletes in latest sanctions over Ukraine conflict",
+      "summary": "EU member states agree to target Russian athletes, energy and financial sectors, and tighten travel restrictions in latest sanctions round over Ukraine conflict.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/11/eu-targets-russian-athletes-in-latest-sanctions-over-ukraine-conflict_6801478_4.html",
+      "published": "2026-12-11T17:07:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "UK to agree increased tariffs on Chinese EVs",
+    "summary": "UK to agree increased tariffs on Chinese electric vehicles, likely raising customer prices for Chinese cars in British market.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
+    "published": "2026-12-11T05:00:30+00:00",
+    "event_id": "f44c9152b9f5",
+    "sources": [
+     {
+      "title": "UK to agree increased tariffs on Chinese EVs",
+      "summary": "UK to agree increased tariffs on Chinese electric vehicles, likely raising customer prices for Chinese cars in British market.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
+      "published": "2026-12-11T05:00:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "John Healey vows to watch UK fuel retailers ‘like a hawk’",
+    "summary": "UK transport secretary John Healey pledges to monitor fuel retailers closely after CMA report shows drivers charged up to 12 pence more per litre in low-competition areas.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
+    "published": "2026-12-11T18:00:06+00:00",
+    "event_id": "38121789f284",
+    "sources": [
+     {
+      "title": "John Healey vows to watch UK fuel retailers ‘like a hawk’",
+      "summary": "UK transport secretary John Healey pledges to monitor fuel retailers closely after CMA report shows drivers charged up to 12 pence more per litre in low-competition areas.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
+      "published": "2026-12-11T18:00:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
+    "summary": "La UE aprueba el euro digital tras más de tres años de tramitación. Negociadores cerraron acuerdo vinculante para su entrada en vigor.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
+    "published": "2026-12-11T19:17:50+00:00",
+    "event_id": "037ed3f561fa",
+    "sources": [
+     {
+      "title": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
+      "summary": "La UE aprueba el euro digital tras más de tres años de tramitación. Negociadores cerraron acuerdo vinculante para su entrada en vigor.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
+      "published": "2026-12-11T19:17:50+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-10",
+    "previous_event_id": "037ed3f561fa"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
+    "summary": "US Treasury provides short-term loan enabling Venezuela to pay nearly $3 billion in debt owed to Inter-American Development Bank.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt",
+    "published": "2026-12-11T17:41:15+00:00",
+    "event_id": "060647218609",
+    "sources": [
+     {
+      "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
+      "summary": "US Treasury provides short-term loan enabling Venezuela to pay nearly $3 billion in debt owed to Inter-American Development Bank.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt",
+      "published": "2026-12-11T17:41:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+    "summary": "Stocks slide and dollar surges after Federal Reserve signals further rate rises and data confirms stubbornly high US inflation persists.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+    "published": "2026-12-11T01:23:09+00:00",
+    "event_id": "4a07b11c96af",
+    "sources": [
+     {
+      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+      "summary": "Stocks slide and dollar surges after Federal Reserve signals further rate rises and data confirms stubbornly high US inflation persists.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "published": "2026-12-11T01:23:09+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Stocks slide and dollar surges after Federal Reserve signals further rate rises",
+    "previous_date": "2026-12-10",
+    "previous_event_id": "4a07b11c96af"
+   },
+   {
+    "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
+    "summary": "Brazil's inflation accelerates further above target as central bank maintains double-digit interest rates while economy cools.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
+    "published": "2026-12-11T12:16:16+00:00",
+    "event_id": "0517c2c30637",
+    "sources": [
+     {
+      "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
+      "summary": "Brazil's inflation accelerates further above target as central bank maintains double-digit interest rates while economy cools.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
+      "published": "2026-12-11T12:16:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "SEC Moves to Overhaul Short Seller, Securities Lending Reporting",
+    "summary": "Securities and Exchange Commission proposes overhauling reporting rules for short sellers and securities lending to ease regulatory requirements.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+    "published": "2026-12-11T21:58:25+00:00",
+    "event_id": "a2a6453603cd",
+    "sources": [
+     {
+      "title": "SEC Moves to Overhaul Short Seller, Securities Lending Reporting",
+      "summary": "Securities and Exchange Commission proposes overhauling reporting rules for short sellers and securities lending to ease regulatory requirements.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+      "published": "2026-12-11T21:58:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nissan to invest $1.4bn to expand production in 3 US plants",
+    "summary": "Nissan to invest $1.4 billion to expand production capacity across three US manufacturing plants.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants",
+    "published": null,
+    "event_id": "06795afa2e0a",
+    "sources": [
+     {
+      "title": "Nissan to invest $1.4bn to expand production in 3 US plants",
+      "summary": "Nissan to invest $1.4 billion to expand production capacity across three US manufacturing plants.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "US police responding to shooting at Milwaukee Islamic centre",
+    "summary": "Two dead in shooting at Milwaukee Islamic centre in Wisconsin; US police respond to attack at Islamic Dawah Center.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+    "published": "2026-12-11T20:32:00+00:00",
+    "event_id": "82a40b9d9f54",
+    "sources": [
+     {
+      "title": "US police responding to shooting at Milwaukee Islamic centre",
+      "summary": "Two dead in shooting at Milwaukee Islamic centre in Wisconsin; US police respond to attack at Islamic Dawah Center.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+      "published": "2026-12-11T20:32:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+    "summary": "纽约市长曼达尼就中国籍厨师梁傑財遭毆打致死案回应迟缓向外界道歉。特朗普称曾就此案致電習近平。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T13:53:26+00:00",
+    "event_id": "2f3222a2d1c6",
+    "sources": [
+     {
+      "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+      "summary": "纽约市长曼达尼就中国籍厨师梁傑財遭毆打致死案回应迟缓向外界道歉。特朗普称曾就此案致電習近平。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T13:53:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+    "summary": "Trump FCC repeal of TV ownership cap takes effect as court denies stay request; ruling on legality of repeal remains pending.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+    "published": "2026-12-11T19:05:47+00:00",
+    "event_id": "e75c6a497fea",
+    "sources": [
+     {
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "summary": "Trump FCC repeal of TV ownership cap takes effect as court denies stay request; ruling on legality of repeal remains pending.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+      "published": "2026-12-11T19:05:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "天問二號完成小行星採樣，中國成全球第三個在太空採集小行星樣本的國家",
+    "summary": "中國天問二號探測器完成小行星採樣，中國成全球第三個在太空採集小行星樣本的國家。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/",
+    "published": "2026-12-11T16:00:14+00:00",
+    "event_id": "cf9949de2926",
+    "sources": [
+     {
+      "title": "天問二號完成小行星採樣，中國成全球第三個在太空採集小行星樣本的國家",
+      "summary": "中國天問二號探測器完成小行星採樣，中國成全球第三個在太空採集小行星樣本的國家。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/",
+      "published": "2026-12-11T16:00:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "衛報：中國展出新式無人機、機器兵，縮小與美差距",
+    "summary": "珠海航展本週展出中國新式無人機、機器兵等裝備。外媒分析顯示中國縮小與美國國防科技的差距。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/11/guardian-china-new-drones-robot-soldiers-narrow-gap-us/",
+    "published": "2026-12-11T10:00:20+00:00",
+    "event_id": "c9854b07669b",
+    "sources": [
+     {
+      "title": "衛報：中國展出新式無人機、機器兵，縮小與美差距",
+      "summary": "珠海航展本週展出中國新式無人機、機器兵等裝備。外媒分析顯示中國縮小與美國國防科技的差距。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/11/guardian-china-new-drones-robot-soldiers-narrow-gap-us/",
+      "published": "2026-12-11T10:00:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英飛凌拓展 SiC 供應版圖，印度規劃斥資 1.41 億美元建廠",
+    "summary": "英飛凌與印度電熔礦物製造商CUMI建立策略合作。規劃投資約1.41億美元在印度建設SiC功率半導體廠。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/11/infineon-expands-sic-supply-india-141m-factory/",
+    "published": "2026-12-11T09:48:23+00:00",
+    "event_id": "d3fada4308f9",
+    "sources": [
+     {
+      "title": "英飛凌拓展 SiC 供應版圖，印度規劃斥資 1.41 億美元建廠",
+      "summary": "英飛凌與印度電熔礦物製造商CUMI建立策略合作。規劃投資約1.41億美元在印度建設SiC功率半導體廠。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/11/infineon-expands-sic-supply-india-141m-factory/",
+      "published": "2026-12-11T09:48:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "路透：遭控涉諜中國機構，資助歐美多地敏感技術研究",
+    "summary": "路透社發現中國通用技術研究院資助歐美研究人員進行密碼學與匿蹤等敏感技術研究，遭控涉及間諜活動。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/11/cgtri-is-dangerous/",
+    "published": "2026-12-11T09:50:06+00:00",
+    "event_id": "59fe82fcb68e",
+    "sources": [
+     {
+      "title": "路透：遭控涉諜中國機構，資助歐美多地敏感技術研究",
+      "summary": "路透社發現中國通用技術研究院資助歐美研究人員進行密碼學與匿蹤等敏感技術研究，遭控涉及間諜活動。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/11/cgtri-is-dangerous/",
+      "published": "2026-12-11T09:50:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英軍阿帕契將配無人僚機，Anduril 拿下 2,700 萬英鎊合約",
+    "summary": "英國國防部宣布美國公司Anduril英國子公司獲2,700萬英鎊合約。為英軍阿帕契直升機配備無人僚機。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/11/royal-army-and-anduril-singed-27million-gbp-contract-for-developing-loyal-wingmen-for-ah-64s/",
+    "published": "2026-12-11T09:37:34+00:00",
+    "event_id": "c89bca8d7da2",
+    "sources": [
+     {
+      "title": "英軍阿帕契將配無人僚機，Anduril 拿下 2,700 萬英鎊合約",
+      "summary": "英國國防部宣布美國公司Anduril英國子公司獲2,700萬英鎊合約。為英軍阿帕契直升機配備無人僚機。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/11/royal-army-and-anduril-singed-27million-gbp-contract-for-developing-loyal-wingmen-for-ah-64s/",
+      "published": "2026-12-11T09:37:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
+    "summary": "Escocia aprueba la construcción del proyecto Ossian, el mayor parque eólico flotante del mundo. El proyecto incluirá 265 aerogeneradores en el mar.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
+    "published": "2026-12-11T19:01:20+00:00",
+    "event_id": "8250e9fb57ce",
+    "sources": [
+     {
+      "title": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
+      "summary": "Escocia aprueba la construcción del proyecto Ossian, el mayor parque eólico flotante del mundo. El proyecto incluirá 265 aerogeneradores en el mar.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
+      "published": "2026-12-11T19:01:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Easing power grid congestion",
+    "summary": "Google DeepMind's CANOS-PST and CANOS-Switch tools help grid operators relieve power grid congestion in milliseconds.",
+    "lang": "en",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "published": "2026-12-11T14:59:34+00:00",
+    "event_id": "34019ad79910",
+    "sources": [
+     {
+      "title": "Easing power grid congestion",
+      "summary": "Google DeepMind's CANOS-PST and CANOS-Switch tools help grid operators relieve power grid congestion in milliseconds.",
+      "lang": "en",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published": "2026-12-11T14:59:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "OpenAI introduces GPT-6.3 Astra, its new flagship model designed for handling complex and demanding work tasks.",
+    "lang": "en",
+    "source": "OpenAI News",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published": "2026-12-11T19:00:00+00:00",
+    "event_id": "a0beaac744c1",
+    "sources": [
+     {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI introduces GPT-6.3 Astra, its new flagship model designed for handling complex and demanding work tasks.",
+      "lang": "en",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11T19:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla found 146 Firefox bugs in three weeks using GPT-6 Cyber; engineers assess findings and review fixes before user release.",
+    "lang": "en",
+    "source": "OpenAI News",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "published": "2026-12-11T00:00:00+00:00",
+    "event_id": "e9e709dd7903",
+    "sources": [
+     {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla found 146 Firefox bugs in three weeks using GPT-6 Cyber; engineers assess findings and review fixes before user release.",
+      "lang": "en",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11T00:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "summary": "NASA rebooted Voyager 1 after communication stopped; spacecraft now located over one light-day from Earth.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+    "published": "2026-12-11T20:07:30+00:00",
+    "event_id": "ca0ca932a416",
+    "sources": [
+     {
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "summary": "NASA rebooted Voyager 1 after communication stopped; spacecraft now located over one light-day from Earth.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "published": "2026-12-11T20:07:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+    "summary": "Delivery drone noise complaints surge as more US cities deploy drones; FAA data tracks emerging noise problem locations.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+    "published": "2026-12-11T19:25:36+00:00",
+    "event_id": "382ed8864a49",
+    "sources": [
+     {
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "summary": "Delivery drone noise complaints surge as more US cities deploy drones; FAA data tracks emerging noise problem locations.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "published": "2026-12-11T19:25:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
