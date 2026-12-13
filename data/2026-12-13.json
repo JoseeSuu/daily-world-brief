@@ -1,0 +1,836 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T20:14:35.873180+00:00",
+ "mode": "full",
+ "cost_usd": 0.0521,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0201
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-12",
+  "articles": 37,
+  "uncompared_articles": 0,
+  "events": 33,
+  "cost_usd": 0.0198
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China Details Fiscal Priorities, Sets Out to Clear Overdue Bills",
+    "summary": "China's Finance Ministry outlined fiscal priorities for 2025 and plans to settle overdue bills. The announcement follows top economic leadership meetings this week.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills",
+    "published": "2026-12-13T07:24:00+00:00",
+    "event_id": "51223f6dc88c",
+    "sources": [
+     {
+      "title": "China Details Fiscal Priorities, Sets Out to Clear Overdue Bills",
+      "summary": "China's Finance Ministry outlined fiscal priorities for 2025 and plans to settle overdue bills. The announcement follows top economic leadership meetings this week.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills",
+      "published": "2026-12-13T07:24:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Takaichi seeks to win over Trump on Japan's defense spending at G20",
+    "summary": "Japanese Defense Minister Takaichi aims to convince Trump on Japan's defense spending at the G20 summit. The discussion underscores security alliance priorities.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20",
+    "published": null,
+    "event_id": "815925721102",
+    "sources": [
+     {
+      "title": "Takaichi seeks to win over Trump on Japan's defense spending at G20",
+      "summary": "Japanese Defense Minister Takaichi aims to convince Trump on Japan's defense spending at the G20 summit. The discussion underscores security alliance priorities.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20",
+      "published": null
+     },
+     {
+      "title": "Japan, EU to agree to deepen economic security cooperation",
+      "summary": "Japan plans to urge the EU to revise proposed legislation excluding Japanese electric vehicles from preferential treatment. The effort deepens economic security cooperation.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/",
+      "published": "2026-12-13T11:34:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israeli PM Gadi Eisenkot announces an inquiry into October 7 security failures",
+    "summary": "Israeli Prime Minister Gadi Eisenkot announced an inquiry into October 7 security failures. The investigation addresses the Hamas-led attack preparation lapses.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
+    "published": "2026-12-13T17:26:19+00:00",
+    "event_id": "f25be37fbc1e",
+    "sources": [
+     {
+      "title": "Israeli PM Gadi Eisenkot announces an inquiry into October 7 security failures",
+      "summary": "Israeli Prime Minister Gadi Eisenkot announced an inquiry into October 7 security failures. The investigation addresses the Hamas-led attack preparation lapses.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
+      "published": "2026-12-13T17:26:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Corea del Norte designa “objetivos principales” de sus armas estratégicas las bases japonesas de misiles de largo alcance",
+    "summary": "Corea del Norte designa bases japonesas de misiles como objetivos estratégicos principales. Pyongyang protesta contra el despliegue defensivo estadounidense en Hokkaido.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html",
+    "published": "2026-12-13T08:45:05+00:00",
+    "event_id": "d526facfcdcb",
+    "sources": [
+     {
+      "title": "Corea del Norte designa “objetivos principales” de sus armas estratégicas las bases japonesas de misiles de largo alcance",
+      "summary": "Corea del Norte designa bases japonesas de misiles como objetivos estratégicos principales. Pyongyang protesta contra el despliegue defensivo estadounidense en Hokkaido.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html",
+      "published": "2026-12-13T08:45:05+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "d526facfcdcb"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "BOJ and Japan banks race to catch up on tokenized deposits",
+    "summary": "Japan's central bank and commercial banks are advancing tokenized deposit initiatives. The effort modernizes banking infrastructure and payment systems.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
+    "published": null,
+    "event_id": "04c7a1179a6a",
+    "sources": [
+     {
+      "title": "BOJ and Japan banks race to catch up on tokenized deposits",
+      "summary": "Japan's central bank and commercial banks are advancing tokenized deposit initiatives. The effort modernizes banking infrastructure and payment systems.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
+    "summary": "鴻海揭示醫療AI模型布局，計劃將名醫診斷能力轉化為人工智慧。目標在三年內完成系列認證取得。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+    "published": "2026-12-13T07:00:43+00:00",
+    "event_id": "7fbd98b9e3b2",
+    "sources": [
+     {
+      "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
+      "summary": "鴻海揭示醫療AI模型布局，計劃將名醫診斷能力轉化為人工智慧。目標在三年內完成系列認證取得。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+      "published": "2026-12-13T07:00:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "三星將召開全球戰略會議，布局 2027 年新成長動能",
+    "summary": "三星電子召開全球戰略會議，為2027年營運布局新增長動能。在全球經濟不確定性下聚焦核心業務發展。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/13/samsung-electronics-2/",
+    "published": "2026-12-13T07:30:32+00:00",
+    "event_id": "e0ecf00ab631",
+    "sources": [
+     {
+      "title": "三星將召開全球戰略會議，布局 2027 年新成長動能",
+      "summary": "三星電子召開全球戰略會議，為2027年營運布局新增長動能。在全球經濟不確定性下聚焦核心業務發展。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/13/samsung-electronics-2/",
+      "published": "2026-12-13T07:30:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
+    "summary": "China domina la fabricación de vehículos a escala industrial. Ahora busca replicar este éxito produciendo 100.000 drones kamikaze.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
+    "published": "2026-12-13T16:31:21+00:00",
+    "event_id": "d59f547a0850",
+    "sources": [
+     {
+      "title": "China ha aprendido a fabricar coches como churros. Ahora quiere hacer exactamente lo mismo con 100.000 drones kamikaze",
+      "summary": "China domina la fabricación de vehículos a escala industrial. Ahora busca replicar este éxito produciendo 100.000 drones kamikaze.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/china-ha-aprendido-a-fabricar-coches-como-churros-ahora-quiere-hacer-exactamente-100-000-drones-kamikaze",
+      "published": "2026-12-13T16:31:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+    "summary": "ECB, BOE, and BOJ are expected to raise rates in coming weeks, completing G-7 coordinated efforts. The hikes aim to restore inflation control across wealthy economies.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+    "published": "2026-12-12T21:00:00+00:00",
+    "event_id": "4a07b11c96af",
+    "sources": [
+     {
+      "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+      "summary": "ECB, BOE, and BOJ are expected to raise rates in coming weeks, completing G-7 coordinated efforts. The hikes aim to restore inflation control across wealthy economies.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+      "published": "2026-12-12T21:00:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "4a07b11c96af"
+   },
+   {
+    "title": "Kremlin-backed fintech laundered $10bn using Tether",
+    "summary": "Russia's A7 fintech scheme laundered $10 billion using Tether stablecoin. The operation helped Russian businesses pay for imports despite western sanctions.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+    "published": "2026-12-13T05:00:09+00:00",
+    "event_id": "3d086966e851",
+    "sources": [
+     {
+      "title": "Kremlin-backed fintech laundered $10bn using Tether",
+      "summary": "Russia's A7 fintech scheme laundered $10 billion using Tether stablecoin. The operation helped Russian businesses pay for imports despite western sanctions.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+      "published": "2026-12-13T05:00:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Las claves: ING y CaixaBank no tenían prisa por llegar a un acuerdo por Cetelem",
+    "summary": "ING y CaixaBank no tenían prisa por alcanzar un acuerdo sobre Cetelem. El prestamista no genera suficientes ganancias para justificar la operación.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/opinion/2026-12-13/las-claves-ing-y-caixabank-no-tenian-prisa-por-llegar-a-un-acuerdo-por-cetelem.html",
+    "published": "2026-12-13T04:40:00+00:00",
+    "event_id": "20ffb91ac32f",
+    "sources": [
+     {
+      "title": "Las claves: ING y CaixaBank no tenían prisa por llegar a un acuerdo por Cetelem",
+      "summary": "ING y CaixaBank no tenían prisa por alcanzar un acuerdo sobre Cetelem. El prestamista no genera suficientes ganancias para justificar la operación.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-13/las-claves-ing-y-caixabank-no-tenian-prisa-por-llegar-a-un-acuerdo-por-cetelem.html",
+      "published": "2026-12-13T04:40:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Serbia steps up security as it seeks cause of arms factory explosions",
+    "summary": "Serbia increased security at military and defense sites following factory explosions near Belgrade. Thirteen people died and nearly 2,000 were injured in the blasts.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+    "published": "2026-12-13T18:29:31+00:00",
+    "event_id": "e13ecdf87029",
+    "sources": [
+     {
+      "title": "Serbia steps up security as it seeks cause of arms factory explosions",
+      "summary": "Serbia increased security at military and defense sites following factory explosions near Belgrade. Thirteen people died and nearly 2,000 were injured in the blasts.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+      "published": "2026-12-13T18:29:31+00:00"
+     },
+     {
+      "title": "What we know about the deadly Serbia factory blast",
+      "summary": "Thirteen people died and hundreds were injured in explosions at a Serbian factory. Authorities have not ruled out sabotage as a possible cause.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T06:34:05+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Serbia steps up security as it seeks cause of arms factory explosions",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "e13ecdf87029"
+   },
+   {
+    "title": "Germans hold mass protests against far right",
+    "summary": "Mass protests erupted across Germany against the far-right Alternative for Germany party. Over 20,000 people protested in Hamburg and 8,000 in Berlin.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html",
+    "published": "2026-12-12T18:45:41+00:00",
+    "event_id": "cfa87ed83b00",
+    "sources": [
+     {
+      "title": "Germans hold mass protests against far right",
+      "summary": "Mass protests erupted across Germany against the far-right Alternative for Germany party. Over 20,000 people protested in Hamburg and 8,000 in Berlin.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html",
+      "published": "2026-12-12T18:45:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+    "summary": "Russia escalated missile and drone strikes on central Kyiv, creating dangerous conditions for residents. Diplomats face heightened security risks in the Ukrainian capital.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+    "published": "2026-12-12T22:35:46+00:00",
+    "event_id": "df804c6694fb",
+    "sources": [
+     {
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "summary": "Russia escalated missile and drone strikes on central Kyiv, creating dangerous conditions for residents. Diplomats face heightened security risks in the Ukrainian capital.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "published": "2026-12-12T22:35:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
+    "summary": "Trump said Putin will participate in the G20 via video conference, excluding Zelenskyy. The arrangement reflects ongoing conflict five years after Russia's invasion.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
+    "published": "2026-12-13T09:34:00+00:00",
+    "event_id": "a7f041a9f4dd",
+    "sources": [
+     {
+      "title": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
+      "summary": "Trump said Putin will participate in the G20 via video conference, excluding Zelenskyy. The arrangement reflects ongoing conflict five years after Russia's invasion.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
+      "published": "2026-12-13T09:34:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
+    "summary": "Belgium's Prime Minister Bart De Wever resigned after months of failed budget negotiations. The impasse prevented the government from reaching a fiscal agreement.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T19:03:04+00:00",
+    "event_id": "7e991d8d0089",
+    "sources": [
+     {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Belgium's Prime Minister Bart De Wever resigned after months of failed budget negotiations. The impasse prevented the government from reaching a fiscal agreement.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:03:04+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "7e991d8d0089"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+    "summary": "New York City Mayor Zohran Mamdani proposes higher taxes on millionaires. The measure aims to increase revenue from wealthy residents.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+    "published": "2026-12-13T15:54:55+00:00",
+    "event_id": "2eba0cd8a6d1",
+    "sources": [
+     {
+      "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+      "summary": "New York City Mayor Zohran Mamdani proposes higher taxes on millionaires. The measure aims to increase revenue from wealthy residents.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+      "published": "2026-12-13T15:54:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Vance declares end of globalism as he hones populist pitch",
+    "summary": "Vice-President Vance declared the end of globalism to business executives. He warned of socialist retribution if workers don't share in economic success.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+    "published": "2026-12-12T23:24:37+00:00",
+    "event_id": "80c89d3eefc1",
+    "sources": [
+     {
+      "title": "Vance declares end of globalism as he hones populist pitch",
+      "summary": "Vice-President Vance declared the end of globalism to business executives. He warned of socialist retribution if workers don't share in economic success.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+      "published": "2026-12-12T23:24:37+00:00"
+     },
+     {
+      "title": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20",
+      "summary": "Vice-President Vance declared that the era of globalism is over at the G20. The statement set an assertive tone for US economic priorities.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+      "published": "2026-12-13T01:55:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
+    "summary": "Chinese President Xi Jinping arrived in Miami for the G20 summit. This marks his fourth face-to-face meeting with President Trump.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+    "published": "2026-12-13T16:22:06+00:00",
+    "event_id": "0c6c39f5015b",
+    "sources": [
+     {
+      "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
+      "summary": "Chinese President Xi Jinping arrived in Miami for the G20 summit. This marks his fourth face-to-face meeting with President Trump.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+      "published": "2026-12-13T16:22:06+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "0c6c39f5015b"
+   },
+   {
+    "title": "Israel’s Eisenkot expected to meet Trump in Florida this month, official says",
+    "summary": "Israeli Prime Minister Eisenkot is expected to meet Trump in Florida after December 20. The meeting will address bilateral security and strategic issues.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
+    "published": "2026-12-13T19:05:01+00:00",
+    "event_id": "5c6dab37c4dd",
+    "sources": [
+     {
+      "title": "Israel’s Eisenkot expected to meet Trump in Florida this month, official says",
+      "summary": "Israeli Prime Minister Eisenkot is expected to meet Trump in Florida after December 20. The meeting will address bilateral security and strategic issues.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
+      "published": "2026-12-13T19:05:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "summary": "Republicans won the final two House seats following Louisiana runoff elections on Saturday. The vote concluded the 2024 midterm election process.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-13T11:33:40+00:00",
+    "event_id": "dcb369d10e13",
+    "sources": [
+     {
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "summary": "Republicans won the final two House seats following Louisiana runoff elections on Saturday. The vote concluded the 2024 midterm election process.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T11:33:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+    "summary": "Ciudadanía cubana muestra escepticismo e incertidumbre ante planes de Estados Unidos. Existe miedo a un ataque militar pero también deseos de intervención estadounidense.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+    "published": "2026-12-12T16:56:19+00:00",
+    "event_id": "5048aee94f01",
+    "sources": [
+     {
+      "title": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+      "summary": "Ciudadanía cubana muestra escepticismo e incertidumbre ante planes de Estados Unidos. Existe miedo a un ataque militar pero también deseos de intervención estadounidense.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+      "published": "2026-12-12T16:56:19+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: \"Si esa es la vía, adelante\"",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "5048aee94f01"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
+    "summary": "Federal Reserve Bank of Minneapolis President Kashkari reaffirmed the Fed's commitment to reducing inflation. Officials will continue working toward price stability.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/fed-s-kashkari-says-officials-will-work-to-bring-down-inflation",
+    "published": "2026-12-13T16:38:49+00:00",
+    "event_id": "2727923cd90e",
+    "sources": [
+     {
+      "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
+      "summary": "Federal Reserve Bank of Minneapolis President Kashkari reaffirmed the Fed's commitment to reducing inflation. Officials will continue working toward price stability.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/fed-s-kashkari-says-officials-will-work-to-bring-down-inflation",
+      "published": "2026-12-13T16:38:49+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canada and India sign deal to cut or lower 95% of tariffs",
+    "summary": "Canada and India signed a trade agreement eliminating or reducing tariffs on 95% of goods. The deal marks improved relations between the two nations.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+    "published": "2026-12-12T23:21:34+00:00",
+    "event_id": "27a7c458f347",
+    "sources": [
+     {
+      "title": "Canada and India sign deal to cut or lower 95% of tariffs",
+      "summary": "Canada and India signed a trade agreement eliminating or reducing tariffs on 95% of goods. The deal marks improved relations between the two nations.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+      "published": "2026-12-12T23:21:34+00:00"
+     },
+     {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "summary": "Canada and India concluded trade negotiations eliminating or cutting most bilateral tariffs. The agreement represents a significant turnaround in bilateral relations.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T03:36:30+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "27a7c458f347"
+   },
+   {
+    "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
+    "summary": "Trump's trade chief rejected Chinese threats over tighter US chip export controls. The administration insists it won't compromise national security.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
+    "published": "2026-12-13T16:50:20+00:00",
+    "event_id": "0880d5fbb5ac",
+    "sources": [
+     {
+      "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
+      "summary": "Trump's trade chief rejected Chinese threats over tighter US chip export controls. The administration insists it won't compromise national security.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
+      "published": "2026-12-13T16:50:20+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US Won't Bow to China Threats Over Chip Curbs, Trade Chief Says",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "0880d5fbb5ac"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺",
+    "summary": "萊斯大學與Meta研發腕戴裝置，可用微小振動模擬虛擬觸覺。用戶無需戴手套即可感受虛擬觸感體驗。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations/",
+    "published": "2026-12-13T05:30:55+00:00",
+    "event_id": "a284eac9ab80",
+    "sources": [
+     {
+      "title": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺",
+      "summary": "萊斯大學與Meta研發腕戴裝置，可用微小振動模擬虛擬觸覺。用戶無需戴手套即可感受虛擬觸感體驗。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations/",
+      "published": "2026-12-13T05:30:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "summary": "A 60-person DC group helped expose Megaspeed chip smuggling and says the problem is far larger. The leader describes the investigation as just the beginning.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "published": "2026-12-13T18:46:34+00:00",
+    "event_id": "a53e858f3d34",
+    "sources": [
+     {
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "summary": "A 60-person DC group helped expose Megaspeed chip smuggling and says the problem is far larger. The leader describes the investigation as just the beginning.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "published": "2026-12-13T18:46:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El síndrome de La Habana llevaba años siendo un misterio, pero ahora ha aparecido otro problema: la CIA había manipulado las pruebas",
+    "summary": "El director del NIH pidió disculpas por la manipulación de pruebas del síndrome de La Habana. La CIA había alterado evidencia durante años.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/magnet/sindrome-habana-llevaba-anos-siendo-misterio-ahora-ha-aparecido-otro-problema-cia-habia-manipulado-pruebas",
+    "published": "2026-12-13T15:31:21+00:00",
+    "event_id": "8b3bb233dab0",
+    "sources": [
+     {
+      "title": "El síndrome de La Habana llevaba años siendo un misterio, pero ahora ha aparecido otro problema: la CIA había manipulado las pruebas",
+      "summary": "El director del NIH pidió disculpas por la manipulación de pruebas del síndrome de La Habana. La CIA había alterado evidencia durante años.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/sindrome-habana-llevaba-anos-siendo-misterio-ahora-ha-aparecido-otro-problema-cia-habia-manipulado-pruebas",
+      "published": "2026-12-13T15:31:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "summary": "Researchers found that video games like Tetris can hinder AI-powered cyberattacks. The discovery offers an unusual tool for combating growing digital threats.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "published": "2026-12-13T15:00:00+00:00",
+    "event_id": "4d64bf9561c2",
+    "sources": [
+     {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers found that video games like Tetris can hinder AI-powered cyberattacks. The discovery offers an unusual tool for combating growing digital threats.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-13T15:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI 發表 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+    "summary": "OpenAI發布GPT-6.3 Astra旗艦模型，強調能自主運作超過一天。公司緊追對手Anthropic搶占自主AI市場。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+    "published": "2026-12-13T09:13:41+00:00",
+    "event_id": "a0beaac744c1",
+    "sources": [
+     {
+      "title": "OpenAI 發表 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+      "summary": "OpenAI發布GPT-6.3 Astra旗艦模型，強調能自主運作超過一天。公司緊追對手Anthropic搶占自主AI市場。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+      "published": "2026-12-13T09:13:41+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "a0beaac744c1"
+   },
+   {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are urging lawmakers to pass legislation slowing frontier AI development. They cite competitive pressures within AI labs.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "published": "2026-12-12T18:00:00+00:00",
+    "event_id": "2f46df91b6db",
+    "sources": [
+     {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are urging lawmakers to pass legislation slowing frontier AI development. They cite competitive pressures within AI labs.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12T18:00:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "2f46df91b6db"
+   },
+   {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "summary": "Google may have paused work with data labeling startup Mercor amid unrelated accusations. The company's business operations in China remain under scrutiny.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "published": "2026-12-12T20:50:56+00:00",
+    "event_id": "1092c7a737a3",
+    "sources": [
+     {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "Google may have paused work with data labeling startup Mercor amid unrelated accusations. The company's business operations in China remain under scrutiny.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12T20:50:56+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-12",
+    "previous_event_id": "1092c7a737a3"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Una mujer de hace 23.000 años hallada en Francia deja una pregunta inquietante: por qué demonios tenía ADN de Siberia y neandertal",
+    "summary": "Restos de mujer de 23.000 años hallados en Francia contienen ADN de Siberia y neandertal. El descubrimiento plantea interrogantes sobre migraciones antiguas.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/magnet/mujer-hace-23-000-anos-hallada-francia-deja-pregunta-inquietante-que-demonios-tenia-adn-siberia-neandertal",
+    "published": "2026-12-13T17:01:22+00:00",
+    "event_id": "864978690417",
+    "sources": [
+     {
+      "title": "Una mujer de hace 23.000 años hallada en Francia deja una pregunta inquietante: por qué demonios tenía ADN de Siberia y neandertal",
+      "summary": "Restos de mujer de 23.000 años hallados en Francia contienen ADN de Siberia y neandertal. El descubrimiento plantea interrogantes sobre migraciones antiguas.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/mujer-hace-23-000-anos-hallada-francia-deja-pregunta-inquietante-que-demonios-tenia-adn-siberia-neandertal",
+      "published": "2026-12-13T17:01:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
