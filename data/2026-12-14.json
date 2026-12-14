@@ -1,0 +1,912 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T23:09:38.626437+00:00",
+ "mode": "full",
+ "cost_usd": 0.0583,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0186
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-13",
+  "articles": 39,
+  "uncompared_articles": 0,
+  "events": 37,
+  "cost_usd": 0.0245
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "tecnologia|europa": [
+   {
+    "title": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+    "summary": "Redsys confirma un ciberataque con aproximadamente 500.000 tarjetas bancarias potencialmente afectadas en España. El incidente afecta a usuarios que realizaron compras en línea durante el período del ataque.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+    "published": "2026-12-14T21:30:00+00:00",
+    "event_id": "3edd1b0c0208",
+    "sources": [
+     {
+      "title": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+      "summary": "Redsys confirma un ciberataque con aproximadamente 500.000 tarjetas bancarias potencialmente afectadas en España. El incidente afecta a usuarios que realizaron compras en línea durante el período del ataque.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+      "published": "2026-12-14T21:30:00+00:00"
+     },
+     {
+      "title": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+      "summary": "Redsys sufrió un ciberataque durante el Cyber Monday que afectó a medio millón de tarjetas bancarias. La plataforma descarta impacto en pagos físicos ni operaciones con Bizum.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+      "published": "2026-12-14T20:38:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Andy Burnham acusa a Rusia de haber perpetrado un ciberataque en junio contra el sector energético británico",
+    "summary": "El primer ministro británico acusa a Rusia de perpetrar un ciberataque contra el sector energético en junio, el primero de este tipo registrado en el país. Moscú niega la autoría del ataque.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-14/andy-burnham-acusa-a-rusia-de-haber-perpetrado-un-ciberataque-en-junio-contra-el-sector-energetico-britanico.html",
+    "published": "2026-12-14T08:54:02+00:00",
+    "event_id": "bf32b08d3cc8",
+    "sources": [
+     {
+      "title": "Andy Burnham acusa a Rusia de haber perpetrado un ciberataque en junio contra el sector energético británico",
+      "summary": "El primer ministro británico acusa a Rusia de perpetrar un ciberataque contra el sector energético en junio, el primero de este tipo registrado en el país. Moscú niega la autoría del ataque.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-14/andy-burnham-acusa-a-rusia-de-haber-perpetrado-un-ciberataque-en-junio-contra-el-sector-energetico-britanico.html",
+      "published": "2026-12-14T08:54:02+00:00"
+     },
+     {
+      "title": "柏南：英能源系統 6 月遭網攻，「幾乎確定」是俄所為",
+      "summary": "英国首相表示英国能源系统6月遭网络攻击，\"几乎确定\"是俄罗斯联邦安全局网络间谍单位所为。这是英国首次确认能源系统遭此类攻击。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/14/burnham-uk-energy-system-cyberattack-almost-certainly-russian/",
+      "published": "2026-12-14T10:00:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
+    "summary": "La plataforma española iLovePDF sufrió una brecha de seguridad que comprometió datos personales de usuarios. La empresa permite unir y reducir archivos PDF para envío por correo electrónico.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
+    "published": "2026-12-14T18:42:47+00:00",
+    "event_id": "5500e9bb7a30",
+    "sources": [
+     {
+      "title": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
+      "summary": "La plataforma española iLovePDF sufrió una brecha de seguridad que comprometió datos personales de usuarios. La empresa permite unir y reducir archivos PDF para envío por correo electrónico.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
+      "published": "2026-12-14T18:42:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+    "summary": "Apple's compliance approach with Russia sanctions has harmed developers who left the country, requiring app removal for account reinstatement regardless of citizenship. The policy affects independent developers.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+    "published": "2026-12-14T21:18:21+00:00",
+    "event_id": "f1ebaea2518b",
+    "sources": [
+     {
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple's compliance approach with Russia sanctions has harmed developers who left the country, requiring app removal for account reinstatement regardless of citizenship. The policy affects independent developers.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "published": "2026-12-14T21:18:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "La Fed vuelve a subir tipos: un objetivo claro, un camino incierto",
+    "summary": "La Reserva Federal vuelve a subir los tipos de interés en un contexto de incertidumbre sobre la evolución futura de la inflación. El cambio marca un giro respecto a las expectativas de hace un año.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-fed-vuelve-a-subir-tipos-un-objetivo-claro-un-camino-incierto.html",
+    "published": "2026-12-14T04:25:00+00:00",
+    "event_id": "888cae7b8131",
+    "sources": [
+     {
+      "title": "La Fed vuelve a subir tipos: un objetivo claro, un camino incierto",
+      "summary": "La Reserva Federal vuelve a subir los tipos de interés en un contexto de incertidumbre sobre la evolución futura de la inflación. El cambio marca un giro respecto a las expectativas de hace un año.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-fed-vuelve-a-subir-tipos-un-objetivo-claro-un-camino-incierto.html",
+      "published": "2026-12-14T04:25:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
+    "summary": "España entrena sus plantas solares para estabilizar la red eléctrica, función que antes realizaban centrales de gas. La medida busca prevenir apagones como el ocurrido el 28 de abril de 2025.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
+    "published": "2026-12-14T20:31:21+00:00",
+    "event_id": "f062386935ae",
+    "sources": [
+     {
+      "title": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
+      "summary": "España entrena sus plantas solares para estabilizar la red eléctrica, función que antes realizaban centrales de gas. La medida busca prevenir apagones como el ocurrido el 28 de abril de 2025.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
+      "published": "2026-12-14T20:31:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ECB selects design for new euro banknotes",
+    "summary": "The European Central Bank selected a design for new euro banknotes. The new currency notes will update the existing design.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+    "published": "2026-12-14T16:40:00+00:00",
+    "event_id": "21526084bf38",
+    "sources": [
+     {
+      "title": "ECB selects design for new euro banknotes",
+      "summary": "The European Central Bank selected a design for new euro banknotes. The new currency notes will update the existing design.",
+      "lang": "en",
+      "source": "BCE (notas de prensa)",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "published": "2026-12-14T16:40:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "summary": "UK 10-year borrowing costs fell below 5% as falling energy prices and weak economic data prompted traders to reduce interest rate rise bets. The decline reflects reduced inflation expectations.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+    "published": "2026-12-14T16:49:53+00:00",
+    "event_id": "9624567edb61",
+    "sources": [
+     {
+      "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+      "summary": "UK 10-year borrowing costs fell below 5% as falling energy prices and weak economic data prompted traders to reduce interest rate rise bets. The decline reflects reduced inflation expectations.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+      "published": "2026-12-14T16:49:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "Vietnam strikes US trade deal with Boeing orders, tariff cuts",
+    "summary": "Vietnam struck a US trade deal featuring Boeing aircraft orders and tariff reductions. The agreement strengthens bilateral trade relations between the two nations.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts",
+    "published": null,
+    "event_id": "43a37a1c3a16",
+    "sources": [
+     {
+      "title": "Vietnam strikes US trade deal with Boeing orders, tariff cuts",
+      "summary": "Vietnam struck a US trade deal featuring Boeing aircraft orders and tariff reductions. The agreement strengthens bilateral trade relations between the two nations.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+    "summary": "India's inflation exceeded the central bank's 6% upper limit for a second consecutive month in November while trade deficit hit record levels. The pressures challenge the Reserve Bank of India's policy stance.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+    "published": "2026-12-14T15:25:06+00:00",
+    "event_id": "29bfc8d9cebb",
+    "sources": [
+     {
+      "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+      "summary": "India's inflation exceeded the central bank's 6% upper limit for a second consecutive month in November while trade deficit hit record levels. The pressures challenge the Reserve Bank of India's policy stance.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+      "published": "2026-12-14T15:25:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US, India sign trade deal on G20 summit sidelines",
+    "summary": "The US and India signed a trade deal on the sidelines of the G20 summit. The agreement strengthens economic ties between the two nations.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/world/us-india-trade-deal-g20-summit-6716176",
+    "published": "2026-12-14T22:50:02+00:00",
+    "event_id": "c88bf712c3cd",
+    "sources": [
+     {
+      "title": "US, India sign trade deal on G20 summit sidelines",
+      "summary": "The US and India signed a trade deal on the sidelines of the G20 summit. The agreement strengthens economic ties between the two nations.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/world/us-india-trade-deal-g20-summit-6716176",
+      "published": "2026-12-14T22:50:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "South Korea's SK Hynix to build first-ever Japan chip fab",
+    "summary": "SK Hynix announced plans to build its first chip manufacturing facility in Japan. The move expands the South Korean company's production capacity in Asia.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab",
+    "published": null,
+    "event_id": "582c66d744a9",
+    "sources": [
+     {
+      "title": "South Korea's SK Hynix to build first-ever Japan chip fab",
+      "summary": "SK Hynix announced plans to build its first chip manufacturing facility in Japan. The move expands the South Korean company's production capacity in Asia.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能",
+    "summary": "光寶科宣布投资6.8亿元在高雄厂扩产，以应对AI数据中心高功率电源需求增长。公司持续扩大台湾及海外生产布局。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/14/lite-on-kaohsiung-power-upgrade-capex-growth/",
+    "published": "2026-12-14T09:06:58+00:00",
+    "event_id": "5b245e39cefd",
+    "sources": [
+     {
+      "title": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能",
+      "summary": "光寶科宣布投资6.8亿元在高雄厂扩产，以应对AI数据中心高功率电源需求增长。公司持续扩大台湾及海外生产布局。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/14/lite-on-kaohsiung-power-upgrade-capex-growth/",
+      "published": "2026-12-14T09:06:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "日本汽車零組件大廠DENSO利用數位分身改善製造設備，回焊爐耗電量有望減半",
+    "summary": "日本汽车零组件大厂电装利用数字孪生技术改善制造设备，使回焊炉耗电量有望降低50%。技术还能将设备开发时间缩短至原本1/6，成本降至1/8。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181293",
+    "published": "2026-12-14T06:12:23+00:00",
+    "event_id": "aef9b8d7606b",
+    "sources": [
+     {
+      "title": "日本汽車零組件大廠DENSO利用數位分身改善製造設備，回焊爐耗電量有望減半",
+      "summary": "日本汽车零组件大厂电装利用数字孪生技术改善制造设备，使回焊炉耗电量有望降低50%。技术还能将设备开发时间缩短至原本1/6，成本降至1/8。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181293",
+      "published": "2026-12-14T06:12:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "How Japan's Takaichi outmaneuvered opposition to win key tax cut",
+    "summary": "Japan's Takaichi successfully navigated political opposition to secure approval for a key tax cut. The victory demonstrates her legislative maneuvering skills.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/how-japan-s-takaichi-outmaneuvered-opposition-to-win-key-tax-cut",
+    "published": null,
+    "event_id": "815925721102",
+    "sources": [
+     {
+      "title": "How Japan's Takaichi outmaneuvered opposition to win key tax cut",
+      "summary": "Japan's Takaichi successfully navigated political opposition to secure approval for a key tax cut. The victory demonstrates her legislative maneuvering skills.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/how-japan-s-takaichi-outmaneuvered-opposition-to-win-key-tax-cut",
+      "published": null
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-13",
+    "previous_event_id": "815925721102"
+   },
+   {
+    "title": "Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’",
+    "summary": "The Saudi-led coalition said it thwarted a Houthi drone attack targeting a civilian landmark in Riyadh. The coalition intercepted the attack minutes after it was launched.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower",
+    "published": "2026-12-14T20:30:25+00:00",
+    "event_id": "b86dc15085a9",
+    "sources": [
+     {
+      "title": "Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’",
+      "summary": "The Saudi-led coalition said it thwarted a Houthi drone attack targeting a civilian landmark in Riyadh. The coalition intercepted the attack minutes after it was launched.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower",
+      "published": "2026-12-14T20:30:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "两名美国学者遭中国拘押，特朗普预计将就此向习近平施压",
+    "summary": "两名美国学者遭中国拘押，特朗普预计将在与习近平会面时对此施压。中国指控地震学家陈友麟和政治学者敏辛涉嫌间谍活动，美国国务院认定两人遭非法拘押。",
+    "lang": "zh",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/world/20261214/trump-xi-detained-academics/?utm_source=RSS",
+    "published": "2026-12-14T02:14:38+00:00",
+    "event_id": "5850713981e3",
+    "sources": [
+     {
+      "title": "两名美国学者遭中国拘押，特朗普预计将就此向习近平施压",
+      "summary": "两名美国学者遭中国拘押，特朗普预计将在与习近平会面时对此施压。中国指控地震学家陈友麟和政治学者敏辛涉嫌间谍活动，美国国务院认定两人遭非法拘押。",
+      "lang": "zh",
+      "source": "纽约时报中文网",
+      "url": "https://cn.nytimes.com/world/20261214/trump-xi-detained-academics/?utm_source=RSS",
+      "published": "2026-12-14T02:14:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "summary": "Israel's new cabinet approved an inquiry into authorities' failures during the October 7, 2023 Hamas attack. This marks Israel's first official investigation into the security failures that enabled the assault.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-14T16:03:02+00:00",
+    "event_id": "f25be37fbc1e",
+    "sources": [
+     {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "Israel's new cabinet approved an inquiry into authorities' failures during the October 7, 2023 Hamas attack. This marks Israel's first official investigation into the security failures that enabled the assault.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T16:03:02+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-13",
+    "previous_event_id": "f25be37fbc1e"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+    "summary": "The ECB adopted opinions regarding the appointment of its future President and two Executive Board members. The selections represent key leadership decisions for the institution.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+    "published": "2026-12-14T15:00:00+00:00",
+    "event_id": "670f12dcc938",
+    "sources": [
+     {
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "summary": "The ECB adopted opinions regarding the appointment of its future President and two Executive Board members. The selections represent key leadership decisions for the institution.",
+      "lang": "en",
+      "source": "BCE (notas de prensa)",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "published": "2026-12-14T15:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+    "summary": "Russia confirmed Christmas and New Year ceasefires in Ukraine, potentially providing six total days of respite for the conflict. The temporary pauses mark a rare break in fighting.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-14T16:23:19+00:00",
+    "event_id": "9f2c6f3fff22",
+    "sources": [
+     {
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "summary": "Russia confirmed Christmas and New Year ceasefires in Ukraine, potentially providing six total days of respite for the conflict. The temporary pauses mark a rare break in fighting.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T16:23:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "summary": "Putin told G20 leaders via video link the Ukraine war is not an invasion and criticized Western sanctions. British official Burnham urged him to end the killing.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-14T19:35:45+00:00",
+    "event_id": "a2e16073b4ed",
+    "sources": [
+     {
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Putin told G20 leaders via video link the Ukraine war is not an invasion and criticized Western sanctions. British official Burnham urged him to end the killing.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T19:35:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "How France tracked down and arrested a Syrian general responsible for 2013 chemical attacks",
+    "summary": "France tracked down and arrested Syrian general Bassam al-Hassan on December 3, charging him with complicity in crimes against humanity related to 2013 chemical attacks. Assad's former aide was indicted and jailed.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/france/article/2026/12/14/how-france-tracked-down-and-arrested-a-syrian-general-responsible-for-2013-chemical-attacks_6803656_7.html",
+    "published": "2026-12-14T16:00:10+00:00",
+    "event_id": "1672fe38f571",
+    "sources": [
+     {
+      "title": "How France tracked down and arrested a Syrian general responsible for 2013 chemical attacks",
+      "summary": "France tracked down and arrested Syrian general Bassam al-Hassan on December 3, charging him with complicity in crimes against humanity related to 2013 chemical attacks. Assad's former aide was indicted and jailed.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/france/article/2026/12/14/how-france-tracked-down-and-arrested-a-syrian-general-responsible-for-2013-chemical-attacks_6803656_7.html",
+      "published": "2026-12-14T16:00:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Serbian prosecutors probe deadly blast at explosives factory",
+    "summary": "Serbian prosecutors are investigating the causes of a deadly explosion at an explosives factory that killed multiple people. Possible sabotage cannot be ruled out as investigators examine the incident.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-13T19:29:00+00:00",
+    "event_id": "e13ecdf87029",
+    "sources": [
+     {
+      "title": "Serbian prosecutors probe deadly blast at explosives factory",
+      "summary": "Serbian prosecutors are investigating the causes of a deadly explosion at an explosives factory that killed multiple people. Possible sabotage cannot be ruled out as investigators examine the incident.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-13T19:29:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-13",
+    "previous_event_id": "e13ecdf87029"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Trump Media group’s merger with nuclear fusion company approved",
+    "summary": "Trump Media group's merger with a nuclear fusion company won approval, uniting two loss-making entities in a fresh pivot for the Truth Social platform operator. The deal aims to commercialize nuclear fusion technology.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+    "published": "2026-12-14T17:52:19+00:00",
+    "event_id": "75833632eead",
+    "sources": [
+     {
+      "title": "Trump Media group’s merger with nuclear fusion company approved",
+      "summary": "Trump Media group's merger with a nuclear fusion company won approval, uniting two loss-making entities in a fresh pivot for the Truth Social platform operator. The deal aims to commercialize nuclear fusion technology.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+      "published": "2026-12-14T17:52:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "FirstFT: Borrowing against AI chips tops $200bn",
+    "summary": "Borrowing against AI chips has surpassed $200 billion as demand for computing power accelerates. The growth reflects AI sector momentum.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
+    "published": "2026-12-14T11:02:05+00:00",
+    "event_id": "bc49fc225c2a",
+    "sources": [
+     {
+      "title": "FirstFT: Borrowing against AI chips tops $200bn",
+      "summary": "Borrowing against AI chips has surpassed $200 billion as demand for computing power accelerates. The growth reflects AI sector momentum.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
+      "published": "2026-12-14T11:02:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+    "summary": "The critical NemesIIS Windows vulnerability continues to be exploited despite awareness of the flaw. Active attacks persist against affected systems.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+    "published": "2026-12-14T21:38:06+00:00",
+    "event_id": "23e05a0a597a",
+    "sources": [
+     {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The critical NemesIIS Windows vulnerability continues to be exploited despite awareness of the flaw. Active attacks persist against affected systems.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "published": "2026-12-14T21:38:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "summary": "Perplexity raised $35 billion in valuation with participation from Nvidia, demonstrating successful pivot to enterprise AI. The funding reflects strong investor confidence in the company's direction.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "published": "2026-12-14T20:41:52+00:00",
+    "event_id": "84ba1eb00f30",
+    "sources": [
+     {
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "summary": "Perplexity raised $35 billion in valuation with participation from Nvidia, demonstrating successful pivot to enterprise AI. The funding reflects strong investor confidence in the company's direction.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "published": "2026-12-14T20:41:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "OpenAI更新旗艦模型GPT-6.3 Astra，新增24小時持續推理與原生影音理解能力",
+    "summary": "OpenAI推出新旗舰推理模型GPT-6.3 Astra，新增24小时持续推理能力和原生影音理解功能。开发者可通过API让模型自主执行单项任务至24小时。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181279",
+    "published": "2026-12-15T08:12:00+00:00",
+    "event_id": "a0beaac744c1",
+    "sources": [
+     {
+      "title": "OpenAI更新旗艦模型GPT-6.3 Astra，新增24小時持續推理與原生影音理解能力",
+      "summary": "OpenAI推出新旗舰推理模型GPT-6.3 Astra，新增24小时持续推理能力和原生影音理解功能。开发者可通过API让模型自主执行单项任务至24小时。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181279",
+      "published": "2026-12-15T08:12:00+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-13",
+    "previous_event_id": "a0beaac744c1"
+   },
+   {
+    "title": "羅曼太空望遠鏡首批影像亮相！百億畫素巨幅影像，從銀河系核心看到 8 億光年外的星系團",
+    "summary": "NASA的罗曼太空望远镜首批影像发布，呈现百亿像素的巨幅影像。影像涵盖从银河系核心到8亿光年外的星系团。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/14/nancy-grace-roman-space-telescope-first-images/",
+    "published": "2026-12-14T14:14:42+00:00",
+    "event_id": "e85d4c2297c0",
+    "sources": [
+     {
+      "title": "羅曼太空望遠鏡首批影像亮相！百億畫素巨幅影像，從銀河系核心看到 8 億光年外的星系團",
+      "summary": "NASA的罗曼太空望远镜首批影像发布，呈现百亿像素的巨幅影像。影像涵盖从银河系核心到8亿光年外的星系团。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/14/nancy-grace-roman-space-telescope-first-images/",
+      "published": "2026-12-14T14:14:42+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Loonie Hits Lowest in 21 Months as Canada Inflation Decelerates",
+    "summary": "Canada's inflation decelerated more than expected in November as gasoline prices fell, bringing yearly price pressures into the Bank of Canada's target range. The Canadian dollar hit its lowest level in 21 months.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
+    "published": "2026-12-14T13:30:03+00:00",
+    "event_id": "4a2c93dfcd71",
+    "sources": [
+     {
+      "title": "Loonie Hits Lowest in 21 Months as Canada Inflation Decelerates",
+      "summary": "Canada's inflation decelerated more than expected in November as gasoline prices fell, bringing yearly price pressures into the Bank of Canada's target range. The Canadian dollar hit its lowest level in 21 months.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
+      "published": "2026-12-14T13:30:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles",
+    "summary": "Goldman Sachs lowered its 2027 US economic growth forecast after incorporating recent financial market volatility. The revision comes just over one month after releasing its initial 2027 outlook.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles",
+    "published": "2026-12-14T17:49:14+00:00",
+    "event_id": "2067417bc1df",
+    "sources": [
+     {
+      "title": "Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles",
+      "summary": "Goldman Sachs lowered its 2027 US economic growth forecast after incorporating recent financial market volatility. The revision comes just over one month after releasing its initial 2027 outlook.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles",
+      "published": "2026-12-14T17:49:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+    "summary": "Trump's Florida G20 summit begins Monday with notable absences including the Saudi Crown Prince and South Africa's President Cyril Ramaphosa. Putin attends only virtually.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+    "published": "2026-12-14T09:03:21+00:00",
+    "event_id": "cd15a9d05530",
+    "sources": [
+     {
+      "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+      "summary": "Trump's Florida G20 summit begins Monday with notable absences including the Saudi Crown Prince and South Africa's President Cyril Ramaphosa. Putin attends only virtually.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+      "published": "2026-12-14T09:03:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US judge dismisses Justice Department’s latest prosecution of ex-FBI chief James Comey",
+    "summary": "A federal judge rejected the Justice Department's latest attempt to prosecute former FBI Director James Comey over an alleged 2016 leak of classified information. The dismissal ends another prosecution effort.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
+    "published": "2026-12-14T21:04:50+00:00",
+    "event_id": "3abb68a71638",
+    "sources": [
+     {
+      "title": "US judge dismisses Justice Department’s latest prosecution of ex-FBI chief James Comey",
+      "summary": "A federal judge rejected the Justice Department's latest attempt to prosecute former FBI Director James Comey over an alleged 2016 leak of classified information. The dismissal ends another prosecution effort.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
+      "published": "2026-12-14T21:04:50+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+    "summary": "Indigenous Amazonian leader Raoni Metuktire died after decades resisting deforestation and encroachment on Indigenous lands. Environmentalists and celebrities including Sting were drawn to his activism.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-14T21:34:00+00:00",
+    "event_id": "881325920c16",
+    "sources": [
+     {
+      "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+      "summary": "Indigenous Amazonian leader Raoni Metuktire died after decades resisting deforestation and encroachment on Indigenous lands. Environmentalists and celebrities including Sting were drawn to his activism.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-14T21:34:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Surging guerrilla violence leaves 19 dead in Colombia",
+    "summary": "At least 19 people were killed in Colombia over the weekend in violence as guerrilla groups retaliated against President Abelardo de la Espriella's policies. The surge in violence marks an escalation in conflict.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/americas/article/3378059/surging-guerrilla-violence-leaves-19-dead-colombia",
+    "published": "2026-12-14T17:54:12+00:00",
+    "event_id": "aed18305a76a",
+    "sources": [
+     {
+      "title": "Surging guerrilla violence leaves 19 dead in Colombia",
+      "summary": "At least 19 people were killed in Colombia over the weekend in violence as guerrilla groups retaliated against President Abelardo de la Espriella's policies. The surge in violence marks an escalation in conflict.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/americas/article/3378059/surging-guerrilla-violence-leaves-19-dead-colombia",
+      "published": "2026-12-14T17:54:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Supreme Court refuses to hear challenge to Ten Commandments display in public schools",
+    "summary": "The US Supreme Court refused to hear a challenge to Ten Commandments displays in public schools, allowing Texas and Louisiana laws requiring Bible presence in classrooms to stand. The decision favors Christian conservatives.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/religions/article/2026/12/14/us-supreme-court-refuses-to-hear-challenge-to-ten-commandments-display-in-public-schools_6803690_63.html",
+    "published": "2026-12-14T16:16:24+00:00",
+    "event_id": "3f9888dd5c50",
+    "sources": [
+     {
+      "title": "US Supreme Court refuses to hear challenge to Ten Commandments display in public schools",
+      "summary": "The US Supreme Court refused to hear a challenge to Ten Commandments displays in public schools, allowing Texas and Louisiana laws requiring Bible presence in classrooms to stand. The decision favors Christian conservatives.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/religions/article/2026/12/14/us-supreme-court-refuses-to-hear-challenge-to-ten-commandments-display-in-public-schools_6803690_63.html",
+      "published": "2026-12-14T16:16:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+    "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass, would make encryption use a liability for companies while allowing survivors to sue platforms. The legislation may push companies toward content scanning.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+    "published": "2026-12-14T17:55:49+00:00",
+    "event_id": "921762b5486d",
+    "sources": [
+     {
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass, would make encryption use a liability for companies while allowing survivors to sue platforms. The legislation may push companies toward content scanning.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "published": "2026-12-14T17:55:49+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
