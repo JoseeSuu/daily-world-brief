@@ -1,279 +1,68 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T01:29:46.005952+00:00",
+ "generated_at": "2026-12-16T16:15:29.406198+00:00",
  "mode": "full",
- "cost_usd": 0.0494,
+ "cost_usd": 0.0499,
  "selection": {
   "model": "claude-haiku-5-5",
   "effort": "high",
   "passes": 3,
   "passes_ok": 3,
-  "cost_usd": 0.0182
+  "cost_usd": 0.0204
  },
  "events": {
   "mode": "full",
   "compared_with": null,
-  "articles": 40,
+  "articles": 38,
   "uncompared_articles": 0,
-  "events": 40,
-  "cost_usd": 0.0168
+  "events": 37,
+  "cost_usd": 0.0157
  },
  "market": null,
  "failed_sources": [
   "The Guardian World"
  ],
  "cells": {
-  "economia|asia": [
-   {
-    "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
-    "summary": "Chinese ten-year bond yields hit record 1.5% as investors bet on deflation amid global bond sell-off.",
-    "lang": "en",
-    "source": "FT Global Economy",
-    "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
-    "published": "2026-12-15T05:00:17+00:00",
-    "event_id": "ed901bced6ae",
-    "sources": [
-     {
-      "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
-      "summary": "Chinese ten-year bond yields hit record 1.5% as investors bet on deflation amid global bond sell-off.",
-      "lang": "en",
-      "source": "FT Global Economy",
-      "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
-      "published": "2026-12-15T05:00:17+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "China’s investment on course for biggest annual drop",
-    "summary": "China's annual investment headed for biggest drop on record amid slowing industrial growth and weak demand, straining export-led model.",
-    "lang": "en",
-    "source": "FT Global Economy",
-    "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
-    "published": "2026-12-15T07:36:29+00:00",
-    "event_id": "96aa26255878",
-    "sources": [
-     {
-      "title": "China’s investment on course for biggest annual drop",
-      "summary": "China's annual investment headed for biggest drop on record amid slowing industrial growth and weak demand, straining export-led model.",
-      "lang": "en",
-      "source": "FT Global Economy",
-      "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
-      "published": "2026-12-15T07:36:29+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Japan Trade Deficit Widens as Energy Imports Offset Exports",
-    "summary": "Japan's trade deficit widened in November as rising energy import costs offset continued export growth.",
-    "lang": "en",
-    "source": "Bloomberg Economics",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports",
-    "published": "2026-12-15T23:55:57+00:00",
-    "event_id": "f521dc4e35be",
-    "sources": [
-     {
-      "title": "Japan Trade Deficit Widens as Energy Imports Offset Exports",
-      "summary": "Japan's trade deficit widened in November as rising energy import costs offset continued export growth.",
-      "lang": "en",
-      "source": "Bloomberg Economics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports",
-      "published": "2026-12-15T23:55:57+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Asian Stock Selloff Deepens on Rate, AI Worries: Markets Wrap",
-    "summary": "Asian stock selloff deepened as Federal Reserve rate-hike prospects and rising data center costs for AI infrastructure added pressure.",
-    "lang": "en",
-    "source": "Bloomberg Markets",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-    "published": "2026-12-15T22:06:31+00:00",
-    "event_id": "3c8bb0494da1",
-    "sources": [
-     {
-      "title": "Asian Stock Selloff Deepens on Rate, AI Worries: Markets Wrap",
-      "summary": "Asian stock selloff deepened as Federal Reserve rate-hike prospects and rising data center costs for AI infrastructure added pressure.",
-      "lang": "en",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-      "published": "2026-12-15T22:06:31+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   }
-  ],
-  "politica|asia": [
-   {
-    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan",
-    "summary": "Chinese President Xi Jinping and Japanese PM Sanae Takaichi held a 90-second conversation at G20 summit in Miami amid strained ties.",
-    "lang": "en",
-    "source": "Bloomberg Markets",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/xi-takaichi-hold-longest-talk-since-souring-of-ties-video",
-    "published": "2026-12-16T00:54:14+00:00",
-    "event_id": "5305ddffc75e",
-    "sources": [
-     {
-      "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan",
-      "summary": "Chinese President Xi Jinping and Japanese PM Sanae Takaichi held a 90-second conversation at G20 summit in Miami amid strained ties.",
-      "lang": "en",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/xi-takaichi-hold-longest-talk-since-souring-of-ties-video",
-      "published": "2026-12-16T00:54:14+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-    "summary": "Iran's security chief Mohsen Rezaei says steps underway to break and neutralize US blockade.",
-    "lang": "en",
-    "source": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-    "published": "2026-12-16T00:00:00+00:00",
-    "event_id": "92d787f66c78",
-    "sources": [
-     {
-      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-      "summary": "Iran's security chief Mohsen Rezaei says steps underway to break and neutralize US blockade.",
-      "lang": "en",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-      "published": "2026-12-16T00:00:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "菲律賓副總統彈劾案表決在即 警方進入全面警戒狀態",
-    "summary": "菲律宾参议院预定17日对副总统薩拉·杜特蒂彈劾案表決，警方已進入全面警戒狀態應對示威活動。",
-    "lang": "zh",
-    "source": "中央社 CNA",
-    "url": "https://www.cna.com.tw/news/aopl/202612150179.aspx",
-    "published": "2026-12-15T07:38:53+00:00",
-    "event_id": "ac8da43ba6d4",
-    "sources": [
-     {
-      "title": "菲律賓副總統彈劾案表決在即 警方進入全面警戒狀態",
-      "summary": "菲律宾参议院预定17日对副总统薩拉·杜特蒂彈劾案表決，警方已進入全面警戒狀態應對示威活動。",
-      "lang": "zh",
-      "source": "中央社 CNA",
-      "url": "https://www.cna.com.tw/news/aopl/202612150179.aspx",
-      "published": "2026-12-15T07:38:53+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Ousted Bangladeshi PM Hasina’s planned return deepens nation’s political divide",
-    "summary": "Ousted Bangladeshi PM Hasina's planned return deepens political divide; she fled to India after August 2024 student-led uprising ended her 15-year rule.",
-    "lang": "en",
-    "source": "Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/",
-    "published": "2026-12-16T01:09:00+00:00",
-    "event_id": "e4dbfd287a6d",
-    "sources": [
-     {
-      "title": "Ousted Bangladeshi PM Hasina’s planned return deepens nation’s political divide",
-      "summary": "Ousted Bangladeshi PM Hasina's planned return deepens political divide; she fled to India after August 2024 student-led uprising ended her 15-year rule.",
-      "lang": "en",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/",
-      "published": "2026-12-16T01:09:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Takaichi briefs Trump on planned changes to Japan security policies",
-    "summary": "Japanese PM Sanae Takaichi briefed President Trump on planned security policy changes in 35-minute meeting before Trump-Xi talks.",
-    "lang": "en",
-    "source": "Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/",
-    "published": "2026-12-15T23:05:00+00:00",
-    "event_id": "ffb71cea6654",
-    "sources": [
-     {
-      "title": "Takaichi briefs Trump on planned changes to Japan security policies",
-      "summary": "Japanese PM Sanae Takaichi briefed President Trump on planned security policy changes in 35-minute meeting before Trump-Xi talks.",
-      "lang": "en",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/",
-      "published": "2026-12-15T23:05:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
-    "summary": "Trump anuncia que Turquía aceptó deshacerse de misiles rusos adquiridos hace una década, medida que podría permitir levantar sanciones a Ankara.",
-    "lang": "es",
-    "source": "El País Internacional",
-    "url": "https://elpais.com/internacional/2026-12-15/trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-que-adquirio-hace-una-decada.html",
-    "published": "2026-12-15T13:02:00+00:00",
-    "event_id": "188cd81f3cd0",
-    "sources": [
-     {
-      "title": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
-      "summary": "Trump anuncia que Turquía aceptó deshacerse de misiles rusos adquiridos hace una década, medida que podría permitir levantar sanciones a Ankara.",
-      "lang": "es",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/internacional/2026-12-15/trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-que-adquirio-hace-una-decada.html",
-      "published": "2026-12-15T13:02:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   }
-  ],
   "economia|europa": [
    {
-    "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
-    "summary": "UK wage growth failed to keep pace with inflation for first time since 2023, ahead of Bank of England rate decision.",
+    "title": "La compraventa de viviendas se desploma un 22,4% en octubre",
+    "summary": "La compraventa de viviendas cayó un 22,4% en octubre con 52.172 operaciones. El balance de diez meses de 2026 quedó 5,7% por debajo del de 2025, según el INE.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+    "published": "2026-12-16T08:22:34+00:00",
+    "event_id": "68e0ec1d45be",
+    "sources": [
+     {
+      "title": "La compraventa de viviendas se desploma un 22,4% en octubre",
+      "summary": "La compraventa de viviendas cayó un 22,4% en octubre con 52.172 operaciones. El balance de diez meses de 2026 quedó 5,7% por debajo del de 2025, según el INE.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+      "published": "2026-12-16T08:22:34+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+    "summary": "EU and UK negotiators neared a deal on steel tariffs, according to Brussels trade official Maroš Šefčovič. Agreement requires finding balanced terms on reciprocal exports.",
     "lang": "en",
     "source": "FT Global Economy",
-    "url": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-    "published": "2026-12-15T10:10:46+00:00",
-    "event_id": "c1100ba6531d",
+    "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+    "published": "2026-12-16T05:00:15+00:00",
+    "event_id": "ba684c810792",
     "sources": [
      {
-      "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
-      "summary": "UK wage growth failed to keep pace with inflation for first time since 2023, ahead of Bank of England rate decision.",
+      "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+      "summary": "EU and UK negotiators neared a deal on steel tariffs, according to Brussels trade official Maroš Šefčovič. Agreement requires finding balanced terms on reciprocal exports.",
       "lang": "en",
       "source": "FT Global Economy",
-      "url": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-      "published": "2026-12-15T10:10:46+00:00"
+      "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+      "published": "2026-12-16T05:00:15+00:00"
      }
     ],
     "status": "uncompared",
@@ -282,21 +71,21 @@
     "previous_event_id": ""
    },
    {
-    "title": "European Central Bank’s last rate rise under Lagarde",
-    "summary": "European Central Bank holds its last rate decision under Christine Lagarde on December 17.",
+    "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+    "summary": "The British pound fell after November inflation data showed 3.6%, raising questions about Bank of England rate cuts. The figure comes before this week's central bank decision.",
     "lang": "en",
     "source": "FT Global Economy",
-    "url": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
-    "published": "2026-12-15T09:46:50+00:00",
-    "event_id": "038012e1d7d4",
+    "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+    "published": "2026-12-16T15:01:45+00:00",
+    "event_id": "ac9848c32d0d",
     "sources": [
      {
-      "title": "European Central Bank’s last rate rise under Lagarde",
-      "summary": "European Central Bank holds its last rate decision under Christine Lagarde on December 17.",
+      "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+      "summary": "The British pound fell after November inflation data showed 3.6%, raising questions about Bank of England rate cuts. The figure comes before this week's central bank decision.",
       "lang": "en",
       "source": "FT Global Economy",
-      "url": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
-      "published": "2026-12-15T09:46:50+00:00"
+      "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+      "published": "2026-12-16T15:01:45+00:00"
      }
     ],
     "status": "uncompared",
@@ -305,21 +94,54 @@
     "previous_event_id": ""
    },
    {
-    "title": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
-    "summary": "La UE prohibirá que algoritmos decidan despidos o sanciones laborales; la decisión final corresponderá siempre a un ser humano según la Directiva de Trabajos de Calidad.",
-    "lang": "es",
-    "source": "El País Economía",
-    "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
-    "published": "2026-12-15T18:14:36+00:00",
-    "event_id": "30a5ccdee8f8",
+    "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
+    "summary": "Ukraine is seeking to replace its first deputy central bank governor, Sergiy Nikolaychuk. The move marks an unexpected development in leadership transition.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/ukraine-looks-to-replace-likely-next-acting-central-bank-chief",
+    "published": "2026-12-16T16:02:48+00:00",
+    "event_id": "394884446867",
     "sources": [
      {
-      "title": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
-      "summary": "La UE prohibirá que algoritmos decidan despidos o sanciones laborales; la decisión final corresponderá siempre a un ser humano según la Directiva de Trabajos de Calidad.",
+      "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
+      "summary": "Ukraine is seeking to replace its first deputy central bank governor, Sergiy Nikolaychuk. The move marks an unexpected development in leadership transition.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ukraine-looks-to-replace-likely-next-acting-central-bank-chief",
+      "published": "2026-12-16T16:02:48+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial",
+    "summary": "Trump y Xi se reunieron en cena privada para discutir salvaguardas sobre inteligencia artificial. El presidente estadounidense se mostró dispuesto a imponer regulaciones si China las acepta también.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
+    "published": "2026-12-16T01:39:33+00:00",
+    "event_id": "ea8273504b09",
+    "sources": [
+     {
+      "title": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial",
+      "summary": "Trump y Xi se reunieron en cena privada para discutir salvaguardas sobre inteligencia artificial. El presidente estadounidense se mostró dispuesto a imponer regulaciones si China las acepta también.",
       "lang": "es",
-      "source": "El País Economía",
-      "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
-      "published": "2026-12-15T18:14:36+00:00"
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
+      "published": "2026-12-16T01:39:33+00:00"
+     },
+     {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "summary": "China reported that Trump and Xi agreed to cooperate on semiconductor issues. The US president offered to export more chips despite ongoing scrutiny over Nvidia violations.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "published": "2026-12-16T15:14:56+00:00"
      }
     ],
     "status": "uncompared",
@@ -328,21 +150,21 @@
     "previous_event_id": ""
    },
    {
-    "title": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
-    "summary": "El Parlamento Europeo se inclina por permitir la venta de coches de combustión después de 2035 y endurecer limitaciones a inversiones chinas.",
-    "lang": "es",
-    "source": "El País Economía",
-    "url": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
-    "published": "2026-12-15T18:53:34+00:00",
-    "event_id": "f5061d5dfb62",
+    "title": "Chinese electronics chairman quits after US Nvidia chip indictment",
+    "summary": "The chairman of a Chinese electronics company resigned following a US indictment related to Nvidia chip sanctions. The departure reflects tensions over semiconductor export controls.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+    "published": null,
+    "event_id": "45701db9c142",
     "sources": [
      {
-      "title": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
-      "summary": "El Parlamento Europeo se inclina por permitir la venta de coches de combustión después de 2035 y endurecer limitaciones a inversiones chinas.",
-      "lang": "es",
-      "source": "El País Economía",
-      "url": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
-      "published": "2026-12-15T18:53:34+00:00"
+      "title": "Chinese electronics chairman quits after US Nvidia chip indictment",
+      "summary": "The chairman of a Chinese electronics company resigned following a US indictment related to Nvidia chip sanctions. The departure reflects tensions over semiconductor export controls.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+      "published": null
      }
     ],
     "status": "uncompared",
@@ -351,21 +173,326 @@
     "previous_event_id": ""
    },
    {
-    "title": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-    "summary": "Las pensiones subirán un 3,5% en 2027 tras confirmarse inflación del 4% en noviembre; el Consejo de Ministros aprueba el incremento este martes.",
-    "lang": "es",
-    "source": "El País Economía",
-    "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-    "published": "2026-12-15T11:30:54+00:00",
-    "event_id": "20b524ed2262",
+    "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+    "summary": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026. The theft provides significant funding for the nation's weapons programs.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+    "published": "2026-12-16T16:03:47+00:00",
+    "event_id": "b718ccfc748d",
     "sources": [
      {
-      "title": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-      "summary": "Las pensiones subirán un 3,5% en 2027 tras confirmarse inflación del 4% en noviembre; el Consejo de Ministros aprueba el incremento este martes.",
+      "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+      "summary": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026. The theft provides significant funding for the nation's weapons programs.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "published": "2026-12-16T16:03:47+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "南韓推出免費全民AI服務，導入AI代理人協助民眾辦理政府業務",
+    "summary": "南韩政府12月15日推出\"全民AI\"免费服务,通过政府资源和民企合作运营。该服务包括生成式AI问答和AI代理人协助政府业务办理。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181394",
+    "published": "2026-12-16T05:12:34+00:00",
+    "event_id": "b4bdd7780b70",
+    "sources": [
+     {
+      "title": "南韓推出免費全民AI服務，導入AI代理人協助民眾辦理政府業務",
+      "summary": "南韩政府12月15日推出\"全民AI\"免费服务,通过政府资源和民企合作运营。该服务包括生成式AI问答和AI代理人协助政府业务办理。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181394",
+      "published": "2026-12-16T05:12:34+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Putin golpea con fuerza Kiev y varias provincias de Ucrania a una semana de la tregua por Navidad",
+    "summary": "Rusia intensificó ataques contra Kiev y provincias ucranianas una semana antes de la tregua navideña. Los bombardeos causaron 11 muertes y afectaron la calefacción en la capital con temperaturas críticas.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-16/putin-golpea-con-fuerza-kiev-y-varias-provincias-de-ucrania-a-una-semana-de-la-tregua-por-navidad.html",
+    "published": "2026-12-16T09:56:22+00:00",
+    "event_id": "164544823d56",
+    "sources": [
+     {
+      "title": "Putin golpea con fuerza Kiev y varias provincias de Ucrania a una semana de la tregua por Navidad",
+      "summary": "Rusia intensificó ataques contra Kiev y provincias ucranianas una semana antes de la tregua navideña. Los bombardeos causaron 11 muertes y afectaron la calefacción en la capital con temperaturas críticas.",
       "lang": "es",
-      "source": "El País Economía",
-      "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-      "published": "2026-12-15T11:30:54+00:00"
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-16/putin-golpea-con-fuerza-kiev-y-varias-provincias-de-ucrania-a-una-semana-de-la-tregua-por-navidad.html",
+      "published": "2026-12-16T09:56:22+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
+    "summary": "Turkey's President Erdoğan raised concerns with German and French leaders over EU industrial regulations. He warned that European rules could severely damage Turkey's industry.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+    "published": "2026-12-16T12:55:09+00:00",
+    "event_id": "6a02c775a166",
+    "sources": [
+     {
+      "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
+      "summary": "Turkey's President Erdoğan raised concerns with German and French leaders over EU industrial regulations. He warned that European rules could severely damage Turkey's industry.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+      "published": "2026-12-16T12:55:09+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "summary": "US envoys Kushner and Witkoff attended the largest Ukraine-Russia prisoner exchange since the war began. Over 2,000 prisoners-of-war were swapped in Belarus between Tuesday and Wednesday.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T14:22:58+00:00",
+    "event_id": "09926e652ab2",
+    "sources": [
+     {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "US envoys Kushner and Witkoff attended the largest Ukraine-Russia prisoner exchange since the war began. Over 2,000 prisoners-of-war were swapped in Belarus between Tuesday and Wednesday.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:22:58+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Macron and Zelensky push European plan to shield Ukraine from Russian missiles",
+    "summary": "Macron and Zelensky discussed 'Freyja,' a European missile defense project, following a G20 summit in Florida. The initiative aims to build an affordable interceptor against Russian ballistic missiles.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/16/macron-and-zelensky-push-european-plan-to-shield-ukraine-from-russian-missiles_6805273_4.html",
+    "published": "2026-12-16T13:46:30+00:00",
+    "event_id": "c87c7f28b696",
+    "sources": [
+     {
+      "title": "Macron and Zelensky push European plan to shield Ukraine from Russian missiles",
+      "summary": "Macron and Zelensky discussed 'Freyja,' a European missile defense project, following a G20 summit in Florida. The initiative aims to build an affordable interceptor against Russian ballistic missiles.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/16/macron-and-zelensky-push-european-plan-to-shield-ukraine-from-russian-missiles_6805273_4.html",
+      "published": "2026-12-16T13:46:30+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "德国首位AfD州长宣布设立“再移民”办公室",
+    "summary": "德国极右翼政客、萨克森-安哈尔特州长西格蒙德宣布设立\"再移民\"办公室加速驱逐移民。此举引发争议并遭绿党议员反对。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/德国首位afd州长宣布设立-再移民-办公室/a-80231299?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-15T14:56:00+00:00",
+    "event_id": "069d1b4ce138",
+    "sources": [
+     {
+      "title": "德国首位AfD州长宣布设立“再移民”办公室",
+      "summary": "德国极右翼政客、萨克森-安哈尔特州长西格蒙德宣布设立\"再移民\"办公室加速驱逐移民。此举引发争议并遭绿党议员反对。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/德国首位afd州长宣布设立-再移民-办公室/a-80231299?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-15T14:56:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+    "summary": "英国唐宁街就英国驻美大使关于特朗普的简报外泄事件进行调查。《泰晤士报》公布了大使向首相提交的备忘录内容。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T03:50:25+00:00",
+    "event_id": "b2910c91852c",
+    "sources": [
+     {
+      "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+      "summary": "英国唐宁街就英国驻美大使关于特朗普的简报外泄事件进行调查。《泰晤士报》公布了大使向首相提交的备忘录内容。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T03:50:25+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\"",
+    "summary": "El Parlamento Europeo busca que coches de gasolina o diésel cuenten como \"cero emisiones\" a partir de 2030. Esta categoría se denomina VEEF y genera controversia sobre estándares ambientales.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/movilidad/que-veef-coches-combustion-que-parlamento-europeo-quiere-contar-como-cero-emisiones",
+    "published": "2026-12-16T15:19:00+00:00",
+    "event_id": "32015a761242",
+    "sources": [
+     {
+      "title": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\"",
+      "summary": "El Parlamento Europeo busca que coches de gasolina o diésel cuenten como \"cero emisiones\" a partir de 2030. Esta categoría se denomina VEEF y genera controversia sobre estándares ambientales.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/movilidad/que-veef-coches-combustion-que-parlamento-europeo-quiere-contar-como-cero-emisiones",
+      "published": "2026-12-16T15:19:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+    "summary": "欧盟研议AI代理人共通身分验证机制以适应政府数字服务需求。欧洲互通性委员会公布会议成果,认可新版欧洲互通性框架。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181402",
+    "published": "2026-12-16T06:12:36+00:00",
+    "event_id": "eca3dec62548",
+    "sources": [
+     {
+      "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+      "summary": "欧盟研议AI代理人共通身分验证机制以适应政府数字服务需求。欧洲互通性委员会公布会议成果,认可新版欧洲互通性框架。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181402",
+      "published": "2026-12-16T06:12:36+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "Indonesia raises rates for fifth time this year as rupiah slumps",
+    "summary": "Indonesia raised interest rates for the fifth time this year as the rupiah currency declined sharply. The central bank took action to combat inflation amid regional economic pressures.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
+    "published": null,
+    "event_id": "ce95ef9d62a8",
+    "sources": [
+     {
+      "title": "Indonesia raises rates for fifth time this year as rupiah slumps",
+      "summary": "Indonesia raised interest rates for the fifth time this year as the rupiah currency declined sharply. The central bank took action to combat inflation amid regional economic pressures.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
+      "published": null
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Taiwan and Japan sign strategic economic deal amid China tensions",
+    "summary": "Taiwan and Japan signed a strategic economic agreement amid escalating tensions with China. The bilateral deal strengthens economic cooperation between the two nations.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+    "published": null,
+    "event_id": "a1dd6bd94289",
+    "sources": [
+     {
+      "title": "Taiwan and Japan sign strategic economic deal amid China tensions",
+      "summary": "Taiwan and Japan signed a strategic economic agreement amid escalating tensions with China. The bilateral deal strengthens economic cooperation between the two nations.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+      "published": null
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
+    "summary": "Saudi Arabia's oil loadings in the Persian Gulf reached their highest level in three weeks despite Iranian attacks on shipping. The loading surge demonstrates supply resilience amid regional tensions.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
+    "published": "2026-12-16T15:13:48+00:00",
+    "event_id": "03582f7b6c88",
+    "sources": [
+     {
+      "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
+      "summary": "Saudi Arabia's oil loadings in the Persian Gulf reached their highest level in three weeks despite Iranian attacks on shipping. The loading surge demonstrates supply resilience amid regional tensions.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
+      "published": "2026-12-16T15:13:48+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "禁令解封 美國 CBP 撤除對巨大台灣製造據點暫扣令",
+    "summary": "美国海关暨边境保护局撤除对台湾自行车厂巨大的暂扣令。这一决定为该公司解除了出口限制。",
+    "lang": "zh",
+    "source": "經濟日報 台灣",
+    "url": "https://money.udn.com/money/story/5612/9944831",
+    "published": "2026-12-16T15:12:52+00:00",
+    "event_id": "9e58f7e9d129",
+    "sources": [
+     {
+      "title": "禁令解封 美國 CBP 撤除對巨大台灣製造據點暫扣令",
+      "summary": "美国海关暨边境保护局撤除对台湾自行车厂巨大的暂扣令。这一决定为该公司解除了出口限制。",
+      "lang": "zh",
+      "source": "經濟日報 台灣",
+      "url": "https://money.udn.com/money/story/5612/9944831",
+      "published": "2026-12-16T15:12:52+00:00"
      }
     ],
     "status": "uncompared",
@@ -376,54 +503,8 @@
   ],
   "economia|america": [
    {
-    "title": "Argentina Gets US Swap Renewal, IMF Payments to Bolster Finances",
-    "summary": "US renewed $20 billion swap line with Argentina as Treasury Secretary Scott Bessent showed support ahead of President Milei's 2025 reelection bid.",
-    "lang": "en",
-    "source": "Bloomberg Economics",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
-    "published": "2026-12-15T23:39:25+00:00",
-    "event_id": "7f07a59d2cde",
-    "sources": [
-     {
-      "title": "Argentina Gets US Swap Renewal, IMF Payments to Bolster Finances",
-      "summary": "US renewed $20 billion swap line with Argentina as Treasury Secretary Scott Bessent showed support ahead of President Milei's 2025 reelection bid.",
-      "lang": "en",
-      "source": "Bloomberg Economics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
-      "published": "2026-12-15T23:39:25+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
-    "summary": "Argentina's monthly inflation slowed to lowest level of Milei era in November despite peso depreciation against dollar.",
-    "lang": "en",
-    "source": "Bloomberg Economics",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
-    "published": "2026-12-15T19:14:33+00:00",
-    "event_id": "fdaab7130083",
-    "sources": [
-     {
-      "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
-      "summary": "Argentina's monthly inflation slowed to lowest level of Milei era in November despite peso depreciation against dollar.",
-      "lang": "en",
-      "source": "Bloomberg Economics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
-      "published": "2026-12-15T19:14:33+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Chile Unexpectedly Raises Key Rate in First Hike Since 2022",
-    "summary": "Chile's central bank unexpectedly raised key interest rate by quarter-point for first time since 2022, signaling further hikes ahead.",
+    "title": "Chile Central Bank Hikes Rates Amid ‘Stagflationary’ Outlook",
+    "summary": "Chile's central bank raised interest rates despite forecasting economic contraction this year and lower growth in 2027. The move addresses stagflationary pressures.",
     "lang": "en",
     "source": "Bloomberg Economics",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022",
@@ -431,8 +512,8 @@
     "event_id": "af693ad41afb",
     "sources": [
      {
-      "title": "Chile Unexpectedly Raises Key Rate in First Hike Since 2022",
-      "summary": "Chile's central bank unexpectedly raised key interest rate by quarter-point for first time since 2022, signaling further hikes ahead.",
+      "title": "Chile Central Bank Hikes Rates Amid ‘Stagflationary’ Outlook",
+      "summary": "Chile's central bank raised interest rates despite forecasting economic contraction this year and lower growth in 2027. The move addresses stagflationary pressures.",
       "lang": "en",
       "source": "Bloomberg Economics",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022",
@@ -445,44 +526,67 @@
     "previous_event_id": ""
    },
    {
-    "title": "US probes food and agricultural producers over surging prices",
-    "summary": "US probes food and agricultural producers over surging prices as Republicans face pressure to make groceries cheaper.",
-    "lang": "en",
-    "source": "FT Global Economy",
-    "url": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
-    "published": "2026-12-15T11:00:07+00:00",
-    "event_id": "c66f3f669359",
-    "sources": [
-     {
-      "title": "US probes food and agricultural producers over surging prices",
-      "summary": "US probes food and agricultural producers over surging prices as Republicans face pressure to make groceries cheaper.",
-      "lang": "en",
-      "source": "FT Global Economy",
-      "url": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
-      "published": "2026-12-15T11:00:07+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
-    "summary": "Federal Reserve Bank of New York President John Williams says central bank needs further rate hikes to rein in high inflation.",
+    "title": "Argentina Gets US Swap Renewal, IMF Funding Boost",
+    "summary": "US Treasury Secretary Scott Bessent confirmed renewal of a $20 billion swap line with Argentina. The move supports President Javier Milei ahead of his 2026 reelection bid.",
     "lang": "en",
     "source": "Bloomberg Economics",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
-    "published": "2026-12-15T18:15:00+00:00",
-    "event_id": "a228ea70aef6",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
+    "published": "2026-12-15T23:39:25+00:00",
+    "event_id": "7f07a59d2cde",
     "sources": [
      {
-      "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
-      "summary": "Federal Reserve Bank of New York President John Williams says central bank needs further rate hikes to rein in high inflation.",
+      "title": "Argentina Gets US Swap Renewal, IMF Funding Boost",
+      "summary": "US Treasury Secretary Scott Bessent confirmed renewal of a $20 billion swap line with Argentina. The move supports President Javier Milei ahead of his 2026 reelection bid.",
       "lang": "en",
       "source": "Bloomberg Economics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
-      "published": "2026-12-15T18:15:00+00:00"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
+      "published": "2026-12-15T23:39:25+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canada Population Growth Plunges to Lowest Since at Least 1947",
+    "summary": "Canada's population growth slowed to its weakest pace since at least 1947 as temporary resident numbers fell. The decline marks a significant demographic shift.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/canada-population-growth-plunges-to-lowest-since-at-least-1947",
+    "published": "2026-12-16T15:24:05+00:00",
+    "event_id": "f9dd03614998",
+    "sources": [
+     {
+      "title": "Canada Population Growth Plunges to Lowest Since at Least 1947",
+      "summary": "Canada's population growth slowed to its weakest pace since at least 1947 as temporary resident numbers fell. The decline marks a significant demographic shift.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/canada-population-growth-plunges-to-lowest-since-at-least-1947",
+      "published": "2026-12-16T15:24:05+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canada blocks Chinese deal for Argentina lithium mine after review",
+    "summary": "Canada blocked a Chinese investment in an Argentine lithium mine following regulatory review. The decision reflects growing scrutiny of Chinese foreign investment.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review",
+    "published": null,
+    "event_id": "1b1049ede0cb",
+    "sources": [
+     {
+      "title": "Canada blocks Chinese deal for Argentina lithium mine after review",
+      "summary": "Canada blocked a Chinese investment in an Argentine lithium mine following regulatory review. The decision reflects growing scrutiny of Chinese foreign investment.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review",
+      "published": null
      }
     ],
     "status": "uncompared",
@@ -491,117 +595,23 @@
     "previous_event_id": ""
    }
   ],
-  "tecnologia|asia": [
+  "politica|asia": [
    {
-    "title": "英伟达暂停向中国交付多款合规AI芯片",
-    "summary": "英伟达暂停向中国交付四款合規AI芯片，並取消12月新款RTX Pro 5500出貨，標誌其對華戰略大幅調整。",
-    "lang": "zh",
-    "source": "德國之聲中文",
-    "url": "https://www.dw.com/zh/英伟达暂停向中国交付多款合规ai芯片/a-80230714?maca=chi-rss-chi-all-1127-rdf",
-    "published": "2026-12-15T14:24:00+00:00",
-    "event_id": "92dc7971a0e0",
-    "sources": [
-     {
-      "title": "英伟达暂停向中国交付多款合规AI芯片",
-      "summary": "英伟达暂停向中国交付四款合規AI芯片，並取消12月新款RTX Pro 5500出貨，標誌其對華戰略大幅調整。",
-      "lang": "zh",
-      "source": "德國之聲中文",
-      "url": "https://www.dw.com/zh/英伟达暂停向中国交付多款合规ai芯片/a-80230714?maca=chi-rss-chi-all-1127-rdf",
-      "published": "2026-12-15T14:24:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座",
-    "summary": "涉及轉運輝達芯片遭美起訴，江蘇利通電子董事長邵樹偉申請辭職。",
-    "lang": "zh",
-    "source": "科技新報 TechNews",
-    "url": "https://finance.technews.tw/2026/12/16/shao-shu-wei-resigns-lonton-tech-nvidia-chip-indictment/",
-    "published": "2026-12-16T01:20:23+00:00",
-    "event_id": "189f1bc965a5",
-    "sources": [
-     {
-      "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座",
-      "summary": "涉及轉運輝達芯片遭美起訴，江蘇利通電子董事長邵樹偉申請辭職。",
-      "lang": "zh",
-      "source": "科技新報 TechNews",
-      "url": "https://finance.technews.tw/2026/12/16/shao-shu-wei-resigns-lonton-tech-nvidia-chip-indictment/",
-      "published": "2026-12-16T01:20:23+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資",
-    "summary": "國科會公布臺灣智慧國家行動方案，規劃十年建置2GW主權AI算力基礎設施、帶動千億美元投資。",
-    "lang": "zh",
-    "source": "iThome 台灣",
-    "url": "https://www.ithome.com.tw/news/181351",
-    "published": "2026-12-15T07:12:47+00:00",
-    "event_id": "4daae8f37942",
-    "sources": [
-     {
-      "title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資",
-      "summary": "國科會公布臺灣智慧國家行動方案，規劃十年建置2GW主權AI算力基礎設施、帶動千億美元投資。",
-      "lang": "zh",
-      "source": "iThome 台灣",
-      "url": "https://www.ithome.com.tw/news/181351",
-      "published": "2026-12-15T07:12:47+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵",
-    "summary": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰與帳密遭竊，8家企業疑似連鎖入侵。",
-    "lang": "zh",
-    "source": "iThome 台灣",
-    "url": "https://www.ithome.com.tw/news/181350",
-    "published": "2026-12-15T07:12:02+00:00",
-    "event_id": "679f2ad8575a",
-    "sources": [
-     {
-      "title": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵",
-      "summary": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰與帳密遭竊，8家企業疑似連鎖入侵。",
-      "lang": "zh",
-      "source": "iThome 台灣",
-      "url": "https://www.ithome.com.tw/news/181350",
-      "published": "2026-12-15T07:12:02+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   }
-  ],
-  "politica|europa": [
-   {
-    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "summary": "Russia and Ukraine began largest prisoner exchange of war in Belarus on Tuesday following agreement made during Abu Dhabi talks last month.",
+    "title": "Papuan protesters clash with Indonesian police after deadly riots",
+    "summary": "Papuan protesters clashed with Indonesian police during week-long demonstrations demanding independence. The protests followed earlier deadly riots in the region.",
     "lang": "en",
-    "source": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-15T21:32:38+00:00",
-    "event_id": "b3385468a2e1",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+    "published": "2026-12-16T14:55:08+00:00",
+    "event_id": "ab749f103e3b",
     "sources": [
      {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "Russia and Ukraine began largest prisoner exchange of war in Belarus on Tuesday following agreement made during Abu Dhabi talks last month.",
+      "title": "Papuan protesters clash with Indonesian police after deadly riots",
+      "summary": "Papuan protesters clashed with Indonesian police during week-long demonstrations demanding independence. The protests followed earlier deadly riots in the region.",
       "lang": "en",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T21:32:38+00:00"
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+      "published": "2026-12-16T14:55:08+00:00"
      }
     ],
     "status": "uncompared",
@@ -610,44 +620,161 @@
     "previous_event_id": ""
    },
    {
-    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-    "summary": "Saxony-Anhalt's new AfD premier Ulrich Siegmund announced policies including controversial migrant 'remigration' plan in inaugural speech.",
-    "lang": "en",
-    "source": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-15T17:02:38+00:00",
-    "event_id": "e0e525b01b79",
-    "sources": [
-     {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Saxony-Anhalt's new AfD premier Ulrich Siegmund announced policies including controversial migrant 'remigration' plan in inaugural speech.",
-      "lang": "en",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:02:38+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Zelenskyy says he is ready to step down if Russia stops the war",
-    "summary": "Ukrainian President Zelenskyy said he is ready to step down if Russia stops war, requiring US-backed security guarantees.",
+    "title": "North Korea fires at least one ballistic missile, Seoul says",
+    "summary": "North Korea fired at least one ballistic missile, according to South Korea's military detection. Multiple projectiles including close-range missiles were launched.",
     "lang": "en",
     "source": "Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
-    "published": "2026-12-16T00:46:00+00:00",
-    "event_id": "62a2d4d79749",
+    "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
+    "published": "2026-12-16T09:35:00+00:00",
+    "event_id": "de045e00d69e",
     "sources": [
      {
-      "title": "Zelenskyy says he is ready to step down if Russia stops the war",
-      "summary": "Ukrainian President Zelenskyy said he is ready to step down if Russia stops war, requiring US-backed security guarantees.",
+      "title": "North Korea fires at least one ballistic missile, Seoul says",
+      "summary": "North Korea fired at least one ballistic missile, according to South Korea's military detection. Multiple projectiles including close-range missiles were launched.",
       "lang": "en",
       "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
-      "published": "2026-12-16T00:46:00+00:00"
+      "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
+      "published": "2026-12-16T09:35:00+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+    "summary": "Israeli military artillery fire inadvertently struck a UN facility in southern Syria. The incident occurred during military operations in the region.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+    "published": "2026-12-16T15:42:52+00:00",
+    "event_id": "b42b4b187bd1",
+    "sources": [
+     {
+      "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "summary": "Israeli military artillery fire inadvertently struck a UN facility in southern Syria. The incident occurred during military operations in the region.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+      "published": "2026-12-16T15:42:52+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "summary": "Trump closed the G20 summit claiming Putin wants a deal while Zelensky does not. Ukraine dominated discussions but the two-day event achieved little progress on AI regulation.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T10:02:36+00:00",
+    "event_id": "ebfee5e362f4",
+    "sources": [
+     {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "Trump closed the G20 summit claiming Putin wants a deal while Zelensky does not. Ukraine dominated discussions but the two-day event achieved little progress on AI regulation.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T10:02:36+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "summary": "The US Supreme Court agreed to hear Trump's appeal in the E Jean Carroll defamation case. Trump was ordered in 2024 to pay $83.3 million to the writer.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T15:24:44+00:00",
+    "event_id": "f1f82a8a2f79",
+    "sources": [
+     {
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US Supreme Court agreed to hear Trump's appeal in the E Jean Carroll defamation case. Trump was ordered in 2024 to pay $83.3 million to the writer.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T15:24:44+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+    "summary": "Cuba announced pardons for 709 prisoners ahead of Christmas celebrations. The clemency considered factors including health, behavior, and offense types.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+    "published": "2026-12-16T14:50:41+00:00",
+    "event_id": "397d11caec7f",
+    "sources": [
+     {
+      "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "summary": "Cuba announced pardons for 709 prisoners ahead of Christmas celebrations. The clemency considered factors including health, behavior, and offense types.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+      "published": "2026-12-16T14:50:41+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+    "summary": "A federal officer was charged with murder in the death of Alex Pretti, marking the first criminal case of its kind. China's president stayed behind after the G20 summit ended.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+    "published": "2026-12-16T12:21:39+00:00",
+    "event_id": "3a4d88ca5c6b",
+    "sources": [
+     {
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "summary": "A federal officer was charged with murder in the death of Alex Pretti, marking the first criminal case of its kind. China's president stayed behind after the G20 summit ended.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "published": "2026-12-16T12:21:39+00:00"
+     }
+    ],
+    "status": "uncompared",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+    "summary": "特朗普警告古巴政权\"即将\"倒台。专家表示未来三周对哈瓦那将是\"特别危险的时刻\"。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T06:00:13+00:00",
+    "event_id": "fea608ff83b9",
+    "sources": [
+     {
+      "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+      "summary": "特朗普警告古巴政权\"即将\"倒台。专家表示未来三周对哈瓦那将是\"特别危险的时刻\"。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T06:00:13+00:00"
      }
     ],
     "status": "uncompared",
@@ -658,21 +785,21 @@
   ],
   "tecnologia|america": [
    {
-    "title": "Trump at G20 says US 'totally rejects' global AI oversight",
-    "summary": "President Trump told G20 counterparts US totally rejects global AI oversight and any 'globalist regime' restricting superintelligence.",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "Google DeepMind announced advances in frontier cyber defense capabilities using Gemini Titanium technology. The development strengthens organizational security measures.",
     "lang": "en",
-    "source": "Le Monde International",
-    "url": "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html",
-    "published": "2026-12-15T21:08:28+00:00",
-    "event_id": "350f176d430e",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "published": "2026-12-16T16:00:35+00:00",
+    "event_id": "486cd75f8f63",
     "sources": [
      {
-      "title": "Trump at G20 says US 'totally rejects' global AI oversight",
-      "summary": "President Trump told G20 counterparts US totally rejects global AI oversight and any 'globalist regime' restricting superintelligence.",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google DeepMind announced advances in frontier cyber defense capabilities using Gemini Titanium technology. The development strengthens organizational security measures.",
       "lang": "en",
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html",
-      "published": "2026-12-15T21:08:28+00:00"
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published": "2026-12-16T16:00:35+00:00"
      }
     ],
     "status": "uncompared",
@@ -681,21 +808,21 @@
     "previous_event_id": ""
    },
    {
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "summary": "Google DeepMind introduced Lyria 4, advancing music generation technology into co-production capabilities.",
+    "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+    "summary": "Police in Fontana, California recovered over $200 million in stolen Nvidia chips from a cargo heist. The chips were from a tractor-trailer stolen last week.",
     "lang": "en",
-    "source": "Google DeepMind Blog",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "published": "2026-12-15T18:01:30+00:00",
-    "event_id": "c89a305ded37",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+    "published": "2026-12-16T14:59:53+00:00",
+    "event_id": "c1ab7ba9798c",
     "sources": [
      {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "Google DeepMind introduced Lyria 4, advancing music generation technology into co-production capabilities.",
+      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+      "summary": "Police in Fontana, California recovered over $200 million in stolen Nvidia chips from a cargo heist. The chips were from a tractor-trailer stolen last week.",
       "lang": "en",
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "published": "2026-12-15T18:01:30+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+      "published": "2026-12-16T14:59:53+00:00"
      }
     ],
     "status": "uncompared",
@@ -704,21 +831,21 @@
     "previous_event_id": ""
    },
    {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "Google DeepMind's Gemini 4 helps scientists accelerate research applications.",
+    "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+    "summary": "Argentina and the US signed a Technology Prosperity Deal focusing on AI, critical minerals, and space cooperation. The agreement establishes five cooperation areas and enables strategic sector investments.",
     "lang": "en",
-    "source": "Google DeepMind Blog",
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "published": "2026-12-15T17:53:30+00:00",
-    "event_id": "c082269cff0e",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+    "published": "2026-12-16T11:30:00+00:00",
+    "event_id": "a60c4da873ef",
     "sources": [
      {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Google DeepMind's Gemini 4 helps scientists accelerate research applications.",
+      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "summary": "Argentina and the US signed a Technology Prosperity Deal focusing on AI, critical minerals, and space cooperation. The agreement establishes five cooperation areas and enables strategic sector investments.",
       "lang": "en",
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "published": "2026-12-15T17:53:30+00:00"
+      "source": "Wired",
+      "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+      "published": "2026-12-16T11:30:00+00:00"
      }
     ],
     "status": "uncompared",
@@ -728,7 +855,7 @@
    },
    {
     "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-    "summary": "FDA approved unproven $800 blood test for multiple cancers; experts express concerns over false positives and false negatives.",
+    "summary": "The FDA approved an $800 blood test for multiple cancers despite unproven efficacy, raising expert concerns. The test risks false positives and dangerous false negatives.",
     "lang": "en",
     "source": "Ars Technica",
     "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
@@ -737,7 +864,7 @@
     "sources": [
      {
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "summary": "FDA approved unproven $800 blood test for multiple cancers; experts express concerns over false positives and false negatives.",
+      "summary": "The FDA approved an $800 blood test for multiple cancers despite unproven efficacy, raising expert concerns. The test risks false positives and dangerous false negatives.",
       "lang": "en",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
@@ -750,209 +877,21 @@
     "previous_event_id": ""
    },
    {
-    "title": "The New York Times reaches AI licensing deal with Google",
-    "summary": "New York Times reached multiyear AI content licensing deal with Google allowing the company to train AI models on publisher content.",
+    "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+    "summary": "Meta will limit teenage Instagram and Facebook users to two hours daily and restrict use at night and school. The changes follow a settlement with US state attorneys general.",
     "lang": "en",
     "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "published": "2026-12-15T21:09:49+00:00",
-    "event_id": "4c8e7aa07bec",
+    "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+    "published": "2026-12-16T13:30:00+00:00",
+    "event_id": "4ffe440aa5cb",
     "sources": [
      {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "New York Times reached multiyear AI content licensing deal with Google allowing the company to train AI models on publisher content.",
+      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "summary": "Meta will limit teenage Instagram and Facebook users to two hours daily and restrict use at night and school. The changes follow a settlement with US state attorneys general.",
       "lang": "en",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "published": "2026-12-15T21:09:49+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "因應AI助長網路攻擊威脅，美國白宮要求聯邦文職機關30天內盤點對外IT及OT系統",
-    "summary": "美國白宮發布國家安全備忘錄，要求聯邦機關30天內盤點對外IT與OT系統，90天內完成風險評估。",
-    "lang": "zh",
-    "source": "iThome 台灣",
-    "url": "https://www.ithome.com.tw/news/181343",
-    "published": "2026-12-16T08:12:00+00:00",
-    "event_id": "c25482612b41",
-    "sources": [
-     {
-      "title": "因應AI助長網路攻擊威脅，美國白宮要求聯邦文職機關30天內盤點對外IT及OT系統",
-      "summary": "美國白宮發布國家安全備忘錄，要求聯邦機關30天內盤點對外IT與OT系統，90天內完成風險評估。",
-      "lang": "zh",
-      "source": "iThome 台灣",
-      "url": "https://www.ithome.com.tw/news/181343",
-      "published": "2026-12-16T08:12:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "介入輝達人事，川普：怕雷曼風暴重演、憂黃仁勳轉投中國",
-    "summary": "川普表示力挺黃仁勳回任輝達執行長旨在穩定股市，並擔憂其轉投中國引發雷曼風暴。",
-    "lang": "zh",
-    "source": "科技新報 TechNews",
-    "url": "https://finance.technews.tw/2026/12/16/trump-nvidia-personnel-lehman-crisis-jensen-huang-china/",
-    "published": "2026-12-16T00:20:03+00:00",
-    "event_id": "361b63ba3cad",
-    "sources": [
-     {
-      "title": "介入輝達人事，川普：怕雷曼風暴重演、憂黃仁勳轉投中國",
-      "summary": "川普表示力挺黃仁勳回任輝達執行長旨在穩定股市，並擔憂其轉投中國引發雷曼風暴。",
-      "lang": "zh",
-      "source": "科技新報 TechNews",
-      "url": "https://finance.technews.tw/2026/12/16/trump-nvidia-personnel-lehman-crisis-jensen-huang-china/",
-      "published": "2026-12-16T00:20:03+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   }
-  ],
-  "politica|america": [
-   {
-    "title": "US Border Patrol agent charged with murder of Minnesota protester Alex Pretti",
-    "summary": "ICE agent Jesus Ochoa faces second-degree murder charges for shooting 37-year-old Minnesota protester Alex Pretti, an intensive care nurse, during immigration crackdown.",
-    "lang": "en",
-    "source": "Le Monde International",
-    "url": "https://www.lemonde.fr/en/international/article/2026/12/15/us-border-patrol-agent-charged-in-death-of-minnesota-protestor-alex-pretti_6804745_4.html",
-    "published": "2026-12-15T20:50:44+00:00",
-    "event_id": "cbf5205c7805",
-    "sources": [
-     {
-      "title": "US Border Patrol agent charged with murder of Minnesota protester Alex Pretti",
-      "summary": "ICE agent Jesus Ochoa faces second-degree murder charges for shooting 37-year-old Minnesota protester Alex Pretti, an intensive care nurse, during immigration crackdown.",
-      "lang": "en",
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/15/us-border-patrol-agent-charged-in-death-of-minnesota-protestor-alex-pretti_6804745_4.html",
-      "published": "2026-12-15T20:50:44+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
-    "summary": "Delcy Rodríguez anuncia indulto de más de 1.000 personas vinculadas al conflicto político en Venezuela, descrito como la medida más grande de la historia del país.",
-    "lang": "es",
-    "source": "El País Internacional",
-    "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
-    "published": "2026-12-15T01:07:07+00:00",
-    "event_id": "8d8a65043a76",
-    "sources": [
-     {
-      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
-      "summary": "Delcy Rodríguez anuncia indulto de más de 1.000 personas vinculadas al conflicto político en Venezuela, descrito como la medida más grande de la historia del país.",
-      "lang": "es",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
-      "published": "2026-12-15T01:07:07+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
-    "summary": "G20 adopted Doral Declaration in Miami without Brazil after it opposed US-drafted text; China signed on following trade tensions.",
-    "lang": "en",
-    "source": "South China Morning Post (China)",
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
-    "published": "2026-12-15T20:30:09+00:00",
-    "event_id": "de99c92f287f",
-    "sources": [
-     {
-      "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
-      "summary": "G20 adopted Doral Declaration in Miami without Brazil after it opposed US-drafted text; China signed on following trade tensions.",
-      "lang": "en",
-      "source": "South China Morning Post (China)",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
-      "published": "2026-12-15T20:30:09+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   }
-  ],
-  "tecnologia|europa": [
-   {
-    "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
-    "summary": "駭客利用AI代理框架透過德國工業製造商DEUTZ遭入侵軟體，不到2小時內散布憑證竊取指令碼波及數百企業。",
-    "lang": "zh",
-    "source": "iThome 台灣",
-    "url": "https://www.ithome.com.tw/news/181346",
-    "published": "2026-12-15T07:12:50+00:00",
-    "event_id": "b38beccc2449",
-    "sources": [
-     {
-      "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
-      "summary": "駭客利用AI代理框架透過德國工業製造商DEUTZ遭入侵軟體，不到2小時內散布憑證竊取指令碼波及數百企業。",
-      "lang": "zh",
-      "source": "iThome 台灣",
-      "url": "https://www.ithome.com.tw/news/181346",
-      "published": "2026-12-15T07:12:50+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
-    "summary": "Un ciberataque a Redsys expuso potencialmente 500.000 tarjetas bancarias; los bancos informan a clientes sobre el incidente de seguridad.",
-    "lang": "es",
-    "source": "Xataka",
-    "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-    "published": "2026-12-15T18:04:00+00:00",
-    "event_id": "0705bba8c513",
-    "sources": [
-     {
-      "title": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
-      "summary": "Un ciberataque a Redsys expuso potencialmente 500.000 tarjetas bancarias; los bancos informan a clientes sobre el incidente de seguridad.",
-      "lang": "es",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-      "published": "2026-12-15T18:04:00+00:00"
-     }
-    ],
-    "status": "uncompared",
-    "change_summary": "",
-    "previous_date": null,
-    "previous_event_id": ""
-   },
-   {
-    "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
-    "summary": "Una prueba de 20 modelos de robots con IA revela que incluso el mejor falla más de la mitad de las veces en sus tareas.",
-    "lang": "es",
-    "source": "Xataka",
-    "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-    "published": "2026-12-15T22:01:59+00:00",
-    "event_id": "aef21ba8fea0",
-    "sources": [
-     {
-      "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
-      "summary": "Una prueba de 20 modelos de robots con IA revela que incluso el mejor falla más de la mitad de las veces en sus tareas.",
-      "lang": "es",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-      "published": "2026-12-15T22:01:59+00:00"
+      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "published": "2026-12-16T13:30:00+00:00"
      }
     ],
     "status": "uncompared",
