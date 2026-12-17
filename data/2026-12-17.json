@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T11:54:00.917535+00:00",
+ "mode": "full",
+ "cost_usd": 0.0589,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0199
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-16",
+  "articles": 40,
+  "uncompared_articles": 0,
+  "events": 38,
+  "cost_usd": 0.0215
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China signals extension of US trade war truce",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+    "published": "2026-12-17T10:04:44+00:00",
+    "event_id": "ea8273504b09",
+    "sources": [
+     {
+      "title": "China signals extension of US trade war truce",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+      "published": "2026-12-17T10:04:44+00:00"
+     },
+     {
+      "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談台灣",
+      "summary": "川普与习近平在迈阿密G20峰会延续贸易战休兵协议。专家认为此次会晤缺乏实质成果，但有利双方维持贸易战停火，AI和高科技出口管制仍为敏感领域。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/g20川習會延續貿易戰休兵-川普：幾乎沒談台灣/a-80239357?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-16T12:07:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "China signals extension of US trade war truce",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "ea8273504b09"
+   },
+   {
+    "title": "Philippines hikes interest rates even as economy keeps slowing",
+    "summary": "",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/philippines-hikes-interest-rates-even-as-economy-keeps-slowing",
+    "published": null,
+    "event_id": "79400112132c",
+    "sources": [
+     {
+      "title": "Philippines hikes interest rates even as economy keeps slowing",
+      "summary": "",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/philippines-hikes-interest-rates-even-as-economy-keeps-slowing",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+    "published": "2026-12-16T17:26:50+00:00",
+    "event_id": "03582f7b6c88",
+    "sources": [
+     {
+      "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+      "published": "2026-12-16T17:26:50+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "03582f7b6c88"
+   },
+   {
+    "title": "Japan interest rates could climb above 2% next year, economists say",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
+    "published": "2026-12-17T03:51:22+00:00",
+    "event_id": "870652942ecf",
+    "sources": [
+     {
+      "title": "Japan interest rates could climb above 2% next year, economists say",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
+      "published": "2026-12-17T03:51:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T11:20:14+00:00",
+    "event_id": "8265865313ca",
+    "sources": [
+     {
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T11:20:14+00:00"
+     },
+     {
+      "title": "Philippines’ Sara Duterte removed from vice-presidency after Senate trial",
+      "summary": "",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1",
+      "published": "2026-12-17T09:32:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "朝鲜一周多来三次发射导弹 意欲何为？",
+    "summary": "朝鲜一周内第三次发射导弹，包括近程弹道导弹。平壤声称强化核力量计划，警告将日本远程武器部署点列为军事目标。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/朝鲜一周多来三次发射导弹-意欲何为？/a-80238665?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-16T10:08:00+00:00",
+    "event_id": "de045e00d69e",
+    "sources": [
+     {
+      "title": "朝鲜一周多来三次发射导弹 意欲何为？",
+      "summary": "朝鲜一周内第三次发射导弹，包括近程弹道导弹。平壤声称强化核力量计划，警告将日本远程武器部署点列为军事目标。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/朝鲜一周多来三次发射导弹-意欲何为？/a-80238665?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-16T10:08:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "朝鲜一周多来三次发射导弹 意欲何为？",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "de045e00d69e"
+   },
+   {
+    "title": "Japan warned to ‘stop crossing the line’ after it signs Taiwan economic pact",
+    "summary": "",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact",
+    "published": "2026-12-17T11:10:44+00:00",
+    "event_id": "a1dd6bd94289",
+    "sources": [
+     {
+      "title": "Japan warned to ‘stop crossing the line’ after it signs Taiwan economic pact",
+      "summary": "",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact",
+      "published": "2026-12-17T11:10:44+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Japan warned to 'stop crossing the line' after it signs Taiwan economic pact",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "a1dd6bd94289"
+   },
+   {
+    "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "summary": "",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+    "published": "2026-12-17T10:07:29+00:00",
+    "event_id": "b42b4b187bd1",
+    "sources": [
+     {
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "summary": "",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+      "published": "2026-12-17T10:07:29+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "b42b4b187bd1"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Germany Plans Record €596 Billion in Debt Issuance Next Year",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/germany-plans-record-596-billion-in-debt-issuance-next-year",
+    "published": "2026-12-17T09:00:00+00:00",
+    "event_id": "522af3ced9eb",
+    "sources": [
+     {
+      "title": "Germany Plans Record €596 Billion in Debt Issuance Next Year",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/germany-plans-record-596-billion-in-debt-issuance-next-year",
+      "published": "2026-12-17T09:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
+    "summary": "El BCE se prepara para la penúltima reunión de Lagarde revisando previsiones para 2027, entre desaceleración económica e inflación superior al 3,5%. Podría elevar tipos de interés en próximas decisiones.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
+    "published": "2026-12-17T04:30:01+00:00",
+    "event_id": "79156c1bbf2a",
+    "sources": [
+     {
+      "title": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
+      "summary": "El BCE se prepara para la penúltima reunión de Lagarde revisando previsiones para 2027, entre desaceleración económica e inflación superior al 3,5%. Podría elevar tipos de interés en próximas decisiones.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
+      "published": "2026-12-17T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+    "published": "2026-12-16T17:12:06+00:00",
+    "event_id": "ac9848c32d0d",
+    "sources": [
+     {
+      "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+      "published": "2026-12-16T17:12:06+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "ac9848c32d0d"
+   },
+   {
+    "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+    "published": "2026-12-16T12:55:09+00:00",
+    "event_id": "6a02c775a166",
+    "sources": [
+     {
+      "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+      "published": "2026-12-16T12:55:09+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "6a02c775a166"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "EU fines TikTok almost €2bn for being too addictive",
+    "summary": "",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+    "published": "2026-12-17T11:00:07+00:00",
+    "event_id": "d6a4746d5443",
+    "sources": [
+     {
+      "title": "EU fines TikTok almost €2bn for being too addictive",
+      "summary": "",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+      "published": "2026-12-17T11:00:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "summary": "",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "published": "2026-12-16T18:47:34+00:00",
+    "event_id": "29f276b729dc",
+    "sources": [
+     {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published": "2026-12-16T18:47:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國測試數位駕照驗證機制，結合民間驗證服務業者規畫2027年推出",
+    "summary": "英国测试数位驾照验证机制，计划2027年推出。数位驾照可证明驾驶资格，也可作为日常身分及年龄证明。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181452",
+    "published": "2026-12-17T05:12:13+00:00",
+    "event_id": "1e27feab69e4",
+    "sources": [
+     {
+      "title": "英國測試數位駕照驗證機制，結合民間驗證服務業者規畫2027年推出",
+      "summary": "英国测试数位驾照验证机制，计划2027年推出。数位驾照可证明驾驶资格，也可作为日常身分及年龄证明。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181452",
+      "published": "2026-12-17T05:12:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Mexico Set to Hold Rates, Leaving Peso to Struggle for Lifeline",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/mexico-set-to-hold-rates-leaving-peso-to-struggle-for-lifeline",
+    "published": "2026-12-17T10:50:51+00:00",
+    "event_id": "b3d8318ddc05",
+    "sources": [
+     {
+      "title": "Mexico Set to Hold Rates, Leaving Peso to Struggle for Lifeline",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/mexico-set-to-hold-rates-leaving-peso-to-struggle-for-lifeline",
+      "published": "2026-12-17T10:50:51+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Tech Fuels Stock Recovery as Bonds Lose Haven Bid: Markets Wrap",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+    "published": "2026-12-16T22:13:27+00:00",
+    "event_id": "f23a81738df3",
+    "sources": [
+     {
+      "title": "Tech Fuels Stock Recovery as Bonds Lose Haven Bid: Markets Wrap",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+      "published": "2026-12-16T22:13:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+    "summary": "",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+    "published": "2026-12-17T05:00:16+00:00",
+    "event_id": "edd640b1d1e1",
+    "sources": [
+     {
+      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+      "summary": "",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+      "published": "2026-12-17T05:00:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+    "summary": "",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+    "published": "2026-12-17T09:45:06+00:00",
+    "event_id": "45701db9c142",
+    "sources": [
+     {
+      "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+      "summary": "",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+      "published": "2026-12-17T09:45:06+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Democrats probe Trump DoJ's 'failure' to investigate Jensen Huang case",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "45701db9c142"
+   },
+   {
+    "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+    "summary": "",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+    "published": "2026-12-17T09:21:11+00:00",
+    "event_id": "397d11caec7f",
+    "sources": [
+     {
+      "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+      "summary": "",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+      "published": "2026-12-17T09:21:11+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "397d11caec7f"
+   },
+   {
+    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T09:31:08+00:00",
+    "event_id": "10ec5b10369a",
+    "sources": [
+     {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T09:31:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+    "summary": "",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+    "published": "2026-12-16T12:21:39+00:00",
+    "event_id": "3a4d88ca5c6b",
+    "sources": [
+     {
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "summary": "",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "published": "2026-12-16T12:21:39+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "3a4d88ca5c6b"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "European leaders rally behind Zelensky at express summit",
+    "summary": "",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/17/european-leaders-rally-behind-zelensky-at-express-summit_6806164_4.html",
+    "published": "2026-12-17T09:58:45+00:00",
+    "event_id": "c87c7f28b696",
+    "sources": [
+     {
+      "title": "European leaders rally behind Zelensky at express summit",
+      "summary": "",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/european-leaders-rally-behind-zelensky-at-express-summit_6806164_4.html",
+      "published": "2026-12-17T09:58:45+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "European leaders rally behind Zelensky at express summit",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "c87c7f28b696"
+   },
+   {
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-17T10:58:14+00:00",
+    "event_id": "ebfee5e362f4",
+    "sources": [
+     {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T10:58:14+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "ebfee5e362f4"
+   },
+   {
+    "title": "Una supuesta operación de sabotaje contra Rusia desata una crisis entre el Kremlin y el Gobierno de Países Bajos",
+    "summary": "Países Bajos rechaza intimidación tras acusaciones rusas sobre operación de sabotaje. Moscú advierte de \"consecuencias peligrosas\" basándose en información periodística sobre la supuesta acción.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
+    "published": "2026-12-17T10:05:36+00:00",
+    "event_id": "29a0ed34d898",
+    "sources": [
+     {
+      "title": "Una supuesta operación de sabotaje contra Rusia desata una crisis entre el Kremlin y el Gobierno de Países Bajos",
+      "summary": "Países Bajos rechaza intimidación tras acusaciones rusas sobre operación de sabotaje. Moscú advierte de \"consecuencias peligrosas\" basándose en información periodística sobre la supuesta acción.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
+      "published": "2026-12-17T10:05:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+    "summary": "",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+    "published": "2026-12-17T10:58:02+00:00",
+    "event_id": "2dd1e85c7ddd",
+    "sources": [
+     {
+      "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+      "summary": "",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+      "published": "2026-12-17T10:58:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片",
+    "summary": "中国企业开发新方法规避美国AI芯片管制，腾讯、阿里等科技巨头考虑赴美租用数据中心获取算力。有人在微信兜售英伟达芯片。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/",
+    "published": "2026-12-17T10:10:49+00:00",
+    "event_id": "aeea239377b3",
+    "sources": [
+     {
+      "title": "中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片",
+      "summary": "中国企业开发新方法规避美国AI芯片管制，腾讯、阿里等科技巨头考虑赴美租用数据中心获取算力。有人在微信兜售英伟达芯片。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/",
+      "published": "2026-12-17T10:10:49+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "summary": "",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+    "published": "2026-12-16T15:14:56+00:00",
+    "event_id": "04eaf1bdfd0b",
+    "sources": [
+     {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "summary": "",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "published": "2026-12-16T15:14:56+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "ea8273504b09"
+   },
+   {
+    "title": "Meta攜手臺灣刑事警察局及國際夥伴打擊跨國詐騙，切斷緬甸40處詐騙園區非法網路連線",
+    "summary": "Meta与台湾刑事警察局及国际伙伴合作打击跨国诈骗。12月16日公布第五次联合打詐行动，切断缅甸40处诈骗园区非法网路连线。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181453",
+    "published": "2026-12-17T05:12:04+00:00",
+    "event_id": "3cf987af925f",
+    "sources": [
+     {
+      "title": "Meta攜手臺灣刑事警察局及國際夥伴打擊跨國詐騙，切斷緬甸40處詐騙園區非法網路連線",
+      "summary": "Meta与台湾刑事警察局及国际伙伴合作打击跨国诈骗。12月16日公布第五次联合打詐行动，切断缅甸40处诈骗园区非法网路连线。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181453",
+      "published": "2026-12-17T05:12:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
+    "summary": "英伟达高端AI芯片走私风波持续，鸿海旗下鸿佰爆发内部泄露事件。台湾AI伺服器供应链再现芯片外流问题。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
+    "published": "2026-12-17T10:27:18+00:00",
+    "event_id": "c1ab7ba9798c",
+    "sources": [
+     {
+      "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
+      "summary": "英伟达高端AI芯片走私风波持续，鸿海旗下鸿佰爆发内部泄露事件。台湾AI伺服器供应链再现芯片外流问题。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
+      "published": "2026-12-17T10:27:18+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "c1ab7ba9798c"
+   },
+   {
+    "title": "日本數位廳發布政府資訊系統AI驅動開發指引，將AI代理人納入軟體開發及採購治理",
+    "summary": "日本数位廳发布政府资讯系统AI驱动开发指引，将AI代理人纳入软体开发及采购管理。新指南（DS-930）规范政府AI编程应用。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181446",
+    "published": "2026-12-17T04:12:43+00:00",
+    "event_id": "b4bdd7780b70",
+    "sources": [
+     {
+      "title": "日本數位廳發布政府資訊系統AI驅動開發指引，將AI代理人納入軟體開發及採購治理",
+      "summary": "日本数位廳发布政府资讯系统AI驱动开发指引，将AI代理人纳入软体开发及采购管理。新指南（DS-930）规范政府AI编程应用。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181446",
+      "published": "2026-12-17T04:12:43+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "日本數位廳發布政府資訊系統AI驅動開發指引，將AI代理人納入軟體開發及採購治理",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "b4bdd7780b70"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores",
+    "summary": "Anna's Archive, buscador de libros y artículos académicos mantenido por voluntarios, desapareció de Internet. Su equipo perdió acceso a los servidores, cortando disponibilidad de millones de recursos.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+    "published": "2026-12-17T11:27:00+00:00",
+    "event_id": "0ecd59f74016",
+    "sources": [
+     {
+      "title": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores",
+      "summary": "Anna's Archive, buscador de libros y artículos académicos mantenido por voluntarios, desapareció de Internet. Su equipo perdió acceso a los servidores, cortando disponibilidad de millones de recursos.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+      "published": "2026-12-17T11:27:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": "",
+    "lang": "en",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "published": "2026-12-16T20:03:38+00:00",
+    "event_id": "1b0d3f6ab7d7",
+    "sources": [
+     {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "lang": "en",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published": "2026-12-16T20:03:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "published": "2026-12-17T00:21:58+00:00",
+    "event_id": "5d5f694a8826",
+    "sources": [
+     {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google is limiting Search results for users who aren’t signed in",
+    "summary": "",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+    "published": "2026-12-17T11:26:21+00:00",
+    "event_id": "45e278bff310",
+    "sources": [
+     {
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "summary": "",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "published": "2026-12-17T11:26:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "summary": "",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "published": "2026-12-16T18:20:59+00:00",
+    "event_id": "2d5e1291902f",
+    "sources": [
+     {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+    "summary": "",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+    "published": "2026-12-16T22:30:49+00:00",
+    "event_id": "e794e836ec9f",
+    "sources": [
+     {
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "published": "2026-12-16T22:30:49+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "",
+    "lang": "en",
+    "source": "Google AI Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "published": "2026-12-16T16:00:00+00:00",
+    "event_id": "486cd75f8f63",
+    "sources": [
+     {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "lang": "en",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published": "2026-12-16T16:00:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-16",
+    "previous_event_id": "486cd75f8f63"
+   }
+  ]
+ }
+}
