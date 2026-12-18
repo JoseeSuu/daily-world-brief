@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T11:33:41.574111+00:00",
+ "mode": "full",
+ "cost_usd": 0.0446,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0157
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-17",
+  "articles": 38,
+  "uncompared_articles": 0,
+  "events": 35,
+  "cost_usd": 0.017
+ },
+ "market": null,
+ "failed_sources": [
+  "纽约时报中文网",
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Bank of Japan raises rates to 31-year high",
+    "summary": "The Bank of Japan raised interest rates to a 31-year high with a quarter-point increase as inflation accelerates to its fastest pace in a year.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+    "published": "2026-12-18T09:03:51+00:00",
+    "event_id": "870652942ecf",
+    "sources": [
+     {
+      "title": "Bank of Japan raises rates to 31-year high",
+      "summary": "The Bank of Japan raised interest rates to a 31-year high with a quarter-point increase as inflation accelerates to its fastest pace in a year.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+      "published": "2026-12-18T09:03:51+00:00"
+     },
+     {
+      "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+      "summary": "BOJ chief Ueda prioritizes wage talks and consumption tax cuts for 2027 economic policy.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
+      "published": null
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Bank of Japan raises rates to 31-year high",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "870652942ecf"
+   },
+   {
+    "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach",
+    "summary": "China cut budget expenditure again in November while approaching its 2026 growth target, likely preserving resources for next year.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
+    "published": "2026-12-18T10:39:25+00:00",
+    "event_id": "9fc4f5a099fa",
+    "sources": [
+     {
+      "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach",
+      "summary": "China cut budget expenditure again in November while approaching its 2026 growth target, likely preserving resources for next year.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
+      "published": "2026-12-18T10:39:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India Readies Bill to Raise Foreign Ownership in State Banks",
+    "summary": "India is preparing legislation to raise foreign ownership limits in state-owned banks to attract more international capital.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks",
+    "published": "2026-12-18T08:49:13+00:00",
+    "event_id": "bf28d56baeec",
+    "sources": [
+     {
+      "title": "India Readies Bill to Raise Foreign Ownership in State Banks",
+      "summary": "India is preparing legislation to raise foreign ownership limits in state-owned banks to attract more international capital.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks",
+      "published": "2026-12-18T08:49:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
+    "summary": "India is on track to meet its target of raising 1.55 trillion rupees from asset sales and state-firm dividends by March.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-on-track-to-meet-asset-sales-dividend-goal-official-says",
+    "published": "2026-12-18T10:52:59+00:00",
+    "event_id": "61e5a0e07726",
+    "sources": [
+     {
+      "title": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
+      "summary": "India is on track to meet its target of raising 1.55 trillion rupees from asset sales and state-firm dividends by March.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-on-track-to-meet-asset-sales-dividend-goal-official-says",
+      "published": "2026-12-18T10:52:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Bank of England holds rates steady at 4%",
+    "summary": "The Bank of England kept interest rates steady at 4% following a recent drop in oil prices.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+    "published": "2026-12-17T16:30:36+00:00",
+    "event_id": "bbb1a16d8b1a",
+    "sources": [
+     {
+      "title": "Bank of England holds rates steady at 4%",
+      "summary": "The Bank of England kept interest rates steady at 4% following a recent drop in oil prices.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+      "published": "2026-12-17T16:30:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
+    "summary": "Russia's central bank held rates but signaled openness to monetary tightening as wartime inflation persists despite Putin's endorsement.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
+    "published": "2026-12-18T10:38:38+00:00",
+    "event_id": "af10b00d8547",
+    "sources": [
+     {
+      "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
+      "summary": "Russia's central bank held rates but signaled openness to monetary tightening as wartime inflation persists despite Putin's endorsement.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
+      "published": "2026-12-18T10:38:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "France’s Budget Auditor Says 2027 Deficit Target Is Achievable",
+    "summary": "France's budget auditor says the government can achieve its 2027 deficit target of 5% of GDP, though facing economic risks.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/france-s-budget-auditor-says-2027-deficit-target-is-achievable",
+    "published": "2026-12-18T09:00:47+00:00",
+    "event_id": "9fc71098b6c4",
+    "sources": [
+     {
+      "title": "France’s Budget Auditor Says 2027 Deficit Target Is Achievable",
+      "summary": "France's budget auditor says the government can achieve its 2027 deficit target of 5% of GDP, though facing economic risks.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/france-s-budget-auditor-says-2027-deficit-target-is-achievable",
+      "published": "2026-12-18T09:00:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Monetary policy decisions",
+    "summary": "ECB announces monetary policy decisions for eurozone governance.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "published": "2026-12-17T13:15:00+00:00",
+    "event_id": "79156c1bbf2a",
+    "sources": [
+     {
+      "title": "Monetary policy decisions",
+      "summary": "ECB announces monetary policy decisions for eurozone governance.",
+      "lang": "en",
+      "source": "BCE (notas de prensa)",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "published": "2026-12-17T13:15:00+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "79156c1bbf2a"
+   },
+   {
+    "title": "ECB raises interest rates again amid Iran war energy inflation",
+    "summary": "The ECB raised benchmark interest rates for the third time in 2026 citing energy inflation from March's Iran war outbreak.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-17T14:54:00+00:00",
+    "event_id": "3c162be16fcd",
+    "sources": [
+     {
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "summary": "The ECB raised benchmark interest rates for the third time in 2026 citing energy inflation from March's Iran war outbreak.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-17T14:54:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la telemedicina que investiga Sanidad",
+    "summary": "Sanidad investiga un agujero en la telemedicina donde se venden recetas de Ozempic por 25 euros con formularios fáciles de falsificar.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/medicina-y-salud/recetas-ozempic-25-euros-formulario-facil-falsear-agujero-telemedicina-que-investiga-sanidad",
+    "published": "2026-12-18T11:26:07+00:00",
+    "event_id": "205ae48c75cb",
+    "sources": [
+     {
+      "title": "Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la telemedicina que investiga Sanidad",
+      "summary": "Sanidad investiga un agujero en la telemedicina donde se venden recetas de Ozempic por 25 euros con formularios fáciles de falsificar.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/recetas-ozempic-25-euros-formulario-facil-falsear-agujero-telemedicina-que-investiga-sanidad",
+      "published": "2026-12-18T11:26:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "summary": "The Federal Reserve invites public comment on updating banking regulation thresholds to reflect economic changes.",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "published": "2026-12-17T20:30:00+00:00",
+    "event_id": "b4314e635f40",
+    "sources": [
+     {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "summary": "The Federal Reserve invites public comment on updating banking regulation thresholds to reflect economic changes.",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published": "2026-12-17T20:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US passes bill to ban Chinese cars",
+    "summary": "The US passed legislation banning Chinese car imports to protect the American automotive industry from extinction.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+    "published": "2026-12-17T16:34:39+00:00",
+    "event_id": "8ee0e2cef167",
+    "sources": [
+     {
+      "title": "US passes bill to ban Chinese cars",
+      "summary": "The US passed legislation banning Chinese car imports to protect the American automotive industry from extinction.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+      "published": "2026-12-17T16:34:39+00:00"
+     },
+     {
+      "title": "US Congress passes ban on imports of Chinese automobiles",
+      "summary": "The US Congress passed a ban on Chinese automobile imports, with supporters arguing American companies faced unfair competition.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/18/congress-passes-ban-on-us-imports-of-chinese-autos_6806890_4.html",
+      "published": "2026-12-18T04:48:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+    "summary": "US stocks gave back gains after Micron Technology issued a weak AI outlook, cooling market enthusiasm.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+    "published": "2026-12-17T22:19:55+00:00",
+    "event_id": "c6cfcf08f7cd",
+    "sources": [
+     {
+      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+      "summary": "US stocks gave back gains after Micron Technology issued a weak AI outlook, cooling market enthusiasm.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+      "published": "2026-12-17T22:19:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US population growth slows to 80-year low as more people leave than enter",
+    "summary": "US population growth slowed to an 80-year low of 0.15% annually as net international migration turned negative for the first time in decades.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/18/us-population-growth-slows-to-80-year-low-as-more-people-leave-than-enter_6806758_4.html",
+    "published": "2026-12-18T02:28:04+00:00",
+    "event_id": "cfd2329a0244",
+    "sources": [
+     {
+      "title": "US population growth slows to 80-year low as more people leave than enter",
+      "summary": "US population growth slowed to an 80-year low of 0.15% annually as net international migration turned negative for the first time in decades.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/18/us-population-growth-slows-to-80-year-low-as-more-people-leave-than-enter_6806758_4.html",
+      "published": "2026-12-18T02:28:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
+    "summary": "央行指美资料中心建置趋缓但不致停摆，美期中选举与黄仁勳国安疑虑加深AI发展不安引发股市巨震。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+    "published": "2026-12-18T09:20:37+00:00",
+    "event_id": "e0c70915766c",
+    "sources": [
+     {
+      "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
+      "summary": "央行指美资料中心建置趋缓但不致停摆，美期中选举与黄仁勳国安疑虑加深AI发展不安引发股市巨震。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+      "published": "2026-12-18T09:20:37+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+    "summary": "The EU fined TikTok 1.9 billion euros for addictive design features and demanded removal of infinite scroll and autoplay.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "published": "2026-12-17T22:09:22+00:00",
+    "event_id": "d6a4746d5443",
+    "sources": [
+     {
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "summary": "The EU fined TikTok 1.9 billion euros for addictive design features and demanded removal of infinite scroll and autoplay.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "published": "2026-12-17T22:09:22+00:00"
+     },
+     {
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "summary": "The EU fined TikTok 2 billion dollars under its Digital Services Act, with TikTok planning to appeal the ruling.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "published": "2026-12-17T18:46:25+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "The EU fined TikTok 1.9 billion euros for addictive design features and demanded removal of infinite scroll and autoplay.",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "d6a4746d5443"
+   },
+   {
+    "title": "Es oficial: Europa cambia las normas en febrero para alargar la vida útil de los móviles",
+    "summary": "Europa implementará nuevas normas en febrero para prolongar la vida útil de los móviles, permitiendo cambios más fáciles de baterías en dispositivos modernos.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/moviles/oficial-europa-cambia-normas-febrero-para-alargar-vida-util-moviles",
+    "published": "2026-12-18T10:03:36+00:00",
+    "event_id": "91e6ef497ec9",
+    "sources": [
+     {
+      "title": "Es oficial: Europa cambia las normas en febrero para alargar la vida útil de los móviles",
+      "summary": "Europa implementará nuevas normas en febrero para prolongar la vida útil de los móviles, permitiendo cambios más fáciles de baterías en dispositivos modernos.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/moviles/oficial-europa-cambia-normas-febrero-para-alargar-vida-util-moviles",
+      "published": "2026-12-18T10:03:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "繼核三後核二也送審，台灣核電重啟再邁一步",
+    "summary": "台電正式提交核二廠再运转计划供核能安全委员会审查，目前在进行自主安全检查。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/18/taiwan-nuclear-restart-maanshan-chinshan-review/",
+    "published": "2026-12-18T08:50:43+00:00",
+    "event_id": "97293c619de0",
+    "sources": [
+     {
+      "title": "繼核三後核二也送審，台灣核電重啟再邁一步",
+      "summary": "台電正式提交核二廠再运转计划供核能安全委员会审查，目前在进行自主安全检查。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/18/taiwan-nuclear-restart-maanshan-chinshan-review/",
+      "published": "2026-12-18T08:50:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "中國機器人將採實名制，明年 2 月實施「一機一碼」",
+    "summary": "中国市场监管总局批准发布机器人产品识别码国家标准，将于2027年2月1日起实施。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/18/china-to-require-real-name-registration-for-robots-with-unique-ids-for-each-unit/",
+    "published": "2026-12-18T09:00:48+00:00",
+    "event_id": "d9ac1b707144",
+    "sources": [
+     {
+      "title": "中國機器人將採實名制，明年 2 月實施「一機一碼」",
+      "summary": "中国市场监管总局批准发布机器人产品识别码国家标准，将于2027年2月1日起实施。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/18/china-to-require-real-name-registration-for-robots-with-unique-ids-for-each-unit/",
+      "published": "2026-12-18T09:00:48+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+    "summary": "微软IIS重大漏洞NemesIIS波及全球政府和企业，台湾政府利用先进AI发现逾2000个严重高风险漏洞。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181476",
+    "published": "2026-12-18T05:12:01+00:00",
+    "event_id": "9497a1089c04",
+    "sources": [
+     {
+      "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+      "summary": "微软IIS重大漏洞NemesIIS波及全球政府和企业，台湾政府利用先进AI发现逾2000个严重高风险漏洞。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181476",
+      "published": "2026-12-18T05:12:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽",
+    "summary": "新加坡总理黄循财重申将继续调查数据中心业者Megaspeed的晶片采购争议以确保商业信誉。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/18/megaspeed-investigation-singapore-business-reputation/",
+    "published": "2026-12-18T09:50:23+00:00",
+    "event_id": "e33db3abc2e8",
+    "sources": [
+     {
+      "title": "黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽",
+      "summary": "新加坡总理黄循财重申将继续调查数据中心业者Megaspeed的晶片采购争议以确保商业信誉。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/18/megaspeed-investigation-singapore-business-reputation/",
+      "published": "2026-12-18T09:50:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "summary": "Thinking Machines launched its real-time AI model in limited preview seven months after initial announcement under CEO Murati.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "published": "2026-12-18T01:32:25+00:00",
+    "event_id": "1fd9096066a5",
+    "sources": [
+     {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "Thinking Machines launched its real-time AI model in limited preview seven months after initial announcement under CEO Murati.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T01:32:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "summary": "Meta's planned Louisiana data center is testing Congress's new permitting law as utility Entergy seeks to build seven gas-fired power plants.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "published": "2026-12-18T02:01:55+00:00",
+    "event_id": "51ece29d8d93",
+    "sources": [
+     {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "Meta's planned Louisiana data center is testing Congress's new permitting law as utility Entergy seeks to build seven gas-fired power plants.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+    "summary": "Apple and Micron announced an 8.5 billion dollar deal for American-made memory production beginning in 2028.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+    "published": "2026-12-17T19:51:27+00:00",
+    "event_id": "edbdef6c7954",
+    "sources": [
+     {
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "summary": "Apple and Micron announced an 8.5 billion dollar deal for American-made memory production beginning in 2028.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "published": "2026-12-17T19:51:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "summary": "Commerce Secretary Lutnick plans to require chip makers to add software that would disable export-controlled chips diverted to banned locations.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "published": "2026-12-17T19:55:41+00:00",
+    "event_id": "25955f319181",
+    "sources": [
+     {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Commerce Secretary Lutnick plans to require chip makers to add software that would disable export-controlled chips diverted to banned locations.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published": "2026-12-17T19:55:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+    "summary": "US Attorney General Lutnick questions Commerce Secretary Bessent's claim that suspected spy Alice Huang will be indicted soon.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+    "published": "2026-12-17T20:59:36+00:00",
+    "event_id": "45701db9c142",
+    "sources": [
+     {
+      "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+      "summary": "US Attorney General Lutnick questions Commerce Secretary Bessent's claim that suspected spy Alice Huang will be indicted soon.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+      "published": "2026-12-17T20:59:36+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US Attorney General Lutnick questions Commerce Secretary Bessent's claim that suspected spy Alice Huang will be indicted soon.",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "45701db9c142"
+   },
+   {
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "summary": "Trump claimed he has nothing to hide after Congress overrode his veto on releasing Epstein files hours after blocking the bill.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T10:44:25+00:00",
+    "event_id": "10ec5b10369a",
+    "sources": [
+     {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "Trump claimed he has nothing to hide after Congress overrode his veto on releasing Epstein files hours after blocking the bill.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T10:44:25+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Trump claimed he has nothing to hide after Congress overrode his veto on releasing Epstein files hours after blocking the bill.",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "10ec5b10369a"
+   },
+   {
+    "title": "Is Cuba next? Trump ramps up pressure on Havana",
+    "summary": "As US pressure on Cuba intensifies with possible military action speculation, Havana agreed to release over 700 prisoners in diplomatic outreach.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+    "published": "2026-12-17T09:21:11+00:00",
+    "event_id": "397d11caec7f",
+    "sources": [
+     {
+      "title": "Is Cuba next? Trump ramps up pressure on Havana",
+      "summary": "As US pressure on Cuba intensifies with possible military action speculation, Havana agreed to release over 700 prisoners in diplomatic outreach.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+      "published": "2026-12-17T09:21:11+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "397d11caec7f"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Japan approves sweeping overhaul of its security policy",
+    "summary": "Japan approved a sweeping security policy overhaul citing a strong crisis over safeguarding interests in a rapidly changing world.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+    "published": "2026-12-18T08:36:00+00:00",
+    "event_id": "c7ec2fadb7f3",
+    "sources": [
+     {
+      "title": "Japan approves sweeping overhaul of its security policy",
+      "summary": "Japan approved a sweeping security policy overhaul citing a strong crisis over safeguarding interests in a rapidly changing world.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+      "published": "2026-12-18T08:36:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+    "summary": "Rising tanker strikes and sustained US aircraft carrier presence in the Hormuz Strait raise questions about American endurance against Iranian pushback.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+    "published": "2026-12-18T10:35:35+00:00",
+    "event_id": "03582f7b6c88",
+    "sources": [
+     {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "summary": "Rising tanker strikes and sustained US aircraft carrier presence in the Hormuz Strait raise questions about American endurance against Iranian pushback.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "published": "2026-12-18T10:35:35+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "03582f7b6c88"
+   },
+   {
+    "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+    "summary": "Iraqi forces seized control of a former Kataib Hezbollah stronghold in a military operation.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+    "published": "2026-12-18T10:56:28+00:00",
+    "event_id": "64899ffa544b",
+    "sources": [
+     {
+      "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+      "summary": "Iraqi forces seized control of a former Kataib Hezbollah stronghold in a military operation.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+      "published": "2026-12-18T10:56:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "summary": "The Board of Peace and Cairo signed a deal to train a new civilian Gaza police force in Egypt under post-Hamas governance plans.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T02:02:10+00:00",
+    "event_id": "f860cf4db07c",
+    "sources": [
+     {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The Board of Peace and Cairo signed a deal to train a new civilian Gaza police force in Egypt under post-Hamas governance plans.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T02:02:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+    "summary": "Former Philippines Vice President Sara Duterte accepted her impeachment conviction, which also disqualifies her from the 2028 presidential race.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T07:05:36+00:00",
+    "event_id": "8265865313ca",
+    "sources": [
+     {
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "summary": "Former Philippines Vice President Sara Duterte accepted her impeachment conviction, which also disqualifies her from the 2028 presidential race.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T07:05:36+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-17",
+    "previous_event_id": "8265865313ca"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "summary": "Ukraine struck a Russian bridge to Crimea, temporarily suspending train services though damage extent remains unclear.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T10:55:10+00:00",
+    "event_id": "a23ede57b57a",
+    "sources": [
+     {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "Ukraine struck a Russian bridge to Crimea, temporarily suspending train services though damage extent remains unclear.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T10:55:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Rusia extiende sus sabotajes en Europa con más de un centenar de ataques desde que comenzó la guerra, según un informe",
+    "summary": "Rusia ha llevado a cabo más de cien ataques de sabotaje en Europa desde el inicio de la guerra, incluyendo incendios, drones y ciberataques a infraestructuras críticas, según un informe reciente.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-18/rusia-extiende-sus-sabotajes-en-europa-con-mas-de-un-centenar-de-ataques-desde-que-comenzo-la-guerra-segun-un-informe.html",
+    "published": "2026-12-18T10:22:29+00:00",
+    "event_id": "14ee0925e988",
+    "sources": [
+     {
+      "title": "Rusia extiende sus sabotajes en Europa con más de un centenar de ataques desde que comenzó la guerra, según un informe",
+      "summary": "Rusia ha llevado a cabo más de cien ataques de sabotaje en Europa desde el inicio de la guerra, incluyendo incendios, drones y ciberataques a infraestructuras críticas, según un informe reciente.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-18/rusia-extiende-sus-sabotajes-en-europa-con-mas-de-un-centenar-de-ataques-desde-que-comenzo-la-guerra-segun-un-informe.html",
+      "published": "2026-12-18T10:22:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
