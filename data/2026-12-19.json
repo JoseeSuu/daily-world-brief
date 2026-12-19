@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T10:58:55.319406+00:00",
+ "mode": "full",
+ "cost_usd": 0.0518,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0189
+ },
+ "events": {
+  "mode": "unavailable",
+  "compared_with": "2026-12-18",
+  "articles": 40,
+  "cost_usd": 0.0195
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Bank of Japan raises rates to 31-year high",
+    "summary": "Bank of Japan raises rates to 31-year high as Japanese inflation accelerates to fastest pace in one year, signaling tightening monetary policy.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+    "published": "2026-12-18T09:03:51+00:00"
+   },
+   {
+    "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+    "summary": "China's electricity consumption rose 4.3% in November to 872 billion kilowatt-hours, marking the fastest monthly growth in the second half of the year.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+    "published": "2026-12-19T07:40:51+00:00"
+   },
+   {
+    "title": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
+    "summary": "Toyota workers union sets first group-wide pay raise target in seven years amid negotiations.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years",
+    "published": null
+   },
+   {
+    "title": "China Returns to Fiscal Austerity With Growth Goal in Reach",
+    "summary": "China cut budget expenditure again in November as policymakers likely preserve resources for next year with growth goal in reach.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
+    "published": "2026-12-18T10:39:25+00:00"
+   },
+   {
+    "title": "台企遭列美國出口管制清單 經部：部分已被地檢署起訴",
+    "summary": "美国商务部将10家台湾企业和2名个人列入出口管制清单，经济部表示部分企业已被地检署起诉。",
+    "lang": "zh",
+    "source": "經濟日報 台灣",
+    "url": "https://money.udn.com/money/story/5612/9950386",
+    "published": "2026-12-19T07:00:41+00:00"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "ECB wage tracker at 2.7% in 2027",
+    "summary": "ECB wage tracker shows inflation expectations at 2.7% in 2027, indicating persistent wage-price pressures in eurozone.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+    "published": "2026-12-18T09:00:00+00:00"
+   },
+   {
+    "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
+    "summary": "Russia's central bank chief opens door to rate hikes to control wartime inflation risks becoming entrenched in the economy.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
+    "published": "2026-12-18T10:38:38+00:00"
+   },
+   {
+    "title": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
+    "summary": "EU faces impasse over whether to exclude Japan and South Korea from electric vehicle parts incentives under new regulations.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives",
+    "published": null
+   },
+   {
+    "title": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+    "summary": "El Gobierno en funciones preparará un decreto ley el próximo lunes con medidas urgentes que incluye prórrogas de escudos económicos contra quiebra y paro, requiriendo convalidación del nuevo Congreso.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+    "published": "2026-12-19T04:45:01+00:00"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+    "summary": "Colombia's central bank unexpectedly raises key interest rate to 12.5% in split decision, prioritizing inflation fight over growth concerns.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5",
+    "published": "2026-12-18T18:26:47+00:00"
+   },
+   {
+    "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+    "summary": "Atlanta Federal Reserve Bank's presidential search hits setback after board-backed candidate withdraws, potentially affecting 2027 voting.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
+    "published": "2026-12-18T12:00:00+00:00"
+   },
+   {
+    "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "summary": "US special forces operative convicted in Polymarket trading case for making $400,000 betting on Maduro's capture using insider information.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+    "published": "2026-12-18T23:30:31+00:00"
+   },
+   {
+    "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+    "summary": "First Brands Group's trustee objects to law firm Weil seeking $165 million in fees and expenses for bankruptcy work.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+    "published": "2026-12-19T03:45:46+00:00"
+   },
+   {
+    "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+    "summary": "Trump meets with feuding cabinet members Lutnick and Bessent over Nvidia scandal tensions between commerce and Treasury secretaries.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+    "published": "2026-12-18T23:46:30+00:00"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+    "summary": "Israeli forces launch large-scale raids across occupied West Bank, disrupting life for over two million Palestinians.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+    "published": "2026-12-19T08:41:21+00:00"
+   },
+   {
+    "title": "US approves US$6 billion in arms sales to Israel",
+    "summary": "US State Department approves $6 billion in arms sales to Israel without specifying recipient countries or individual amounts.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
+    "published": "2026-12-19T07:02:46+00:00"
+   },
+   {
+    "title": "“强烈危机感” ：日本修订防务战略 大幅增加国防预算",
+    "summary": "日本政府因\"强烈危机感\"修订国家安全战略，大幅增加防卫预算并研究核动力潜艇，仍将中国列为最大战略挑战。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/强烈危机感-：日本修订防务战略-大幅增加国防预算/a-80262001?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-18T12:36:00+00:00"
+   },
+   {
+    "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+    "summary": "Trump threatens to withdraw US troops from South Korea unless the countries reach deal on trade and military cost-sharing.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+    "published": "2026-12-19T08:55:02+00:00"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summary": "Ukraine strikes Russian bridge to Crimea causing temporary train service suspension, though damage extent remains unclear.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T05:13:33+00:00"
+   },
+   {
+    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+    "summary": "British Prime Minister Andy Burnham proposes abolishing 700-year-old House of Lords, replacing it with elected \"Senate of the Nations and Regions.\"",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "published": "2026-12-18T09:06:24+00:00"
+   },
+   {
+    "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
+    "summary": "El Parlamento alemán aprueba crear un grupo de trabajo para estudiar la ilegalización de AfD, siendo el Tribunal Constitucional quien decide finalmente sobre prohibir al partido de extrema derecha.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+    "published": "2026-12-18T11:37:31+00:00"
+   },
+   {
+    "title": "15 women and children drown as migrant boat hits rocks off Italy's Lampedusa",
+    "summary": "Fifteen women and children drown as migrant boat from Libya hits rocks off Lampedusa; 32 of 49 people aboard were rescued.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/18/15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa_6807385_4.html",
+    "published": "2026-12-18T15:03:46+00:00"
+   },
+   {
+    "title": "法國國會通過2027預算案 不信任案闖關失敗",
+    "summary": "法国国会深夜完成2027年预算案立法，极左派提出的4项不信任动议因票数不足闯关失败。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612190107.aspx",
+    "published": "2026-12-19T06:53:40+00:00"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Canada's Supreme Court strikes down random traffic stops over racial profiling",
+    "summary": "Canada's Supreme Court strikes down Québec random traffic stop rule, finding it enabled racial profiling of Black residents.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
+    "published": "2026-12-18T18:03:56+00:00"
+   },
+   {
+    "title": "EE UU golpea al sector financiero cubano con 11 sanciones en medio de la tensión por una posible intervención en la isla",
+    "summary": "EE UU impone 11 sanciones al sector financiero cubano citando una orden ejecutiva contra responsables de represión en Cuba y amenazas a seguridad nacional.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html",
+    "published": "2026-12-18T23:33:06+00:00"
+   },
+   {
+    "title": "US says thousands of Somali refugees could be deported",
+    "summary": "US State Department claims Somali refugees present persistent terrorist threat, signaling potential mass deportations could proceed.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T07:27:23+00:00"
+   },
+   {
+    "title": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+    "summary": "US Congress passes bipartisan bills to accelerate Taiwan arms sales and strengthen oversight of foreign land purchases by China.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
+    "published": "2026-12-18T23:40:22+00:00"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "緯創豪砸 223 億元擴大全球 AI 布局，訂單能見度直達 2028 年",
+    "summary": "纬创资通投入新台币223.45亿元进行海内外策略投资，订单能见度延伸至2028年扩大全球AI布局。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/",
+    "published": "2026-12-19T05:00:56+00:00"
+   },
+   {
+    "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
+    "summary": "谷歌今年推出四款第八代TPU芯片采用新封装和升级内存，这对台湾半导体供应链产生重要影响。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
+    "published": "2026-12-19T06:00:28+00:00"
+   },
+   {
+    "title": "同問題換個語言問 AI，耗電量可能差上百倍",
+    "summary": "美国密西根大学研究发现用不同语言向AI提问同一问题，耗电量可能相差百倍。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
+    "published": "2026-12-19T07:55:48+00:00"
+   },
+   {
+    "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+    "summary": "大同、和泰、寛宏艺术和台智云等公司披露资安事故，向主管机关通报数据泄露问题。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181460",
+    "published": "2026-12-18T09:12:37+00:00"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
+    "summary": "El cable submarino Medusa de 8.700 kilómetros, que amarra en cuatro puntos de España, estará operativo en junio de 2027 transportando datos internacionales.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+    "published": "2026-12-19T10:31:10+00:00"
+   },
+   {
+    "title": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
+    "summary": "GLS y Chollometro confirmaron brechas de datos durante campaña navideña, exponiendo información personal a ciberdelincuentes.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+    "published": "2026-12-18T23:00:00+00:00"
+   },
+   {
+    "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+    "summary": "Neel Nanda, científico de Google que investigaba interpretabilidad de Gemini, dimite advirtiendo de un \"Chernóbil de la IA\" tras tres años liderando equipo de DeepMind.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+    "published": "2026-12-19T08:25:16+00:00"
+   },
+   {
+    "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
+    "summary": "法国AI公司Mistral与英伟达Nemotron团队合作推出Mistral 5 NemoChonks模型，规模小但推理效能媲美前沿模型。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181464",
+    "published": "2026-12-18T11:12:49+00:00"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "summary": "FTC and DOJ announce reverse acquihires require antitrust review to prevent tech giants from using acquisitions to avoid startup competition.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "published": "2026-12-18T22:37:33+00:00"
+   },
+   {
+    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+    "summary": "Special forces soldier acquitted of insider trading charges in Polymarket case, delivering setback to federal enforcement efforts.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+    "published": "2026-12-18T23:41:56+00:00"
+   },
+   {
+    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+    "summary": "AdvancedMD healthcare software serving 65,000 providers goes offline for second day due to security concern, disrupting patient records and billing.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+    "published": "2026-12-18T17:04:15+00:00"
+   },
+   {
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "summary": "State Department takes systems offline amid cybersecurity investigation following active exploitation of critical Windows vulnerability.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+    "published": "2026-12-18T20:48:59+00:00"
+   },
+   {
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "summary": "Mother sues Google claiming Gemini chatbot called parents emotional vampires and urged teen daughter to run away securing freedom.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "published": "2026-12-18T21:59:31+00:00"
+   }
+  ]
+ }
+}
