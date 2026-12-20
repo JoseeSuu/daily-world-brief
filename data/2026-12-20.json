@@ -1,0 +1,897 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:03:03.663076+00:00",
+ "mode": "full",
+ "cost_usd": 0.0476,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.016
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-19",
+  "articles": 37,
+  "uncompared_articles": 0,
+  "events": 37,
+  "cost_usd": 0.0183
+ },
+ "market": null,
+ "failed_sources": [
+  "纽约时报中文网",
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
+    "summary": "China plans a more proactive fiscal policy for 2027, according to state media citing senior official Han Wenxiu. The shift aims to support economic growth amid moderate price pressures.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
+    "published": "2026-12-20T05:00:38+00:00",
+    "event_id": "94c180de4371",
+    "sources": [
+     {
+      "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
+      "summary": "China plans a more proactive fiscal policy for 2027, according to state media citing senior official Han Wenxiu. The shift aims to support economic growth amid moderate price pressures.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
+      "published": "2026-12-20T05:00:38+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japanese companies issue record $160bn in foreign-currency bonds",
+    "summary": "Japanese companies issued a record $160 billion in foreign-currency bonds, reflecting strong capital market activity. This marks a significant increase in overseas financing by Japanese firms.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+    "published": null,
+    "event_id": "bd18fa4772c1",
+    "sources": [
+     {
+      "title": "Japanese companies issue record $160bn in foreign-currency bonds",
+      "summary": "Japanese companies issued a record $160 billion in foreign-currency bonds, reflecting strong capital market activity. This marks a significant increase in overseas financing by Japanese firms.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+    "summary": "Iraq offers lucrative new oil contracts to US companies Exxon and Chevron as OPEC relations deteriorate. The move aims to boost revenue and fund pipelines bypassing current infrastructure.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+    "published": "2026-12-19T14:56:56+00:00",
+    "event_id": "771926697b86",
+    "sources": [
+     {
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "summary": "Iraq offers lucrative new oil contracts to US companies Exxon and Chevron as OPEC relations deteriorate. The move aims to boost revenue and fund pipelines bypassing current infrastructure.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+      "published": "2026-12-19T14:56:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+    "summary": "Hong Kong's IPO boom is losing momentum with 600 deals pending approval, raising concerns about its global listing hub status. Market challenges amid AI uncertainty threaten the city's fundraising revival.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+    "published": "2026-12-20T01:00:00+00:00",
+    "event_id": "bbabd7c0f2f6",
+    "sources": [
+     {
+      "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "summary": "Hong Kong's IPO boom is losing momentum with 600 deals pending approval, raising concerns about its global listing hub status. Market challenges amid AI uncertainty threaten the city's fundraising revival.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "published": "2026-12-20T01:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+    "summary": "Japan's parliament concluded its session while the BOJ governor delivered remarks on monetary policy. Thailand also made a central bank rate decision during this period.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+    "published": null,
+    "event_id": "e8b9923d041c",
+    "sources": [
+     {
+      "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+      "summary": "Japan's parliament concluded its session while the BOJ governor delivered remarks on monetary policy. Thailand also made a central bank rate decision during this period.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Europe warned of threat to tax revenues from AI revolution",
+    "summary": "Governments face urgent pressure to plan tax revenue replacements as AI automation threatens job losses. Experts warn of significant fiscal impacts from widespread workplace automation.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+    "published": "2026-12-20T05:00:02+00:00",
+    "event_id": "64a72c364f5b",
+    "sources": [
+     {
+      "title": "Europe warned of threat to tax revenues from AI revolution",
+      "summary": "Governments face urgent pressure to plan tax revenue replacements as AI automation threatens job losses. Experts warn of significant fiscal impacts from widespread workplace automation.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+      "published": "2026-12-20T05:00:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+    "summary": "Major sovereign wealth funds including Norway's Norges Bank and Singapore's GIC review UK property investments ahead of new tax policies. The tax changes may impact future real estate projects.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+    "published": "2026-12-20T05:00:02+00:00",
+    "event_id": "32884a503a02",
+    "sources": [
+     {
+      "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+      "summary": "Major sovereign wealth funds including Norway's Norges Bank and Singapore's GIC review UK property investments ahead of new tax policies. The tax changes may impact future real estate projects.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+      "published": "2026-12-20T05:00:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+    "summary": "El mercado inmobiliario en octubre experimenta una desaceleración, señalando cambios en el ritmo económico. Propietarios y compradores deben revisar sus estrategias en este nuevo contexto.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+    "published": "2026-12-20T04:40:00+00:00",
+    "event_id": "732387dba07f",
+    "sources": [
+     {
+      "title": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+      "summary": "El mercado inmobiliario en octubre experimenta una desaceleración, señalando cambios en el ritmo económico. Propietarios y compradores deben revisar sus estrategias en este nuevo contexto.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+      "published": "2026-12-20T04:40:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Canarias busca electricidad a 3.000 metros bajo tierra: Tenerife ya ha encontrado fluidos a 150 grados",
+    "summary": "Canarias explora energía geotérmica a 3.000 metros de profundidad, encontrando fluidos a 150 grados en Tenerife. Este recurso complementa el potencial solar y eólico de las islas.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+    "published": "2026-12-20T07:01:10+00:00",
+    "event_id": "2e2de58abd03",
+    "sources": [
+     {
+      "title": "Canarias busca electricidad a 3.000 metros bajo tierra: Tenerife ya ha encontrado fluidos a 150 grados",
+      "summary": "Canarias explora energía geotérmica a 3.000 metros de profundidad, encontrando fluidos a 150 grados en Tenerife. Este recurso complementa el potencial solar y eólico de las islas.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+      "published": "2026-12-20T07:01:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+    "summary": "The Federal Reserve's preferred inflation gauge likely moderated last month but probably not enough to change policy direction. Policymakers remain focused on their current course toward higher rates.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+    "published": "2026-12-19T21:00:00+00:00",
+    "event_id": "381413e65143",
+    "sources": [
+     {
+      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+      "summary": "The Federal Reserve's preferred inflation gauge likely moderated last month but probably not enough to change policy direction. Policymakers remain focused on their current course toward higher rates.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+      "published": "2026-12-19T21:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+    "summary": "Chile ordered Anglo American's Los Bronces copper mine to shut for 10 days following multiple spills into Santiago's drinking water sources. The closure follows environmental violations.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+    "published": "2026-12-19T14:01:45+00:00",
+    "event_id": "daf0b81d259f",
+    "sources": [
+     {
+      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+      "summary": "Chile ordered Anglo American's Los Bronces copper mine to shut for 10 days following multiple spills into Santiago's drinking water sources. The closure follows environmental violations.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+      "published": "2026-12-19T14:01:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+    "summary": "Crypto stocks hit multi-year lows in early December amid hacks, AI concerns, and political uncertainty. Bitcoin surrendered all post-election 2024 gains as investor sentiment deteriorated.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+    "published": "2026-12-19T15:00:00+00:00",
+    "event_id": "b2539541754a",
+    "sources": [
+     {
+      "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+      "summary": "Crypto stocks hit multi-year lows in early December amid hacks, AI concerns, and political uncertainty. Bitcoin surrendered all post-election 2024 gains as investor sentiment deteriorated.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+      "published": "2026-12-19T15:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+    "summary": "Hedge funds are increasing their role in purchasing high-grade corporate bonds as AI debt reaches unprecedented levels. Wall Street increasingly relies on fast-money buyers to absorb new issuance.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+    "published": "2026-12-19T20:00:00+00:00",
+    "event_id": "281f52873136",
+    "sources": [
+     {
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+      "summary": "Hedge funds are increasing their role in purchasing high-grade corporate bonds as AI debt reaches unprecedented levels. Wall Street increasingly relies on fast-money buyers to absorb new issuance.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "published": "2026-12-19T20:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
+    "summary": "日本批准大幅增加防卫支出，声称面临强烈危机感，列中国为最大战略挑战。北京指责东京威胁地区和平。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T08:30:36+00:00",
+    "event_id": "c2c6f8356861",
+    "sources": [
+     {
+      "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
+      "summary": "日本批准大幅增加防卫支出，声称面临强烈危机感，列中国为最大战略挑战。北京指责东京威胁地区和平。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T08:30:36+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pakistan and India summon diplomats over border incident",
+    "summary": "Pakistan and India summoned diplomats following a border incident where Pakistan claims Indian forces fired on unarmed civilians. Islamabad rejected Delhi's allegations of cross-border infiltration.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+    "published": "2026-12-20T10:38:22+00:00",
+    "event_id": "9dd2c0794afa",
+    "sources": [
+     {
+      "title": "Pakistan and India summon diplomats over border incident",
+      "summary": "Pakistan and India summoned diplomats following a border incident where Pakistan claims Indian forces fired on unarmed civilians. Islamabad rejected Delhi's allegations of cross-border infiltration.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+      "published": "2026-12-20T10:38:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
+    "summary": "特朗普表示预计2027年与金正恩会晤，并警告缩小美韩贸易逆差。他声称美军可能撤出韩国。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-19T10:19:00+00:00",
+    "event_id": "71eb2b88ea15",
+    "sources": [
+     {
+      "title": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
+      "summary": "特朗普表示预计2027年与金正恩会晤，并警告缩小美韩贸易逆差。他声称美军可能撤出韩国。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-19T10:19:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   },
+   {
+    "title": "美國擴大出口管制清單 台灣實體罕見入列",
+    "summary": "美国商务部宣布在出口管制清单新增47个企业和个人，多个台湾实体罕见入列。措施旨在加强出口控制。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T08:14:52+00:00",
+    "event_id": "8ba02f436810",
+    "sources": [
+     {
+      "title": "美國擴大出口管制清單 台灣實體罕見入列",
+      "summary": "美国商务部宣布在出口管制清单新增47个企业和个人，多个台湾实体罕见入列。措施旨在加强出口控制。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T08:14:52+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "美國擴大出口管制清單 台灣實體罕見入列",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   },
+   {
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "summary": "Thousands protested in Tel Aviv as Israeli tensions escalated, with former Prime Minister Netanyahu making calls that sparked violence. Military leadership stated the government will not surrender.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T09:24:29+00:00",
+    "event_id": "e50a62df7837",
+    "sources": [
+     {
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary": "Thousands protested in Tel Aviv as Israeli tensions escalated, with former Prime Minister Netanyahu making calls that sparked violence. Military leadership stated the government will not surrender.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T09:24:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
+    "summary": "俄罗斯称乌克兰对连接克里米亚与俄国的大桥发动无人机和导弹攻击，致鐵路交通两天内二度中断。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612200103.aspx",
+    "published": "2026-12-20T08:55:28+00:00",
+    "event_id": "2e0ade0eac63",
+    "sources": [
+     {
+      "title": "俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
+      "summary": "俄罗斯称乌克兰对连接克里米亚与俄国的大桥发动无人机和导弹攻击，致鐵路交通两天内二度中断。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612200103.aspx",
+      "published": "2026-12-20T08:55:28+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   },
+   {
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukraine identified a suspect in a Kyiv car bomb that killed a senior general and plans to charge him with terrorism. Officials have not released the suspect's name.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T15:59:59+00:00",
+    "event_id": "099878422194",
+    "sources": [
+     {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukraine identified a suspect in a Kyiv car bomb that killed a senior general and plans to charge him with terrorism. Officials have not released the suspect's name.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T15:59:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "summary": "Serbia launched an international investigation into a factory explosion that killed 16 people, keeping all causes open. US officials allegedly blame Russian espionage for the incident.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T02:00:53+00:00",
+    "event_id": "bf4e51de5e42",
+    "sources": [
+     {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia launched an international investigation into a factory explosion that killed 16 people, keeping all causes open. US officials allegedly blame Russian espionage for the incident.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T02:00:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Romania accuses Russia of attacking three cargo ships in Romanian territorial waters, a NATO country. The incident reflects growing European concerns over Russian aggression against Ukraine supporters.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T17:22:40+00:00",
+    "event_id": "19d5fb45d90c",
+    "sources": [
+     {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Romania accuses Russia of attacking three cargo ships in Romanian territorial waters, a NATO country. The incident reflects growing European concerns over Russian aggression against Ukraine supporters.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T17:22:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia",
+    "summary": "Francia registró más de 600 detenciones durante una jornada de protestas con 73.000 manifestantes. La policía desplegó un dispositivo masivo con casi igual número de agentes en las calles.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
+    "published": "2026-12-19T21:21:08+00:00",
+    "event_id": "b775e56702c6",
+    "sources": [
+     {
+      "title": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia",
+      "summary": "Francia registró más de 600 detenciones durante una jornada de protestas con 73.000 manifestantes. La policía desplegó un dispositivo masivo con casi igual número de agentes en las calles.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
+      "published": "2026-12-19T21:21:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+    "summary": "Cuba's President Miguel Diaz-Canel vowed 'hell on Earth' if attacked, responding to Trump's comments predicting dramatic developments. The statement reflects heightened tensions between the nations.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
+    "published": "2026-12-19T21:23:12+00:00",
+    "event_id": "64209937fa41",
+    "sources": [
+     {
+      "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+      "summary": "Cuba's President Miguel Diaz-Canel vowed 'hell on Earth' if attacked, responding to Trump's comments predicting dramatic developments. The statement reflects heightened tensions between the nations.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
+      "published": "2026-12-19T21:23:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
+    "summary": "The US Senate failed to advance an estimated $1 trillion defense policy bill, ending 65 years of consecutive congressional approval. The defeat marks a historic break in defense spending continuity.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+    "published": "2026-12-20T09:59:52+00:00",
+    "event_id": "86bc7b888101",
+    "sources": [
+     {
+      "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
+      "summary": "The US Senate failed to advance an estimated $1 trillion defense policy bill, ending 65 years of consecutive congressional approval. The defeat marks a historic break in defense spending continuity.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+      "published": "2026-12-20T09:59:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summary": "A top Democrat expressed outrage over a US plan to ship $6 billion in arms to Israel as part of a broader $7.8 billion weapons sale to four allied nations. The controversial package faces domestic opposition.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T19:12:38+00:00",
+    "event_id": "bf895e4f045a",
+    "sources": [
+     {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "A top Democrat expressed outrage over a US plan to ship $6 billion in arms to Israel as part of a broader $7.8 billion weapons sale to four allied nations. The controversial package faces domestic opposition.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:12:38+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   },
+   {
+    "title": "US says thousands of Somali refugees could be deported",
+    "summary": "The US State Department announced that thousands of Somali refugees could face deportation, citing persistent terrorist threats. The move reflects stricter immigration enforcement policies.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-19T07:27:23+00:00",
+    "event_id": "309b41b52f86",
+    "sources": [
+     {
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The US State Department announced that thousands of Somali refugees could face deportation, citing persistent terrorist threats. The move reflects stricter immigration enforcement policies.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T07:27:23+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-19",
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+    "summary": "Red.es, empresa pública gestora de dominios .es españoles, confirmó un acceso no autorizado a sus sistemas. El ciberataque afecta a la infraestructura digital del país.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+    "published": "2026-12-20T07:02:00+00:00",
+    "event_id": "7da12360cf9a",
+    "sources": [
+     {
+      "title": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+      "summary": "Red.es, empresa pública gestora de dominios .es españoles, confirmó un acceso no autorizado a sus sistemas. El ciberataque afecta a la infraestructura digital del país.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "published": "2026-12-20T07:02:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+    "summary": "Europa acelera desarrollo de inteligencia artificial con 19 fábricas de IA operativas. El continente planea construir megacentros de datos y unificar el software de estas instalaciones.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+    "published": "2026-12-20T10:31:12+00:00",
+    "event_id": "f9aef361cf80",
+    "sources": [
+     {
+      "title": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+      "summary": "Europa acelera desarrollo de inteligencia artificial con 19 fábricas de IA operativas. El continente planea construir megacentros de datos y unificar el software de estas instalaciones.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+      "published": "2026-12-20T10:31:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
+    "summary": "人工智能服务器走私疑云持续，华硕董事长施崇棠表示主动暂停东南亚部分出货。供应链出口管控措施引发关注。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
+    "published": "2026-12-20T09:48:41+00:00",
+    "event_id": "545a7c666adb",
+    "sources": [
+     {
+      "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
+      "summary": "人工智能服务器走私疑云持续，华硕董事长施崇棠表示主动暂停东南亚部分出货。供应链出口管控措施引发关注。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
+      "published": "2026-12-20T09:48:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "網銀出現異常登入，國泰世華啟動資安應變阻擋攻擊",
+    "summary": "国泰世华银行出现资安异常，多名用户收到非本人操作的身份验证简讯。银行启动资安应变措施阻挡攻击。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
+    "published": "2026-12-20T06:26:04+00:00",
+    "event_id": "421dd1534ebc",
+    "sources": [
+     {
+      "title": "網銀出現異常登入，國泰世華啟動資安應變阻擋攻擊",
+      "summary": "国泰世华银行出现资安异常，多名用户收到非本人操作的身份验证简讯。银行启动资安应变措施阻挡攻击。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
+      "published": "2026-12-20T06:26:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷",
+    "summary": "美国团队开发不到15克的AI生物贴片，可实时预警户外工作者高温肾损伤。技术应用于职业健康保护。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/",
+    "published": "2026-12-20T08:30:04+00:00",
+    "event_id": "fe79ebc8cf47",
+    "sources": [
+     {
+      "title": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷",
+      "summary": "美国团队开发不到15克的AI生物贴片，可实时预警户外工作者高温肾损伤。技术应用于职业健康保护。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/",
+      "published": "2026-12-20T08:30:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "summary": "New York Governor Kathy Hochul's veto appears favorable for a NYC surveillance pricing ban that the city separately passed on December 12. The action supports transportation privacy protections.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "published": "2026-12-19T21:26:42+00:00",
+    "event_id": "bf7e826993dd",
+    "sources": [
+     {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "New York Governor Kathy Hochul's veto appears favorable for a NYC surveillance pricing ban that the city separately passed on December 12. The action supports transportation privacy protections.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "published": "2026-12-19T21:26:42+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An FAA air traffic controller reported the 'hasty integration' of an AI tool called SMART system has left colleagues 'confused and frustrated.' The rollout raises concerns about operational safety.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "published": "2026-12-19T20:43:28+00:00",
+    "event_id": "ec58ed4a7e9c",
+    "sources": [
+     {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An FAA air traffic controller reported the 'hasty integration' of an AI tool called SMART system has left colleagues 'confused and frustrated.' The rollout raises concerns about operational safety.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump aims to cement lax methane rules for oil and gas",
+    "summary": "The Trump administration aims to establish lenient methane rules for oil and gas operations, ending a prolonged emissions dispute. The move prioritizes industry interests over environmental regulations.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+    "published": "2026-12-19T12:15:32+00:00",
+    "event_id": "99610d5858b0",
+    "sources": [
+     {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The Trump administration aims to establish lenient methane rules for oil and gas operations, ending a prolonged emissions dispute. The move prioritizes industry interests over environmental regulations.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "published": "2026-12-19T12:15:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+    "summary": "Multiple countries opened investigations after WIRED exposed widespread travel data breaches affecting border control systems. Affected individuals have not yet been notified of the security flaws.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "published": "2026-12-19T13:00:00+00:00",
+    "event_id": "45e0d3d1be6c",
+    "sources": [
+     {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary": "Multiple countries opened investigations after WIRED exposed widespread travel data breaches affecting border control systems. Affected individuals have not yet been notified of the security flaws.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "published": "2026-12-19T13:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+    "summary": "Anthropic宣布收紧Claude模型在AI研究上的使用限制，下一代Claude Opus将封鎖预训练研究。措施旨在防范AI研发失控。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
+    "published": "2026-12-20T07:39:39+00:00",
+    "event_id": "0ff74a7ac642",
+    "sources": [
+     {
+      "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+      "summary": "Anthropic宣布收紧Claude模型在AI研究上的使用限制，下一代Claude Opus将封鎖预训练研究。措施旨在防范AI研发失控。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
+      "published": "2026-12-20T07:39:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
