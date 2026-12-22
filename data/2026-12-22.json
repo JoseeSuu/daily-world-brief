@@ -1,0 +1,783 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T12:56:29.068874+00:00",
+ "mode": "full",
+ "cost_usd": 0.0452,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0183
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-21",
+  "articles": 34,
+  "uncompared_articles": 0,
+  "events": 31,
+  "cost_usd": 0.0159
+ },
+ "market": null,
+ "failed_sources": [
+  "FT中文网",
+  "The Guardian World"
+ ],
+ "cells": {
+  "tecnologia|america": [
+   {
+    "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+    "summary": "US Congress passes strict restrictions on AI chip exports to China, limiting advanced semiconductor technology access in ongoing trade tensions.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+    "published": "2026-12-22T10:46:15+00:00",
+    "event_id": "7ca3511b62d5",
+    "sources": [
+     {
+      "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+      "summary": "US Congress passes strict restrictions on AI chip exports to China, limiting advanced semiconductor technology access in ongoing trade tensions.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+      "published": "2026-12-22T10:46:15+00:00"
+     },
+     {
+      "title": "China summons its chipmakers over threat from new US controls",
+      "summary": "China summons chipmakers CXMT and YMTC to report on equipment stocks targeted by new US export control legislation.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+      "published": "2026-12-22T08:56:04+00:00"
+     },
+     {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "US Congress passes AI chip export restrictions following Nvidia security scandal, drawing criticism from China and European Commission.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T12:47:12+00:00"
+     },
+     {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress sends three chip export control bills to Trump's desk following Nvidia security breach that united lawmakers on trade restrictions.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published": "2026-12-21T23:05:26+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US Congress passes strong curbs on AI chip exports to China",
+    "previous_date": "2026-12-21",
+    "previous_event_id": "7ca3511b62d5"
+   },
+   {
+    "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
+    "summary": "疑似与中国利益一致的ARTEX攻击行动锁定美国半导体和媒体机构，滥用高权限账户渗透企业。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181575",
+    "published": "2026-12-22T05:12:39+00:00",
+    "event_id": "f6c4e3f48c59",
+    "sources": [
+     {
+      "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
+      "summary": "疑似与中国利益一致的ARTEX攻击行动锁定美国半导体和媒体机构，滥用高权限账户渗透企业。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181575",
+      "published": "2026-12-22T05:12:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "summary": "Anthropic releases updated Sonnet and Opus models with enhanced 3D capabilities while maintaining current pricing structure.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "published": "2026-12-21T19:30:00+00:00",
+    "event_id": "03f0f5320e88",
+    "sources": [
+     {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Anthropic releases updated Sonnet and Opus models with enhanced 3D capabilities while maintaining current pricing structure.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "published": "2026-12-21T19:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule",
+    "summary": "Federal Reserve maintains additional capital requirement for largest banks at 2026 levels through December 31, 2027, until its final rule is implemented.",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "published": "2026-12-21T21:00:00+00:00",
+    "event_id": "d531088ef6ed",
+    "sources": [
+     {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule",
+      "summary": "Federal Reserve maintains additional capital requirement for largest banks at 2026 levels through December 31, 2027, until its final rule is implemented.",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published": "2026-12-21T21:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears",
+    "summary": "Caterpillar shares head toward weakest year since 2018 as machinery company faces uncertainty from AI market disruption affecting equipment demand.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
+    "published": "2026-12-22T12:00:00+00:00",
+    "event_id": "00dc7571fd48",
+    "sources": [
+     {
+      "title": "Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears",
+      "summary": "Caterpillar shares head toward weakest year since 2018 as machinery company faces uncertainty from AI market disruption affecting equipment demand.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
+      "published": "2026-12-22T12:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+    "summary": "Bank of Japan inflation gauge hits highest level since 2023, supporting case for further rate increases after recent central bank action.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
+    "published": "2026-12-22T05:46:58+00:00",
+    "event_id": "f1fd5955f466",
+    "sources": [
+     {
+      "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+      "summary": "Bank of Japan inflation gauge hits highest level since 2023, supporting case for further rate increases after recent central bank action.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
+      "published": "2026-12-22T05:46:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "How Iran is keeping trade flowing despite US blockade",
+    "summary": "Russia's trade with Iran surges through Caspian hubs as traditional Gulf routes face blockade from US sanctions.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/how-iran-is-keeping-trade-flowing-despite-us-blockade",
+    "published": "2026-12-22T12:00:01+00:00",
+    "event_id": "acd7d9b81130",
+    "sources": [
+     {
+      "title": "How Iran is keeping trade flowing despite US blockade",
+      "summary": "Russia's trade with Iran surges through Caspian hubs as traditional Gulf routes face blockade from US sanctions.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/how-iran-is-keeping-trade-flowing-despite-us-blockade",
+      "published": "2026-12-22T12:00:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產",
+    "summary": "日本政府积极推动南鳥岛稀土开发，计划于2031年度实现商业化生产。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/22/japan-targets-commercial-rare-earth-production-by-fiscal-2031/",
+    "published": "2026-12-22T10:30:28+00:00",
+    "event_id": "77f68351ce5c",
+    "sources": [
+     {
+      "title": "日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產",
+      "summary": "日本政府积极推动南鳥岛稀土开发，计划于2031年度实现商业化生产。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/22/japan-targets-commercial-rare-earth-production-by-fiscal-2031/",
+      "published": "2026-12-22T10:30:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "EU and UK approve plan to delay EV tariffs",
+    "summary": "EU and UK approve plan delaying EV tariffs by opening loopholes in post-Brexit trade deal to avoid 10% vehicle levies.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+    "published": "2026-12-21T15:29:39+00:00",
+    "event_id": "3021d26989e3",
+    "sources": [
+     {
+      "title": "EU and UK approve plan to delay EV tariffs",
+      "summary": "EU and UK approve plan delaying EV tariffs by opening loopholes in post-Brexit trade deal to avoid 10% vehicle levies.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+      "published": "2026-12-21T15:29:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Euro set for biggest yearly drop in more than a decade",
+    "summary": "Euro faces biggest yearly decline in over a decade as France's bond sell-off and high energy prices reverse previous year's currency gains.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+    "published": "2026-12-22T05:00:14+00:00",
+    "event_id": "229bb195e95c",
+    "sources": [
+     {
+      "title": "Euro set for biggest yearly drop in more than a decade",
+      "summary": "Euro faces biggest yearly decline in over a decade as France's bond sell-off and high energy prices reverse previous year's currency gains.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+      "published": "2026-12-22T05:00:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ECB likely to raise rates again at start of the de Cos era",
+    "summary": "ECB likely to raise rates again at start of de Cos era, signaling continued monetary tightening in eurozone.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+    "published": "2026-12-22T05:30:03+00:00",
+    "event_id": "c9f95599914e",
+    "sources": [
+     {
+      "title": "ECB likely to raise rates again at start of the de Cos era",
+      "summary": "ECB likely to raise rates again at start of de Cos era, signaling continued monetary tightening in eurozone.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+      "published": "2026-12-22T05:30:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
+    "summary": "UK saving ratio drops to lowest in nearly three years as households reduce savings amid Middle East conflict cost pressures.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
+    "published": "2026-12-22T07:10:19+00:00",
+    "event_id": "d9005aeb1ace",
+    "sources": [
+     {
+      "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
+      "summary": "UK saving ratio drops to lowest in nearly three years as households reduce savings amid Middle East conflict cost pressures.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
+      "published": "2026-12-22T07:10:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "summary": "ECB updates macroprudential policy strategy for banking sector focusing on building releasable capital buffers.",
+    "lang": "en",
+    "source": "BCE (notas de prensa)",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "published": "2026-12-21T11:00:00+00:00",
+    "event_id": "462ec4034e1b",
+    "sources": [
+     {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "summary": "ECB updates macroprudential policy strategy for banking sector focusing on building releasable capital buffers.",
+      "lang": "en",
+      "source": "BCE (notas de prensa)",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "published": "2026-12-21T11:00:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-21",
+    "previous_event_id": "462ec4034e1b"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new PM Eisenkot meets Trump in Florida, with Iran policy central to establishing relationship tone between governments.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T12:11:00+00:00",
+    "event_id": "0b7ef7424e66",
+    "sources": [
+     {
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new PM Eisenkot meets Trump in Florida, with Iran policy central to establishing relationship tone between governments.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T12:11:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China decries US disruption of its Latin America ties after visas revoked",
+    "summary": "China protests US visa restrictions on nine individuals across Latin America alleged to have ties to Chinese influence campaigns.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+    "published": "2026-12-22T11:45:55+00:00",
+    "event_id": "eb378e83297e",
+    "sources": [
+     {
+      "title": "China decries US disruption of its Latin America ties after visas revoked",
+      "summary": "China protests US visa restrictions on nine individuals across Latin America alleged to have ties to Chinese influence campaigns.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+      "published": "2026-12-22T11:45:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "summary": "US passes bill banning prediction market bets on death and war following scrutiny of controversial wagering on tragic events.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T02:55:57+00:00",
+    "event_id": "e24bfe292296",
+    "sources": [
+     {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "US passes bill banning prediction market bets on death and war following scrutiny of controversial wagering on tragic events.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T02:55:57+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "summary": "Congress reauthorizes Section 702 of FISA enabling warrantless surveillance after lengthy battle, with lawmakers pledging future reforms.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "published": "2026-12-21T22:37:01+00:00",
+    "event_id": "b0ea751079b3",
+    "sources": [
+     {
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "Congress reauthorizes Section 702 of FISA enabling warrantless surveillance after lengthy battle, with lawmakers pledging future reforms.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "published": "2026-12-21T22:37:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+    "summary": "Democrats seek to expose terms of Trump's deals acquiring stakes in 40+ tech firms, raising transparency concerns over presidential financial interests.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+    "published": "2026-12-21T19:08:04+00:00",
+    "event_id": "3387293c62be",
+    "sources": [
+     {
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "summary": "Democrats seek to expose terms of Trump's deals acquiring stakes in 40+ tech firms, raising transparency concerns over presidential financial interests.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "published": "2026-12-21T19:08:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+    "summary": "Three people survive latest US military strike on boats in Eastern Pacific; Trump administration reports similar operations have killed at least 260.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+    "published": "2026-12-21T09:51:22+00:00",
+    "event_id": "2e370a2f9e4f",
+    "sources": [
+     {
+      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+      "summary": "Three people survive latest US military strike on boats in Eastern Pacific; Trump administration reports similar operations have killed at least 260.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+      "published": "2026-12-21T09:51:22+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-21",
+    "previous_event_id": "2e370a2f9e4f"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "India bans foreigners from joining anti-government protests",
+    "summary": "India bans foreigners from joining anti-government protests following Bollywood actor's expulsion after participating in demonstration.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T07:46:08+00:00",
+    "event_id": "0c399b49a98a",
+    "sources": [
+     {
+      "title": "India bans foreigners from joining anti-government protests",
+      "summary": "India bans foreigners from joining anti-government protests following Bollywood actor's expulsion after participating in demonstration.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T07:46:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "伊朗控美無人機攻擊釀4死 德黑蘭附近傳化武計畫科學家喪命",
+    "summary": "伊朗指控美国无人机攻击造成4人丧生；德黑兰附近爆炸导致伊朗化武计划科学家身亡。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612220278.aspx",
+    "published": "2026-12-22T11:43:37+00:00",
+    "event_id": "67415fe55649",
+    "sources": [
+     {
+      "title": "伊朗控美無人機攻擊釀4死 德黑蘭附近傳化武計畫科學家喪命",
+      "summary": "伊朗指控美国无人机攻击造成4人丧生；德黑兰附近爆炸导致伊朗化武计划科学家身亡。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612220278.aspx",
+      "published": "2026-12-22T11:43:37+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Corea del Norte adopta “medidas adicionales” para reforzar su capacidad nuclear",
+    "summary": "Líder norcoreano Kim Jong-un anuncia medidas adicionales para reforzar capacidad nuclear sin mencionar específicamente a Estados Unidos ni Japón, pese a tensiones recientes.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-22/corea-del-norte-adopta-medidas-adicionales-para-reforzar-su-capacidad-nuclear.html",
+    "published": "2026-12-22T11:39:23+00:00",
+    "event_id": "65482ca45267",
+    "sources": [
+     {
+      "title": "Corea del Norte adopta “medidas adicionales” para reforzar su capacidad nuclear",
+      "summary": "Líder norcoreano Kim Jong-un anuncia medidas adicionales para reforzar capacidad nuclear sin mencionar específicamente a Estados Unidos ni Japón, pese a tensiones recientes.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-22/corea-del-norte-adopta-medidas-adicionales-para-reforzar-su-capacidad-nuclear.html",
+      "published": "2026-12-22T11:39:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+    "summary": "霍尔木兹海峡船舶襲擊密度创新高，12月中旬13艘船只遭袭，主要为运油轮。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T08:47:17+00:00",
+    "event_id": "1bf2d142948e",
+    "sources": [
+     {
+      "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+      "summary": "霍尔木兹海峡船舶襲擊密度创新高，12月中旬13艘船只遭袭，主要为运油轮。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T08:47:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "塞尔维亚爆炸致死人数上升至16人 美情报机构怀疑俄罗斯为幕后策划",
+    "summary": "塞尔维亚炸药工厂爆炸导致16人死亡、1700多人受伤；美情报部门怀疑俄罗斯为幕后策划者。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/塞尔维亚爆炸致死人数上升至16人-美情报机构怀疑俄罗斯为幕后策划/a-80270664?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-21T13:00:00+00:00",
+    "event_id": "bf4e51de5e42",
+    "sources": [
+     {
+      "title": "塞尔维亚爆炸致死人数上升至16人 美情报机构怀疑俄罗斯为幕后策划",
+      "summary": "塞尔维亚炸药工厂爆炸导致16人死亡、1700多人受伤；美情报部门怀疑俄罗斯为幕后策划者。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/塞尔维亚爆炸致死人数上升至16人-美情报机构怀疑俄罗斯为幕后策划/a-80270664?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-21T13:00:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "塞尔维亚炸药工厂爆炸导致16人死亡、1700多人受伤；美情报部门怀疑俄罗斯为幕后策划者。",
+    "previous_date": "2026-12-21",
+    "previous_event_id": "bf4e51de5e42"
+   },
+   {
+    "title": "乌克兰再袭克里米亚大桥 俄称部分列车恢复运营",
+    "summary": "克里米亚大桥再次遭袭；俄方随后宣布部分铁路运输恢复运营。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/乌克兰再袭克里米亚大桥-俄称部分列车恢复运营/a-80271350?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-21T14:35:00+00:00",
+    "event_id": "2e0ade0eac63",
+    "sources": [
+     {
+      "title": "乌克兰再袭克里米亚大桥 俄称部分列车恢复运营",
+      "summary": "克里米亚大桥再次遭袭；俄方随后宣布部分铁路运输恢复运营。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/乌克兰再袭克里米亚大桥-俄称部分列车恢复运营/a-80271350?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-21T14:35:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "克里米亚大桥再次遭袭；俄方随后宣布部分铁路运输恢复运营。",
+    "previous_date": "2026-12-21",
+    "previous_event_id": "2e0ade0eac63"
+   },
+   {
+    "title": "Merz se opone a crear un grupo que analice la ilegalización de AfD",
+    "summary": "Canciller alemán Merz rechaza crear grupo para analizar ilegalización de AfD, dejando responsabilidad en manos de los Estados federados.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-22/merz-se-opone-a-crear-un-grupo-que-analice-la-ilegalizacion-de-afd.html",
+    "published": "2026-12-22T12:23:31+00:00",
+    "event_id": "5d91642ba147",
+    "sources": [
+     {
+      "title": "Merz se opone a crear un grupo que analice la ilegalización de AfD",
+      "summary": "Canciller alemán Merz rechaza crear grupo para analizar ilegalización de AfD, dejando responsabilidad en manos de los Estados federados.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-22/merz-se-opone-a-crear-un-grupo-que-analice-la-ilegalizacion-de-afd.html",
+      "published": "2026-12-22T12:23:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
+    "summary": "Servicios de seguridad polacos detienen cuatro ciudadanos acusados de planear incendio en almacén de suministros para Ucrania bajo órdenes del GRU ruso.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html",
+    "published": "2026-12-21T10:12:55+00:00",
+    "event_id": "d5cf2ee61cc2",
+    "sources": [
+     {
+      "title": "Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
+      "summary": "Servicios de seguridad polacos detienen cuatro ciudadanos acusados de planear incendio en almacén de suministros para Ucrania bajo órdenes del GRU ruso.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html",
+      "published": "2026-12-21T10:12:55+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-21",
+    "previous_event_id": "d5cf2ee61cc2"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+    "summary": "英特尔在中国获得超200万颗AI芯片采购承诺，潜在规模达220亿美元。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+    "published": "2026-12-22T10:20:44+00:00",
+    "event_id": "250508587d1f",
+    "sources": [
+     {
+      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+      "summary": "英特尔在中国获得超200万颗AI芯片采购承诺，潜在规模达220亿美元。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+      "published": "2026-12-22T10:20:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "印度國營銀行Bank of India揭露兩起行動銀行App未經授權存取嘗試，肯亞分行核心銀行系統也預防性暫停運作",
+    "summary": "印度国营银行接连遭遇资安事件，肯尼亚分行核心系统预防性暂停运作。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181574",
+    "published": "2026-12-22T05:12:03+00:00",
+    "event_id": "cbb87315de0d",
+    "sources": [
+     {
+      "title": "印度國營銀行Bank of India揭露兩起行動銀行App未經授權存取嘗試，肯亞分行核心銀行系統也預防性暫停運作",
+      "summary": "印度国营银行接连遭遇资安事件，肯尼亚分行核心系统预防性暂停运作。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181574",
+      "published": "2026-12-22T05:12:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "兩家波蘭能源業者遭網攻，Orlen一度中斷油庫出貨，Tauron傳客戶個資疑外洩",
+    "summary": "波兰能源公司Orlen和Tauron遭网络攻击，导致出货中断和客户信息外泄风险。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181579",
+    "published": "2026-12-22T05:12:41+00:00",
+    "event_id": "c0261ac9cf25",
+    "sources": [
+     {
+      "title": "兩家波蘭能源業者遭網攻，Orlen一度中斷油庫出貨，Tauron傳客戶個資疑外洩",
+      "summary": "波兰能源公司Orlen和Tauron遭网络攻击，导致出货中断和客户信息外泄风险。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181579",
+      "published": "2026-12-22T05:12:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "歐盟研議資料中心最低效能標準，Google、AWS及微軟各自提出PUE、WUE監管建議",
+    "summary": "欧盟研议数据中心最低效能标准，Google、AWS和微软各自提交能效监管建议。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181568",
+    "published": "2026-12-22T03:12:31+00:00",
+    "event_id": "867c1627622a",
+    "sources": [
+     {
+      "title": "歐盟研議資料中心最低效能標準，Google、AWS及微軟各自提出PUE、WUE監管建議",
+      "summary": "欧盟研议数据中心最低效能标准，Google、AWS和微软各自提交能效监管建议。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181568",
+      "published": "2026-12-22T03:12:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
