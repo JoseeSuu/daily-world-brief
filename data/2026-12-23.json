@@ -1,0 +1,851 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:37:25.661113+00:00",
+ "mode": "full",
+ "cost_usd": 0.0502,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0181
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-22",
+  "articles": 37,
+  "uncompared_articles": 0,
+  "events": 34,
+  "cost_usd": 0.0185
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|europa": [
+   {
+    "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+    "summary": "La economía española creció 0,7% en verano, una décima por encima de lo previsto. El crecimiento interanual se mantiene en 2,7%, impulsado por el consumo de hogares y exportaciones.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+    "published": "2026-12-23T09:30:18+00:00",
+    "event_id": "cd3fc273f565",
+    "sources": [
+     {
+      "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+      "summary": "La economía española creció 0,7% en verano, una décima por encima de lo previsto. El crecimiento interanual se mantiene en 2,7%, impulsado por el consumo de hogares y exportaciones.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+      "published": "2026-12-23T09:30:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bank of England to raise rates in February and then pause in a central scenario",
+    "summary": "The Bank of England is expected to raise rates in February before pausing in a central scenario. The forecast reflects ongoing monetary policy adjustments to address inflationary pressures.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+    "published": "2026-12-23T05:30:02+00:00",
+    "event_id": "2d2afb415e31",
+    "sources": [
+     {
+      "title": "Bank of England to raise rates in February and then pause in a central scenario",
+      "summary": "The Bank of England is expected to raise rates in February before pausing in a central scenario. The forecast reflects ongoing monetary policy adjustments to address inflationary pressures.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+      "published": "2026-12-23T05:30:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
+    "summary": "ECB Governing Council member Simkus says monetary tightening will likely continue beyond recent rate increases. Further rate hikes may be necessary to manage inflation across the eurozone.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says",
+    "published": "2026-12-23T08:56:20+00:00",
+    "event_id": "c9f95599914e",
+    "sources": [
+     {
+      "title": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
+      "summary": "ECB Governing Council member Simkus says monetary tightening will likely continue beyond recent rate increases. Further rate hikes may be necessary to manage inflation across the eurozone.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says",
+      "published": "2026-12-23T08:56:20+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-22",
+    "previous_event_id": "c9f95599914e"
+   },
+   {
+    "title": "Euro set for biggest yearly drop in more than a decade",
+    "summary": "The euro is set for its biggest yearly decline in over a decade. France's bond market sell-off and high energy prices have reversed most of last year's currency gains.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+    "published": "2026-12-22T16:20:50+00:00",
+    "event_id": "229bb195e95c",
+    "sources": [
+     {
+      "title": "Euro set for biggest yearly drop in more than a decade",
+      "summary": "The euro is set for its biggest yearly decline in over a decade. France's bond market sell-off and high energy prices have reversed most of last year's currency gains.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+      "published": "2026-12-22T16:20:50+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-22",
+    "previous_event_id": "229bb195e95c"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "El plan de Burnham para abolir la Cámara de los Lores agrieta al laborismo",
+    "summary": "El plan de Burnham para abolir la Cámara de los Lores genera críticas dentro del laborismo. Parlamentarios advierten sobre la falta de detalle y el riesgo de debilitar los contrapesos al Ejecutivo.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-23/el-plan-de-burnham-para-abolir-la-camara-de-los-lores-agrieta-al-laborismo.html",
+    "published": "2026-12-23T04:30:01+00:00",
+    "event_id": "aeb6f2bae954",
+    "sources": [
+     {
+      "title": "El plan de Burnham para abolir la Cámara de los Lores agrieta al laborismo",
+      "summary": "El plan de Burnham para abolir la Cámara de los Lores genera críticas dentro del laborismo. Parlamentarios advierten sobre la falta de detalle y el riesgo de debilitar los contrapesos al Ejecutivo.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-23/el-plan-de-burnham-para-abolir-la-camara-de-los-lores-agrieta-al-laborismo.html",
+      "published": "2026-12-23T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "summary": "Russian strikes killed at least 10 in Ukraine on the eve of a Christmas ceasefire. Attacks on Kyiv cut power to thousands and caused civilian casualties including a family.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T12:13:13+00:00",
+    "event_id": "af5ddbcad48b",
+    "sources": [
+     {
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Russian strikes killed at least 10 in Ukraine on the eve of a Christmas ceasefire. Attacks on Kyiv cut power to thousands and caused civilian casualties including a family.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T12:13:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+    "summary": "Serbia's student movement agreed on Dejan Šoškić as prime minister candidate two months after ousting Vučić. Šoškić brings financial experience from his role as former central bank governor.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T08:03:46+00:00",
+    "event_id": "383269683430",
+    "sources": [
+     {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "Serbia's student movement agreed on Dejan Šoškić as prime minister candidate two months after ousting Vučić. Šoškić brings financial experience from his role as former central bank governor.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:03:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "默茨拒绝就取缔“德国选择党”（AfD）成立联合工作组",
+    "summary": "德国总理默茨拒绝成立审查取缔极右翼政党德国选择党的工作组。默茨强调联邦政府不会与该党进行政治合作。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/默茨拒绝就取缔-德国选择党-（afd）成立联合工作组/a-80279870?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-22T15:06:00+00:00",
+    "event_id": "5d91642ba147",
+    "sources": [
+     {
+      "title": "默茨拒绝就取缔“德国选择党”（AfD）成立联合工作组",
+      "summary": "德国总理默茨拒绝成立审查取缔极右翼政党德国选择党的工作组。默茨强调联邦政府不会与该党进行政治合作。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/默茨拒绝就取缔-德国选择党-（afd）成立联合工作组/a-80279870?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-22T15:06:00+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-22",
+    "previous_event_id": "5d91642ba147"
+   },
+   {
+    "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+    "summary": "Spain announced a boycott of the 2027 Eurovision contest over Israel's participation. The country's caretaker government has protested Israel's involvement in the song competition.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/world/spain-boycotts-2027-eurovision-contest-over-israels-presence-6734111",
+    "published": "2026-12-23T11:56:22+00:00",
+    "event_id": "5363c391083b",
+    "sources": [
+     {
+      "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+      "summary": "Spain announced a boycott of the 2027 Eurovision contest over Israel's participation. The country's caretaker government has protested Israel's involvement in the song competition.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/world/spain-boycotts-2027-eurovision-contest-over-israels-presence-6734111",
+      "published": "2026-12-23T11:56:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "China fines Japanese rare-earth companies over export violations",
+    "summary": "China imposed record fines on Japanese rare-earth companies for export violations. The enforcement signals Beijing's crackdown on minerals critical for semiconductors and weapons production.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations",
+    "published": null,
+    "event_id": "7f7dfbd5ae0d",
+    "sources": [
+     {
+      "title": "China fines Japanese rare-earth companies over export violations",
+      "summary": "China imposed record fines on Japanese rare-earth companies for export violations. The enforcement signals Beijing's crackdown on minerals critical for semiconductors and weapons production.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations",
+      "published": null
+     },
+     {
+      "title": "China imposes record fines on Japan firms over mineral exports",
+      "summary": "China imposed record fines on Japanese firms over mineral export violations. The enforcement reflects Beijing's tightening control over minerals vital for semiconductors and weapons.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/",
+      "published": "2026-12-23T08:20:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "South Korean government says central bank to leave Seoul",
+    "summary": "South Korea's government announced the central bank will relocate from Seoul. The move is part of broader administrative changes within the country's financial institutions.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul",
+    "published": null,
+    "event_id": "93f62a5c36df",
+    "sources": [
+     {
+      "title": "South Korean government says central bank to leave Seoul",
+      "summary": "South Korea's government announced the central bank will relocate from Seoul. The move is part of broader administrative changes within the country's financial institutions.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
+    "summary": "Japan's debt-servicing costs will hit a record ¥34.7 trillion next fiscal year. The rising burden highlights growing fiscal pressures for the world's most indebted advanced economy.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion",
+    "published": "2026-12-23T07:33:15+00:00",
+    "event_id": "f1fd5955f466",
+    "sources": [
+     {
+      "title": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
+      "summary": "Japan's debt-servicing costs will hit a record ¥34.7 trillion next fiscal year. The rising burden highlights growing fiscal pressures for the world's most indebted advanced economy.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion",
+      "published": "2026-12-23T07:33:15+00:00"
+     },
+     {
+      "title": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
+      "summary": "Japan's fiscal 2027 budget will reach a record $938 billion, a 25% increase. The surge reflects rising defense spending and debt-servicing costs facing the economy.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn",
+      "published": null
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Japan's Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
+    "previous_date": "2026-12-22",
+    "previous_event_id": "f1fd5955f466"
+   },
+   {
+    "title": "European Gas Drops as US Rules Out Immediate Strike on Iran",
+    "summary": "European natural gas prices fell after Trump said there is no immediate plan to attack Iran. The decline reflects easing geopolitical tensions despite recent Middle East tanker strikes.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+    "published": "2026-12-23T07:51:04+00:00",
+    "event_id": "c1e43e1acd9b",
+    "sources": [
+     {
+      "title": "European Gas Drops as US Rules Out Immediate Strike on Iran",
+      "summary": "European natural gas prices fell after Trump said there is no immediate plan to attack Iran. The decline reflects easing geopolitical tensions despite recent Middle East tanker strikes.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+      "published": "2026-12-23T07:51:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
+    "summary": "台美关税谈判取得进展，台湾翻转危机。国发会表示传统产业正借力AI和非红供应链实现升级。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
+    "published": "2026-12-23T10:10:52+00:00",
+    "event_id": "6e32e0f09ab1",
+    "sources": [
+     {
+      "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
+      "summary": "台美关税谈判取得进展，台湾翻转危机。国发会表示传统产业正借力AI和非红供应链实现升级。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
+      "published": "2026-12-23T10:10:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Brazil Inflation Breaches 5% Despite Hefty Borrowing Costs",
+    "summary": "Brazil's inflation jumped above 5% in early December despite high interest rates and economic cooling. Rising food prices drove the unexpected acceleration in consumer costs.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
+    "published": "2026-12-23T12:11:22+00:00",
+    "event_id": "1ed1242c9df5",
+    "sources": [
+     {
+      "title": "Brazil Inflation Breaches 5% Despite Hefty Borrowing Costs",
+      "summary": "Brazil's inflation jumped above 5% in early December despite high interest rates and economic cooling. Rising food prices drove the unexpected acceleration in consumer costs.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
+      "published": "2026-12-23T12:11:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Mexico’s Inflation Soars More Than Expected in Test for Banxico",
+    "summary": "Mexico's annual inflation soared more than expected in early December. The acceleration signals potential challenges for policymakers committed to holding interest rates steady.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico",
+    "published": "2026-12-23T12:17:17+00:00",
+    "event_id": "5ad6c2959e0d",
+    "sources": [
+     {
+      "title": "Mexico’s Inflation Soars More Than Expected in Test for Banxico",
+      "summary": "Mexico's annual inflation soared more than expected in early December. The acceleration signals potential challenges for policymakers committed to holding interest rates steady.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico",
+      "published": "2026-12-23T12:17:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Fed to deliver more tightening in first half of 2027",
+    "summary": "The Federal Reserve is expected to deliver additional tightening in the first half of 2027. The forecast reflects ongoing monetary policy adjustments to manage inflation.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+    "published": "2026-12-22T16:30:01+00:00",
+    "event_id": "af788b3ce7ca",
+    "sources": [
+     {
+      "title": "Fed to deliver more tightening in first half of 2027",
+      "summary": "The Federal Reserve is expected to deliver additional tightening in the first half of 2027. The forecast reflects ongoing monetary policy adjustments to manage inflation.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+      "published": "2026-12-22T16:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "加拿大為何呼籲民眾在家中準備現金？",
+    "summary": "加拿大发布网络攻击应变指引，呼吁民众在家中准备现金以应对AI驱动的网络攻击。指引引发公众关于防灾准备的广泛讨论。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T05:20:28+00:00",
+    "event_id": "91ff82cbf3e3",
+    "sources": [
+     {
+      "title": "加拿大為何呼籲民眾在家中準備現金？",
+      "summary": "加拿大发布网络攻击应变指引，呼吁民众在家中准备现金以应对AI驱动的网络攻击。指引引发公众关于防灾准备的广泛讨论。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T05:20:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "Google DeepMind introduced built-in security oversight for AI agents. The assessment details early measures to monitor AI system safety and security in real time.",
+    "lang": "en",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "published": "2026-12-22T14:02:46+00:00",
+    "event_id": "f3e7113f70ed",
+    "sources": [
+     {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind introduced built-in security oversight for AI agents. The assessment details early measures to monitor AI system safety and security in real time.",
+      "lang": "en",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "2026-12-22T14:02:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+    "summary": "An 8-year-old Linux kernel flaw allows attackers to gain root access to systems. The privilege escalation vulnerability dates back to December 2018 and poses serious security risks.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+    "published": "2026-12-22T20:30:45+00:00",
+    "event_id": "4bb9fe875a5a",
+    "sources": [
+     {
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "summary": "An 8-year-old Linux kernel flaw allows attackers to gain root access to systems. The privilege escalation vulnerability dates back to December 2018 and poses serious security risks.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "published": "2026-12-22T20:30:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "SpaceX recovered Starship and its booster together for the first time",
+    "summary": "SpaceX recovered both the Starship booster and spacecraft together for the first time. The achievement occurred during the 16th flight test of the Starship rocket.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+    "published": "2026-12-22T20:30:12+00:00",
+    "event_id": "972dd767b109",
+    "sources": [
+     {
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX recovered both the Starship booster and spacecraft together for the first time. The achievement occurred during the 16th flight test of the Starship rocket.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "published": "2026-12-22T20:30:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "summary": "NASA scheduled emergency spacewalks to address a thermal cooling issue at the space station. The agency has historically responded quickly to maintain critical cooling systems.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "published": "2026-12-22T23:14:44+00:00",
+    "event_id": "0cc9e39c8a75",
+    "sources": [
+     {
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "NASA scheduled emergency spacewalks to address a thermal cooling issue at the space station. The agency has historically responded quickly to maintain critical cooling systems.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "published": "2026-12-22T23:14:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+    "summary": "The FTC sued Roblox for allegedly deceiving parents about child safety features. The lawsuit claims the platform misled parents about preventing adult-child connections.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+    "published": "2026-12-22T16:36:21+00:00",
+    "event_id": "ca4d8b62436b",
+    "sources": [
+     {
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "summary": "The FTC sued Roblox for allegedly deceiving parents about child safety features. The lawsuit claims the platform misled parents about preventing adult-child connections.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "published": "2026-12-22T16:36:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+    "summary": "US prosecutors unsealed an indictment against two allegedly key ShinyHunters hackers. The accused face decades in prison if convicted of data theft charges.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+    "published": "2026-12-22T19:55:05+00:00",
+    "event_id": "fa75b63c9368",
+    "sources": [
+     {
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "summary": "US prosecutors unsealed an indictment against two allegedly key ShinyHunters hackers. The accused face decades in prison if convicted of data theft charges.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "published": "2026-12-22T19:55:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+    "summary": "The US Congress passed strong restrictions on AI chip exports to China. The legislation tightens curbs on advanced semiconductor technology transfer to Beijing.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+    "published": "2026-12-22T10:46:15+00:00",
+    "event_id": "7ca3511b62d5",
+    "sources": [
+     {
+      "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+      "summary": "The US Congress passed strong restrictions on AI chip exports to China. The legislation tightens curbs on advanced semiconductor technology transfer to Beijing.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+      "published": "2026-12-22T10:46:15+00:00"
+     },
+     {
+      "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "summary": "美国国会通过新一轮芯片出口管制法案，进一步限制中国获得先进AI芯片。中国表示将采取堅決措施反制，可能加剧中美科技竞争。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T03:34:21+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-22",
+    "previous_event_id": "7ca3511b62d5"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+    "summary": "The UK renewed calls for Jimmy Lai's release following reports he is hospitalized. His family has repeatedly warned about his deteriorating health during imprisonment in Hong Kong.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T08:04:26+00:00",
+    "event_id": "a73fc226345f",
+    "sources": [
+     {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "summary": "The UK renewed calls for Jimmy Lai's release following reports he is hospitalized. His family has repeatedly warned about his deteriorating health during imprisonment in Hong Kong.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:04:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summary": "Trump told new Israeli Prime Minister Eisenkot there is no immediate plan for military action against Iran. The Israeli leader described Trump as the \"best friend of Israel.\"",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T10:59:03+00:00",
+    "event_id": "0b7ef7424e66",
+    "sources": [
+     {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "Trump told new Israeli Prime Minister Eisenkot there is no immediate plan for military action against Iran. The Israeli leader described Trump as the \"best friend of Israel.\"",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T10:59:03+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "previous_date": "2026-12-22",
+    "previous_event_id": "0b7ef7424e66"
+   },
+   {
+    "title": "巴基斯坦稱打擊阿富汗東部2處塔利班據點 造成19死",
+    "summary": "巴基斯坦对阿富汗东部两处塔利班据点进行夜间空袭，至少造成19人死亡。此举是巴基斯坦对巴基斯坦塔利班组织的持续军事行动。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612230304.aspx",
+    "published": "2026-12-23T10:46:25+00:00",
+    "event_id": "4b323f6f416f",
+    "sources": [
+     {
+      "title": "巴基斯坦稱打擊阿富汗東部2處塔利班據點 造成19死",
+      "summary": "巴基斯坦对阿富汗东部两处塔利班据点进行夜间空袭，至少造成19人死亡。此举是巴基斯坦对巴基斯坦塔利班组织的持续军事行动。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612230304.aspx",
+      "published": "2026-12-23T10:46:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Brazilian police raid home and office of Flavio Bolsonaro in money-laundering probe",
+    "summary": "Brazilian federal police raided the home and office of Flavio Bolsonaro in a money-laundering investigation. The operation targets alleged schemes to conceal funds of potentially illicit origin.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/23/brazilian-police-raid-home-and-office-of-flavio-bolsonaro-in-money-laundering-probe_6810787_4.html",
+    "published": "2026-12-23T00:53:53+00:00",
+    "event_id": "617639ed9bb6",
+    "sources": [
+     {
+      "title": "Brazilian police raid home and office of Flavio Bolsonaro in money-laundering probe",
+      "summary": "Brazilian federal police raided the home and office of Flavio Bolsonaro in a money-laundering investigation. The operation targets alleged schemes to conceal funds of potentially illicit origin.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/23/brazilian-police-raid-home-and-office-of-flavio-bolsonaro-in-money-laundering-probe_6810787_4.html",
+      "published": "2026-12-23T00:53:53+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
+    "summary": "OpenAI将在台湾时间24日凌晨停用ChatGPT付费方案中的GPT-5.6 Sol版本。既有对话数据的去向仍待明确公布。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+    "published": "2026-12-23T10:00:43+00:00",
+    "event_id": "8e3110f83c71",
+    "sources": [
+     {
+      "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
+      "summary": "OpenAI将在台湾时间24日凌晨停用ChatGPT付费方案中的GPT-5.6 Sol版本。既有对话数据的去向仍待明确公布。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+      "published": "2026-12-23T10:00:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "深紫外光結合深度學習，台團隊新技術突破先進封裝檢測瓶頸",
+    "summary": "台湾团队开发新技术结合深紫外光和深度学习，突破先进封装检测瓶颈。矽穿孔检测技术有助提升晶片可靠性和制程良率。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/23/duv-light-ai-chip-tsv/",
+    "published": "2026-12-23T08:31:09+00:00",
+    "event_id": "22ec1c09043f",
+    "sources": [
+     {
+      "title": "深紫外光結合深度學習，台團隊新技術突破先進封裝檢測瓶頸",
+      "summary": "台湾团队开发新技术结合深紫外光和深度学习，突破先进封装检测瓶颈。矽穿孔检测技术有助提升晶片可靠性和制程良率。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/23/duv-light-ai-chip-tsv/",
+      "published": "2026-12-23T08:31:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "葡萄牙國營銀行CGD遭網路攻擊，預防性暫停網銀及App服務已逾兩天，分行臨櫃業務也受波及",
+    "summary": "葡萄牙国营银行CGD遭网络攻击，网银和应用服务中断超过两天。该行采取预防性措施暂停在线服务，分行临柜业务也受波及。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181626",
+    "published": "2026-12-23T05:12:03+00:00",
+    "event_id": "ec7095eb7d17",
+    "sources": [
+     {
+      "title": "葡萄牙國營銀行CGD遭網路攻擊，預防性暫停網銀及App服務已逾兩天，分行臨櫃業務也受波及",
+      "summary": "葡萄牙国营银行CGD遭网络攻击，网银和应用服务中断超过两天。该行采取预防性措施暂停在线服务，分行临柜业务也受波及。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181626",
+      "published": "2026-12-23T05:12:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
+    "summary": "英国税务机关因等候数据中心搬迁未及时修补WebLogic漏洞，导致850万条联系记录被窃。攻击者利用CVE-2017-10271漏洞成功入侵系统。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181620",
+    "published": "2026-12-23T03:12:08+00:00",
+    "event_id": "b4e9c41e11fd",
+    "sources": [
+     {
+      "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
+      "summary": "英国税务机关因等候数据中心搬迁未及时修补WebLogic漏洞，导致850万条联系记录被窃。攻击者利用CVE-2017-10271漏洞成功入侵系统。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181620",
+      "published": "2026-12-23T03:12:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+    "summary": "Uber and WeRide expanded their self-driving partnership to London. WeRide is expected to deploy its GXR autonomous vehicles in the city within weeks.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+    "published": "2026-12-22T17:21:13+00:00",
+    "event_id": "9085bec2ae90",
+    "sources": [
+     {
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "summary": "Uber and WeRide expanded their self-driving partnership to London. WeRide is expected to deploy its GXR autonomous vehicles in the city within weeks.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "published": "2026-12-22T17:21:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
