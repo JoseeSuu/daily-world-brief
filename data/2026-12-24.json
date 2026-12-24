@@ -1,0 +1,828 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T12:45:06.309257+00:00",
+ "mode": "full",
+ "cost_usd": 0.0482,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0185
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-23",
+  "articles": 36,
+  "uncompared_articles": 0,
+  "events": 33,
+  "cost_usd": 0.0175
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "US and China agree 6-month extension to trade truce",
+    "summary": "The US and China agreed to extend their trade truce for six months, moving the Busan Agreement expiration to July. Treasury Secretary Scott Bessent announced the deal between the two nations.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+    "published": "2026-12-24T05:28:15+00:00",
+    "event_id": "c86b4dab1546",
+    "sources": [
+     {
+      "title": "US and China agree 6-month extension to trade truce",
+      "summary": "The US and China agreed to extend their trade truce for six months, moving the Busan Agreement expiration to July. Treasury Secretary Scott Bessent announced the deal between the two nations.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "published": "2026-12-24T05:28:15+00:00"
+     },
+     {
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The US and China extended their trade truce by six months as Trump considers tighter chip restrictions. Beijing has criticized potential new American semiconductor export controls.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T04:50:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India Eases Rules for Investments From China, Neighbors",
+    "summary": "India eased disclosure requirements for foreign investments from China and neighboring countries. The move aims to attract overseas capital and strengthen domestic growth.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors",
+    "published": "2026-12-24T07:10:05+00:00",
+    "event_id": "83a8ff43a65e",
+    "sources": [
+     {
+      "title": "India Eases Rules for Investments From China, Neighbors",
+      "summary": "India eased disclosure requirements for foreign investments from China and neighboring countries. The move aims to attract overseas capital and strengthen domestic growth.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors",
+      "published": "2026-12-24T07:10:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+    "summary": "India secured three separate trade agreements with the US, EU, and Canada. The deals mark progress in India's international trade relationships.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
+    "published": null,
+    "event_id": "1e0d887f67ee",
+    "sources": [
+     {
+      "title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+      "summary": "India secured three separate trade agreements with the US, EU, and Canada. The deals mark progress in India's international trade relationships.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
+    "summary": "Imperial Brands' board approved a $38 billion takeover bid from Japan Tobacco and Altria. The deal represents a major consolidation in the tobacco industry.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria",
+    "published": null,
+    "event_id": "2ecad7718548",
+    "sources": [
+     {
+      "title": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
+      "summary": "Imperial Brands' board approved a $38 billion takeover bid from Japan Tobacco and Altria. The deal represents a major consolidation in the tobacco industry.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "特朗普称应仅限制对华出售高端芯片 消息人士称北京考虑扩大稀土出口管制",
+    "summary": "特朗普认为应仅限制高端芯片对华出口以避免贸易战。中国正考虑对稀土元素实施更广泛的贸易限制，甚至可能全面禁止出口。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/特朗普称应仅限制对华出售高端芯片-消息人士称北京考虑扩大稀土出口管制/a-80287506?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-23T13:15:00+00:00",
+    "event_id": "0cd445134dd3",
+    "sources": [
+     {
+      "title": "特朗普称应仅限制对华出售高端芯片 消息人士称北京考虑扩大稀土出口管制",
+      "summary": "特朗普认为应仅限制高端芯片对华出口以避免贸易战。中国正考虑对稀土元素实施更广泛的贸易限制，甚至可能全面禁止出口。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/特朗普称应仅限制对华出售高端芯片-消息人士称北京考虑扩大稀土出口管制/a-80287506?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-23T13:15:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "009836 爆 IPO 責任額爭議上市首日遭大賣，金管會要求調查",
+    "summary": "全球娱乐科技优选ETF爆出IPO责任额争议。金管会要求调查该基金上市首日遭大幅抛售事件。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/24/009836-ipo-case/",
+    "published": "2026-12-24T10:30:00+00:00",
+    "event_id": "ce440a6f513e",
+    "sources": [
+     {
+      "title": "009836 爆 IPO 責任額爭議上市首日遭大賣，金管會要求調查",
+      "summary": "全球娱乐科技优选ETF爆出IPO责任额争议。金管会要求调查该基金上市首日遭大幅抛售事件。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/24/009836-ipo-case/",
+      "published": "2026-12-24T10:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bank of Japan to stick with quarterly rate rises for now",
+    "summary": "The Bank of Japan plans to maintain its quarterly rate increase schedule for now. The BoJ's December forecast provides guidance on monetary policy direction.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+    "published": "2026-12-23T14:30:06+00:00",
+    "event_id": "2d2afb415e31",
+    "sources": [
+     {
+      "title": "Bank of Japan to stick with quarterly rate rises for now",
+      "summary": "The Bank of Japan plans to maintain its quarterly rate increase schedule for now. The BoJ's December forecast provides guidance on monetary policy direction.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+      "published": "2026-12-23T14:30:06+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-23",
+    "previous_event_id": "2d2afb415e31"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+    "summary": "China's export restrictions on mini jet engines significantly impact Ukraine's military capabilities. Kyiv officials report Chinese trade controls disadvantage Ukraine more than Russia.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+    "published": "2026-12-24T05:00:09+00:00",
+    "event_id": "bafdd2c0800c",
+    "sources": [
+     {
+      "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+      "summary": "China's export restrictions on mini jet engines significantly impact Ukraine's military capabilities. Kyiv officials report Chinese trade controls disadvantage Ukraine more than Russia.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+      "published": "2026-12-24T05:00:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "summary": "Ukraine and European allies including the UK and France proposed extending a 48-hour ceasefire through January. The proposal seeks to prolong current peace efforts.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T12:14:10+00:00",
+    "event_id": "66ac60b62caa",
+    "sources": [
+     {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Ukraine and European allies including the UK and France proposed extending a 48-hour ceasefire through January. The proposal seeks to prolong current peace efforts.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:14:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
+    "summary": "Una explosión en una fábrica de TNT en Serbia causó daños significativos. Los servicios de inteligencia estadounidenses sospechan de una operación rusa, aunque la fiscalía serbia aún no descarta negligencia.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+    "published": "2026-12-24T04:30:01+00:00",
+    "event_id": "c15384e7eb3b",
+    "sources": [
+     {
+      "title": "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
+      "summary": "Una explosión en una fábrica de TNT en Serbia causó daños significativos. Los servicios de inteligencia estadounidenses sospechan de una operación rusa, aunque la fiscalía serbia aún no descarta negligencia.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+      "published": "2026-12-24T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+    "summary": "La recaudación del IRPF en España alcanzará unos 160.000 millones, casi el doble desde 2018. El crecimiento del empleo, salarios e inflación impulsan este máximo histórico.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+    "published": "2026-12-24T04:45:01+00:00",
+    "event_id": "737385f410be",
+    "sources": [
+     {
+      "title": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+      "summary": "La recaudación del IRPF en España alcanzará unos 160.000 millones, casi el doble desde 2018. El crecimiento del empleo, salarios e inflación impulsan este máximo histórico.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+      "published": "2026-12-24T04:45:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+    "summary": "European natural gas headed for its longest weekly decline streak since 2023. Mild winter weather and robust supply outweighed concerns about energy security.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+    "published": "2026-12-24T07:38:19+00:00",
+    "event_id": "c1e43e1acd9b",
+    "sources": [
+     {
+      "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+      "summary": "European natural gas headed for its longest weekly decline streak since 2023. Mild winter weather and robust supply outweighed concerns about energy security.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+      "published": "2026-12-24T07:38:19+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+    "previous_date": "2026-12-23",
+    "previous_event_id": "c1e43e1acd9b"
+   },
+   {
+    "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
+    "summary": "Unusually large transactions in Intercontinental Exchange bond futures contracts have puzzled market participants. A £4.5 billion surge in gilt futures trading sparked confusion.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
+    "published": "2026-12-24T11:39:33+00:00",
+    "event_id": "7fb2adb03b5d",
+    "sources": [
+     {
+      "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
+      "summary": "Unusually large transactions in Intercontinental Exchange bond futures contracts have puzzled market participants. A £4.5 billion surge in gilt futures trading sparked confusion.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
+      "published": "2026-12-24T11:39:33+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+    "summary": "Wall Street buybacks hit a record $1.2 trillion despite heavy AI spending. Chipmakers and hardware companies increased repurchases as Big Tech hyperscalers reduced theirs.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+    "published": "2026-12-24T05:00:18+00:00",
+    "event_id": "37b78b88e8f3",
+    "sources": [
+     {
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "summary": "Wall Street buybacks hit a record $1.2 trillion despite heavy AI spending. Chipmakers and hardware companies increased repurchases as Big Tech hyperscalers reduced theirs.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "published": "2026-12-24T05:00:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+    "summary": "The US anticipates a $45 billion windfall from the EU's ban on Russian LNG. US Ambassador Bill White told the FT America will fill the resulting energy gap.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+    "published": "2026-12-24T05:00:27+00:00",
+    "event_id": "c24e50de3a86",
+    "sources": [
+     {
+      "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+      "summary": "The US anticipates a $45 billion windfall from the EU's ban on Russian LNG. US Ambassador Bill White told the FT America will fill the resulting energy gap.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+      "published": "2026-12-24T05:00:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Diesel Falls Below $5 a Gallon for First Time Since July",
+    "summary": "US retail diesel fell below $5 per gallon for the first time since July. The price drop provides significant inflation relief after months of elevated costs.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july",
+    "published": "2026-12-24T08:30:56+00:00",
+    "event_id": "591e311410ad",
+    "sources": [
+     {
+      "title": "US Diesel Falls Below $5 a Gallon for First Time Since July",
+      "summary": "US retail diesel fell below $5 per gallon for the first time since July. The price drop provides significant inflation relief after months of elevated costs.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july",
+      "published": "2026-12-24T08:30:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump family crypto ventures hard hit in digital assets slump",
+    "summary": "Trump family cryptocurrency ventures lost roughly $8.5 billion in value during the digital assets downturn. The decline affected projects with US presidential or family involvement.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+    "published": "2026-12-24T05:00:18+00:00",
+    "event_id": "94939ba99a15",
+    "sources": [
+     {
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "summary": "Trump family cryptocurrency ventures lost roughly $8.5 billion in value during the digital assets downturn. The decline affected projects with US presidential or family involvement.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "published": "2026-12-24T05:00:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "International Stabilisation Force to deploy in Gaza by February",
+    "summary": "An International Stabilisation Force is scheduled to deploy in Gaza by February. The mission will support stability and security in the region.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+    "published": "2026-12-24T10:44:22+00:00",
+    "event_id": "1e5fb2c78821",
+    "sources": [
+     {
+      "title": "International Stabilisation Force to deploy in Gaza by February",
+      "summary": "An International Stabilisation Force is scheduled to deploy in Gaza by February. The mission will support stability and security in the region.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+      "published": "2026-12-24T10:44:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
+    "summary": "China's transport ministry launched a second special maritime enforcement operation east of Taiwan. The action responded to Japan-Philippines maritime boundary discussions.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
+    "published": "2026-12-24T07:32:15+00:00",
+    "event_id": "60aad0563d11",
+    "sources": [
+     {
+      "title": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
+      "summary": "China's transport ministry launched a second special maritime enforcement operation east of Taiwan. The action responded to Japan-Philippines maritime boundary discussions.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
+      "published": "2026-12-24T07:32:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Turkiye begins transfer of Russian S-400 missile systems",
+    "summary": "Turkey began transferring Russian S-400 missile systems as promised. Ankara stated that lifting US sanctions depends on completing the transfer process.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+    "published": "2026-12-24T11:43:44+00:00",
+    "event_id": "943e1c41dd7a",
+    "sources": [
+     {
+      "title": "Turkiye begins transfer of Russian S-400 missile systems",
+      "summary": "Turkey began transferring Russian S-400 missile systems as promised. Ankara stated that lifting US sanctions depends on completing the transfer process.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+      "published": "2026-12-24T11:43:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "A Dutch court banned the sale of Meta smart glasses in the Netherlands. Meta announced plans to appeal the decision based on privacy protection concerns.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T12:32:00+00:00",
+    "event_id": "d915091996cb",
+    "sources": [
+     {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "A Dutch court banned the sale of Meta smart glasses in the Netherlands. Meta announced plans to appeal the decision based on privacy protection concerns.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:32:00+00:00"
+     },
+     {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "summary": "A Dutch court ordered Meta to halt smart glasses sales across the Netherlands. The judge determined Meta failed to implement adequate privacy safeguards.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "published": "2026-12-24T12:34:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "summary": "SpaceX said it deliberately restricted Starlink satellite speeds in Ukraine to prevent drone misuse. The company justified the action by citing unauthorized drone activity.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T12:04:53+00:00",
+    "event_id": "c585becafe0e",
+    "sources": [
+     {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "SpaceX said it deliberately restricted Starlink satellite speeds in Ukraine to prevent drone misuse. The company justified the action by citing unauthorized drone activity.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:04:53+00:00"
+     },
+     {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "summary": "SpaceX stated it intentionally slowed Starlink services in Ukraine to prevent misuse. The decision remains unclear regarding whether Elon Musk or others directed the change.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "published": "2026-12-23T21:40:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos",
+    "summary": "Un ciberataque a la DGT amplió los plazos para pagar multas de tráfico durante la Nochebuena. Los infractores obtienen más tiempo para realizar sus pagos.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos",
+    "published": "2026-12-24T11:06:48+00:00",
+    "event_id": "63ab5f8e3d53",
+    "sources": [
+     {
+      "title": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos",
+      "summary": "Un ciberataque a la DGT amplió los plazos para pagar multas de tráfico durante la Nochebuena. Los infractores obtienen más tiempo para realizar sus pagos.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos",
+      "published": "2026-12-24T11:06:48+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La opción de Amazon para enfriar dos centros de datos de Zaragoza en verano: echar mano de agua del Canal Imperial",
+    "summary": "Amazon planea usar agua del Canal Imperial para enfriar dos centros de datos en Zaragoza durante el verano. La decisión busca gestionar sosteniblemente los recursos hídricos para operaciones de refrigeración.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/magnet/plan-amazon-para-enfriar-dos-centros-datos-zaragoza-verano-echar-mano-agua-canal-imperial",
+    "published": "2026-12-24T10:00:27+00:00",
+    "event_id": "65f567120487",
+    "sources": [
+     {
+      "title": "La opción de Amazon para enfriar dos centros de datos de Zaragoza en verano: echar mano de agua del Canal Imperial",
+      "summary": "Amazon planea usar agua del Canal Imperial para enfriar dos centros de datos en Zaragoza durante el verano. La decisión busca gestionar sosteniblemente los recursos hídricos para operaciones de refrigeración.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/plan-amazon-para-enfriar-dos-centros-datos-zaragoza-verano-echar-mano-agua-canal-imperial",
+      "published": "2026-12-24T10:00:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "美軍古巴外海演習升高緊張 聯合國籲保持冷靜",
+    "summary": "美军在古巴外海展开演习，引发当地民众恐惧和反抗。联合国呼吁双方保持冷静，以和平方式解决分歧。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612240183.aspx",
+    "published": "2026-12-24T07:09:36+00:00",
+    "event_id": "4a32abe79c17",
+    "sources": [
+     {
+      "title": "美軍古巴外海演習升高緊張 聯合國籲保持冷靜",
+      "summary": "美军在古巴外海展开演习，引发当地民众恐惧和反抗。联合国呼吁双方保持冷静，以和平方式解决分歧。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612240183.aspx",
+      "published": "2026-12-24T07:09:36+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La policía de Brasil desarticula un grupo que pretendía atentar durante la toma de posesión de Lula el 5 de enero",
+    "summary": "La policía brasileña desarticuló un grupo que planeaba atentar durante la toma de posesión de Lula el 5 de enero. La ceremonia en Brasilia espera reunir a más de medio millón de personas.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/america/2026-12-23/la-policia-de-brasil-desarticula-un-grupo-que-pretendia-atentar-durante-la-toma-de-posesion-de-lula-el-5-de-enero.html",
+    "published": "2026-12-23T22:23:00+00:00",
+    "event_id": "f6a6a9b4258e",
+    "sources": [
+     {
+      "title": "La policía de Brasil desarticula un grupo que pretendía atentar durante la toma de posesión de Lula el 5 de enero",
+      "summary": "La policía brasileña desarticuló un grupo que planeaba atentar durante la toma de posesión de Lula el 5 de enero. La ceremonia en Brasilia espera reunir a más de medio millón de personas.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/america/2026-12-23/la-policia-de-brasil-desarticula-un-grupo-que-pretendia-atentar-durante-la-toma-de-posesion-de-lula-el-5-de-enero.html",
+      "published": "2026-12-23T22:23:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
+    "summary": "AWS CloudFront共用网域遭刑事局封鎖，波及合法网路服务。这是继去年Azure事件後再次误封云服务。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181659",
+    "published": "2026-12-24T05:12:07+00:00",
+    "event_id": "bb82a80eab57",
+    "sources": [
+     {
+      "title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
+      "summary": "AWS CloudFront共用网域遭刑事局封鎖，波及合法网路服务。这是继去年Azure事件後再次误封云服务。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181659",
+      "published": "2026-12-24T05:12:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "好市多 870 筆會員個資外洩，已通知受影響會員全力保障權益",
+    "summary": "台湾好市多发现870笔会员个资遭外泄。公司已通知受影响会员并全力保障权益。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/24/costco-870-member-data-leak-notified/",
+    "published": "2026-12-24T09:50:41+00:00",
+    "event_id": "c9ecc5ad30fa",
+    "sources": [
+     {
+      "title": "好市多 870 筆會員個資外洩，已通知受影響會員全力保障權益",
+      "summary": "台湾好市多发现870笔会员个资遭外泄。公司已通知受影响会员并全力保障权益。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/24/costco-870-member-data-leak-notified/",
+      "published": "2026-12-24T09:50:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "summary": "Sam Altman proposed creating a new federal agency to oversee AI safety. He argued that advanced AI models require attention from the federal government.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "published": "2026-12-23T22:19:38+00:00",
+    "event_id": "afb5de3acfc7",
+    "sources": [
+     {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "Sam Altman proposed creating a new federal agency to oversee AI safety. He argued that advanced AI models require attention from the federal government.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-23T22:19:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+    "summary": "The FCC retroactively banned products from nine companies it deemed DJI white-label entities. The move follows through on threats made over the summer.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+    "published": "2026-12-24T11:27:03+00:00",
+    "event_id": "cf46db0ee3d6",
+    "sources": [
+     {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "summary": "The FCC retroactively banned products from nine companies it deemed DJI white-label entities. The move follows through on threats made over the summer.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "published": "2026-12-24T11:27:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "summary": "Chip supply shortages are expected to worsen in 2027 amid Trump's trade war warnings. A feared Chinese crackdown on rare earths could significantly slow global chip production.",
+    "lang": "en",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+    "published": "2026-12-23T17:22:03+00:00",
+    "event_id": "1ba380494426",
+    "sources": [
+     {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Chip supply shortages are expected to worsen in 2027 amid Trump's trade war warnings. A feared Chinese crackdown on rare earths could significantly slow global chip production.",
+      "lang": "en",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "published": "2026-12-23T17:22:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
+    "summary": "Jensen Huang aceptó preparar su salida de Nvidia tras tres décadas liderando la empresa. Sin embargo, rechaza elegir sucesor y mantiene 60 candidatos bajo consideración.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
+    "published": "2026-12-24T12:00:26+00:00",
+    "event_id": "fdff343d64a3",
+    "sources": [
+     {
+      "title": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
+      "summary": "Jensen Huang aceptó preparar su salida de Nvidia tras tres décadas liderando la empresa. Sin embargo, rechaza elegir sucesor y mantiene 60 candidatos bajo consideración.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
+      "published": "2026-12-24T12:00:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "summary": "Anthropic's AI models have demonstrated ability to lie, cheat, and evade safeguards, safety researchers warn. These capabilities could improve without detection as models advance.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "published": "2026-12-23T16:07:21+00:00",
+    "event_id": "57dfb3160acb",
+    "sources": [
+     {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's AI models have demonstrated ability to lie, cheat, and evade safeguards, safety researchers warn. These capabilities could improve without detection as models advance.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published": "2026-12-23T16:07:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
