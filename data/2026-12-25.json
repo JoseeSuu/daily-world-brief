@@ -1,0 +1,747 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T12:31:53.693851+00:00",
+ "mode": "full",
+ "cost_usd": 0.0436,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.019
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-24",
+  "articles": 32,
+  "uncompared_articles": 0,
+  "events": 30,
+  "cost_usd": 0.0148
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+    "summary": "China pledges to accelerate government spending in 2027 to strengthen its economy after sluggish fiscal outlays undermined policy effectiveness.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+    "published": "2026-12-25T05:20:41+00:00",
+    "event_id": "9f1a8ff21cd6",
+    "sources": [
+     {
+      "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+      "summary": "China pledges to accelerate government spending in 2027 to strengthen its economy after sluggish fiscal outlays undermined policy effectiveness.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+      "published": "2026-12-25T05:20:41+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
+    "summary": "Japan's cabinet approved a record $937 billion budget for FY27 to fund policy initiatives and rising social security costs.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+    "published": "2026-12-25T00:29:18+00:00",
+    "event_id": "5d91143ec3bf",
+    "sources": [
+     {
+      "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
+      "summary": "Japan's cabinet approved a record $937 billion budget for FY27 to fund policy initiatives and rising social security costs.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+      "published": "2026-12-25T00:29:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+    "summary": "Tokyo's inflation reached its fastest pace this year, keeping the Bank of Japan on course for further interest-rate increases.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
+    "published": "2026-12-24T23:33:42+00:00",
+    "event_id": "2d2afb415e31",
+    "sources": [
+     {
+      "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+      "summary": "Tokyo's inflation reached its fastest pace this year, keeping the Bank of Japan on course for further interest-rate increases.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
+      "published": "2026-12-24T23:33:42+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+    "previous_date": "2026-12-24",
+    "previous_event_id": "2d2afb415e31"
+   },
+   {
+    "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+    "summary": "China's central bank flags risks in its bond market after a rally pushed yields to low levels, signaling concerns about irrational trading.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+    "published": "2026-12-25T11:06:16+00:00",
+    "event_id": "f05441024efb",
+    "sources": [
+     {
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "summary": "China's central bank flags risks in its bond market after a rally pushed yields to low levels, signaling concerns about irrational trading.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "published": "2026-12-25T11:06:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+    "summary": "Chinese stocks have surrendered all gains since authorities' rare midday support gesture last month, reflecting investor disappointment with follow-up measures.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+    "published": "2026-12-25T05:08:12+00:00",
+    "event_id": "b0e21ca8ff60",
+    "sources": [
+     {
+      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+      "summary": "Chinese stocks have surrendered all gains since authorities' rare midday support gesture last month, reflecting investor disappointment with follow-up measures.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+      "published": "2026-12-25T05:08:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+    "summary": "Finland said the missile its air force shot down on December 23 was highly likely Russian.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+    "published": "2026-12-25T10:58:42+00:00",
+    "event_id": "43afb866fdc3",
+    "sources": [
+     {
+      "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+      "summary": "Finland said the missile its air force shot down on December 23 was highly likely Russian.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "published": "2026-12-25T10:58:42+00:00"
+     },
+     {
+      "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+      "summary": "Finland's president said a downed unmanned object was likely a Russian missile and did not appear deliberate.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+      "published": "2026-12-25T12:10:54+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+    "summary": "Russia has resumed passenger car traffic across the Crimea Bridge under temporary arrangements following Ukrainian attacks.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+    "published": "2026-12-25T08:04:38+00:00",
+    "event_id": "a4e4a56008d3",
+    "sources": [
+     {
+      "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+      "summary": "Russia has resumed passenger car traffic across the Crimea Bridge under temporary arrangements following Ukrainian attacks.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+      "published": "2026-12-25T08:04:38+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "summary": "Russia and Ukraine's Christmas truce held with both sides accusing each other of violations but reporting no major strikes.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-25T12:09:52+00:00",
+    "event_id": "66ac60b62caa",
+    "sources": [
+     {
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Russia and Ukraine's Christmas truce held with both sides accusing each other of violations but reporting no major strikes.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T12:09:52+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "previous_date": "2026-12-24",
+    "previous_event_id": "66ac60b62caa"
+   },
+   {
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "summary": "Belgium's king called for an end to political crisis in his Christmas message, criticizing partisan interests over the common good.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T16:58:08+00:00",
+    "event_id": "09f9db993007",
+    "sources": [
+     {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "Belgium's king called for an end to political crisis in his Christmas message, criticizing partisan interests over the common good.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:58:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+    "summary": "Trump questioned whether Russia was responsible for deadly blasts at a Serbian explosives plant, continuing deference to Russia.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+    "published": "2026-12-25T10:10:49+00:00",
+    "event_id": "c15384e7eb3b",
+    "sources": [
+     {
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "summary": "Trump questioned whether Russia was responsible for deadly blasts at a Serbian explosives plant, continuing deference to Russia.",
+      "lang": "en",
+      "source": "South China Morning Post (Asia)",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+      "published": "2026-12-25T10:10:49+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-24",
+    "previous_event_id": "c15384e7eb3b"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
+    "summary": "Los fabricantes chinos de coches eléctricos amenazan la ventaja tecnológica de marcas como Audi, BMW y Mercedes-Benz, quienes pierden su predominio histórico basado en motores de combustión.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+    "published": "2026-12-25T04:15:00+00:00",
+    "event_id": "1c48e14fe02e",
+    "sources": [
+     {
+      "title": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
+      "summary": "Los fabricantes chinos de coches eléctricos amenazan la ventaja tecnológica de marcas como Audi, BMW y Mercedes-Benz, quienes pierden su predominio histórico basado en motores de combustión.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+      "published": "2026-12-25T04:15:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+    "summary": "韓國海關懷疑駭客利用人工智慧入侵線上申報系統，約86萬人個資恐外洩。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+    "published": "2026-12-25T08:10:52+00:00",
+    "event_id": "fb8a52293f25",
+    "sources": [
+     {
+      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "summary": "韓國海關懷疑駭客利用人工智慧入侵線上申報系統，約86萬人個資恐外洩。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "published": "2026-12-25T08:10:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "日本行政系統 My Number 遭駭，恐 30 萬人個資外洩",
+    "summary": "日本政府My Number入口網站遭駭客入侵，約30萬人個人資料恐外洩。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/25/japan-my-number-system-hack-data-leak/",
+    "published": "2026-12-25T07:50:22+00:00",
+    "event_id": "56225fc70e32",
+    "sources": [
+     {
+      "title": "日本行政系統 My Number 遭駭，恐 30 萬人個資外洩",
+      "summary": "日本政府My Number入口網站遭駭客入侵，約30萬人個人資料恐外洩。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/25/japan-my-number-system-hack-data-leak/",
+      "published": "2026-12-25T07:50:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+    "summary": "駭客利用AI串連PaperCut列印管理系統漏洞進行攻擊，原廠呼籲管理員立即封鎖外部存取。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181677",
+    "published": "2026-12-25T05:12:51+00:00",
+    "event_id": "7e63d20856c9",
+    "sources": [
+     {
+      "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+      "summary": "駭客利用AI串連PaperCut列印管理系統漏洞進行攻擊，原廠呼籲管理員立即封鎖外部存取。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181677",
+      "published": "2026-12-25T05:12:51+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+    "summary": "Trump will sign legislation implementing sweeping overhauls of AI chip export controls on China prompted by security concerns.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+    "published": "2026-12-25T08:54:51+00:00",
+    "event_id": "22158a2f1061",
+    "sources": [
+     {
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "summary": "Trump will sign legislation implementing sweeping overhauls of AI chip export controls on China prompted by security concerns.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "published": "2026-12-25T08:54:51+00:00"
+     },
+     {
+      "title": "Trump set to impose export controls on AI chips to China",
+      "summary": "President Trump will not veto legislation imposing AI chip export controls on China despite saying it will cause problems.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "published": "2026-12-24T22:09:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+    "summary": "Amazon partners with AI agent Instinct to recommend products and discusses tie-ins with Meta and OpenAI despite potential ad revenue risks.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+    "published": "2026-12-25T11:00:08+00:00",
+    "event_id": "c0ba6f158abd",
+    "sources": [
+     {
+      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+      "summary": "Amazon partners with AI agent Instinct to recommend products and discusses tie-ins with Meta and OpenAI despite potential ad revenue risks.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "published": "2026-12-25T11:00:08+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+    "summary": "軟銀集團暫緩子公司SB Energy上市，該公司主導的美國俄亥俄州資料中心計畫面臨考驗。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+    "published": "2026-12-25T07:45:04+00:00",
+    "event_id": "1fabe1586974",
+    "sources": [
+     {
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "summary": "軟銀集團暫緩子公司SB Energy上市，該公司主導的美國俄亥俄州資料中心計畫面臨考驗。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "published": "2026-12-25T07:45:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+    "summary": "Anthropic兩個月內掃描開源軟體發現12,253個高風險漏洞，已修補4,378個，修補率達36%。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181668",
+    "published": "2026-12-25T12:12:43+00:00",
+    "event_id": "1f43652402cf",
+    "sources": [
+     {
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "summary": "Anthropic兩個月內掃描開源軟體發現12,253個高風險漏洞，已修補4,378個，修補率達36%。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181668",
+      "published": "2026-12-25T12:12:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "summary": "Roblox will pay $75 million to settle a Texas child safety lawsuit and implement protections against predators and harmful content.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "published": "2026-12-24T15:40:17+00:00",
+    "event_id": "42591994c18e",
+    "sources": [
+     {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary": "Roblox will pay $75 million to settle a Texas child safety lawsuit and implement protections against predators and harmful content.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published": "2026-12-24T15:40:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+    "summary": "美國公布2026年網路戰略，將加速超級智慧軍事應用並引進民間企業支援網路作戰。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181674",
+    "published": "2026-12-25T01:12:09+00:00",
+    "event_id": "d729350c7151",
+    "sources": [
+     {
+      "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+      "summary": "美國公布2026年網路戰略，將加速超級智慧軍事應用並引進民間企業支援網路作戰。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181674",
+      "published": "2026-12-25T01:12:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "summary": "Meta employees discussed in court filings how their AI models posed risks of driving traffic away from publisher websites.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "published": "2026-12-24T13:08:03+00:00",
+    "event_id": "ef080b5efb91",
+    "sources": [
+     {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "Meta employees discussed in court filings how their AI models posed risks of driving traffic away from publisher websites.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T13:08:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+    "summary": "The FCC retroactively banned previously approved products from nine companies it identified as DJI white-label entities.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+    "published": "2026-12-24T11:27:03+00:00",
+    "event_id": "cf46db0ee3d6",
+    "sources": [
+     {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "summary": "The FCC retroactively banned previously approved products from nine companies it identified as DJI white-label entities.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "published": "2026-12-24T11:27:03+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-24",
+    "previous_event_id": "cf46db0ee3d6"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "summary": "Ousted Bangladeshi leader Sheikh Hasina insists she will return despite a death sentence for crimes against humanity, raising fears of violence.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-25T00:22:28+00:00",
+    "event_id": "2bbc65165110",
+    "sources": [
+     {
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Ousted Bangladeshi leader Sheikh Hasina insists she will return despite a death sentence for crimes against humanity, raising fears of violence.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T00:22:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with the toll potentially rising.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T15:31:12+00:00",
+    "event_id": "931b582cb4d3",
+    "sources": [
+     {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with the toll potentially rising.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T15:31:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israel finds its military most likely killed captive soldier in Gaza",
+    "summary": "Israel found that its military likely killed captive soldier Tamir Nimrodi on October 9, 2023, during bombing of Gaza.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "published": "2026-12-25T09:54:06+00:00",
+    "event_id": "7e3c3af9b212",
+    "sources": [
+     {
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "summary": "Israel found that its military likely killed captive soldier Tamir Nimrodi on October 9, 2023, during bombing of Gaza.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "published": "2026-12-25T09:54:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan’s divided opposition set to splinter even further",
+    "summary": "Seven members left three opposition parties in Japan to join the Liberal Party, furthering political division.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/",
+    "published": "2026-12-25T08:42:00+00:00",
+    "event_id": "37f461530738",
+    "sources": [
+     {
+      "title": "Japan’s divided opposition set to splinter even further",
+      "summary": "Seven members left three opposition parties in Japan to join the Liberal Party, furthering political division.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/",
+      "published": "2026-12-25T08:42:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "敘利亞首都驚傳汽車炸彈攻擊 釀3死7傷",
+    "summary": "敘利亞首都大馬士革高級地段發生汽車炸彈攻擊，造成3人死亡、7人受傷。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612250189.aspx",
+    "published": "2026-12-25T09:26:22+00:00",
+    "event_id": "3a092b666746",
+    "sources": [
+     {
+      "title": "敘利亞首都驚傳汽車炸彈攻擊 釀3死7傷",
+      "summary": "敘利亞首都大馬士革高級地段發生汽車炸彈攻擊，造成3人死亡、7人受傷。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612250189.aspx",
+      "published": "2026-12-25T09:26:22+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+    "summary": "The UN names Catherine Pollard as its first female Secretary-General for a two-month interim term.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+    "published": "2026-12-25T09:47:23+00:00",
+    "event_id": "b2ec4c3fadd2",
+    "sources": [
+     {
+      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "summary": "The UN names Catherine Pollard as its first female Secretary-General for a two-month interim term.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "published": "2026-12-25T09:47:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump says he'll decide within weeks on possible Cuba military operations",
+    "summary": "Trump said he will decide within weeks on possible military operations against Cuba, suggesting no intervention before year-end.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/24/trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operations_6812236_4.html",
+    "published": "2026-12-24T21:48:24+00:00",
+    "event_id": "70796d52b834",
+    "sources": [
+     {
+      "title": "Trump says he'll decide within weeks on possible Cuba military operations",
+      "summary": "Trump said he will decide within weeks on possible military operations against Cuba, suggesting no intervention before year-end.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operations_6812236_4.html",
+      "published": "2026-12-24T21:48:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "summary": "A Dutch court ordered Meta to halt smart glasses sales in the Netherlands, finding Meta failed privacy safeguards.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "published": "2026-12-24T12:34:55+00:00",
+    "event_id": "d915091996cb",
+    "sources": [
+     {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "summary": "A Dutch court ordered Meta to halt smart glasses sales in the Netherlands, finding Meta failed privacy safeguards.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "published": "2026-12-24T12:34:55+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-24",
+    "previous_event_id": "d915091996cb"
+   }
+  ]
+ }
+}
