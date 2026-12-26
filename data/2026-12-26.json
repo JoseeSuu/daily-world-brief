@@ -1,0 +1,742 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T11:52:58.920310+00:00",
+ "mode": "full",
+ "cost_usd": 0.0449,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0181
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-25",
+  "articles": 31,
+  "uncompared_articles": 0,
+  "events": 30,
+  "cost_usd": 0.0168
+ },
+ "market": null,
+ "failed_sources": [
+  "Bloomberg Economics",
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China on course for $300bn tax record after crackdown on wealthy",
+    "summary": "China is on track for a $300 billion tax record in 2026 after intensifying enforcement efforts to boost central government revenues.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+    "published": "2026-12-26T05:00:20+00:00",
+    "event_id": "5d072335471d",
+    "sources": [
+     {
+      "title": "China on course for $300bn tax record after crackdown on wealthy",
+      "summary": "China is on track for a $300 billion tax record in 2026 after intensifying enforcement efforts to boost central government revenues.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+      "published": "2026-12-26T05:00:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+    "summary": "China plans to regulate production capacity in solar and lithium-battery industries in 2027 to curb disorderly competition.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+    "published": "2026-12-26T04:13:19+00:00",
+    "event_id": "11e1f6b5ef63",
+    "sources": [
+     {
+      "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+      "summary": "China plans to regulate production capacity in solar and lithium-battery industries in 2027 to curb disorderly competition.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+      "published": "2026-12-26T04:13:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+    "summary": "Beijing warns that US chip controls would cause massive supply chain shocks, responding to Trump's curbs despite a trade truce.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "published": "2026-12-25T18:18:55+00:00",
+    "event_id": "22158a2f1061",
+    "sources": [
+     {
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "summary": "Beijing warns that US chip controls would cause massive supply chain shocks, responding to Trump's curbs despite a trade truce.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "published": "2026-12-25T18:18:55+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US chip controls would cause 'massive shocks' to supply chains, warns China",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "22158a2f1061"
+   },
+   {
+    "title": "Japan automakers log record China investment deficit as sales drop",
+    "summary": "Japanese automakers logged a record investment deficit in China as vehicle sales decline in the market.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+    "published": null,
+    "event_id": "7df164977c46",
+    "sources": [
+     {
+      "title": "Japan automakers log record China investment deficit as sales drop",
+      "summary": "Japanese automakers logged a record investment deficit in China as vehicle sales decline in the market.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
+    "summary": "Arabia Saudí sufre su mayor sacudida económica en cinco años por los ataques hutíes en Ormuz, postergando sus proyectos megalómanos.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
+    "published": "2026-12-26T04:30:00+00:00",
+    "event_id": "53d6921ecf9c",
+    "sources": [
+     {
+      "title": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
+      "summary": "Arabia Saudí sufre su mayor sacudida económica en cinco años por los ataques hutíes en Ormuz, postergando sus proyectos megalómanos.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
+      "published": "2026-12-26T04:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan greenlights draft budget with record spending hikes",
+    "summary": "Japan approved a draft budget featuring record spending increases for the upcoming fiscal year.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+    "published": null,
+    "event_id": "5d91143ec3bf",
+    "sources": [
+     {
+      "title": "Japan greenlights draft budget with record spending hikes",
+      "summary": "Japan approved a draft budget featuring record spending increases for the upcoming fiscal year.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+      "published": null
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "5d91143ec3bf"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+    "summary": "Europe's natural gas buffer depletion slowed this month, with inventories recovering to 2021 levels from historic winter lows.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+    "published": "2026-12-26T08:46:02+00:00",
+    "event_id": "3d9127e5cd0a",
+    "sources": [
+     {
+      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+      "summary": "Europe's natural gas buffer depletion slowed this month, with inventories recovering to 2021 levels from historic winter lows.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+      "published": "2026-12-26T08:46:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+    "summary": "Megasa, de la familia Freire, adquiere la acería alemana Stahlwerk Thüringen por 550 millones, tomando control de la planta que cedía la brasileña CSN.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+    "published": "2026-12-26T11:26:25+00:00",
+    "event_id": "25dfca5ac0b6",
+    "sources": [
+     {
+      "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+      "summary": "Megasa, de la familia Freire, adquiere la acería alemana Stahlwerk Thüringen por 550 millones, tomando control de la planta que cedía la brasileña CSN.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+      "published": "2026-12-26T11:26:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
+    "summary": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción autorizada, afectando gravemente a miles de pequeños productores.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
+    "published": "2026-12-26T04:30:01+00:00",
+    "event_id": "6655e4f8fc73",
+    "sources": [
+     {
+      "title": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
+      "summary": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción autorizada, afectando gravemente a miles de pequeños productores.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
+      "published": "2026-12-26T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El fundador José María Pacheco toma el control de Konecta, tras la reestructuración total de la deuda",
+    "summary": "José María Pacheco recupera el control de Konecta tras reestructuración total de deuda, con capitalización de 1.145 millones y relevo del consejero delegado.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+    "published": "2026-12-25T10:17:37+00:00",
+    "event_id": "a54549fd70b9",
+    "sources": [
+     {
+      "title": "El fundador José María Pacheco toma el control de Konecta, tras la reestructuración total de la deuda",
+      "summary": "José María Pacheco recupera el control de Konecta tras reestructuración total de deuda, con capitalización de 1.145 millones y relevo del consejero delegado.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+      "published": "2026-12-25T10:17:37+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Mexico’s drive to build a chip sector on back of AI boom",
+    "summary": "Mexico is leveraging US infrastructure spending to build a chip sector amid an AI boom, seeking greater share of tech export rewards.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+    "published": "2026-12-26T05:00:10+00:00",
+    "event_id": "c6604f8dde75",
+    "sources": [
+     {
+      "title": "Mexico’s drive to build a chip sector on back of AI boom",
+      "summary": "Mexico is leveraging US infrastructure spending to build a chip sector amid an AI boom, seeking greater share of tech export rewards.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+      "published": "2026-12-26T05:00:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "summary": "Trump said he will sign legislation restricting China's access to advanced US computing chips while retaining presidential discretion.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "published": "2026-12-25T10:56:42+00:00",
+    "event_id": "550945b02c33",
+    "sources": [
+     {
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "summary": "Trump said he will sign legislation restricting China's access to advanced US computing chips while retaining presidential discretion.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "published": "2026-12-25T10:56:42+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "22158a2f1061"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Amazon falls further behind Starlink in satellite internet race",
+    "summary": "Amazon falls further behind Starlink in the satellite internet race, remaining heavily dependent on Blue Origin's progress.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+    "published": "2026-12-26T05:00:10+00:00",
+    "event_id": "a1db49a2dc17",
+    "sources": [
+     {
+      "title": "Amazon falls further behind Starlink in satellite internet race",
+      "summary": "Amazon falls further behind Starlink in the satellite internet race, remaining heavily dependent on Blue Origin's progress.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+      "published": "2026-12-26T05:00:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+    "summary": "微软披露AI代理网攻手法，分析数百台暴露服务器发现五天网攻成本仅30美元。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181673",
+    "published": "2026-12-25T12:12:44+00:00",
+    "event_id": "20d95044de5d",
+    "sources": [
+     {
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "summary": "微软披露AI代理网攻手法，分析数百台暴露服务器发现五天网攻成本仅30美元。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181673",
+      "published": "2026-12-25T12:12:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
+    "summary": "马斯克证实SpaceX xAI团队自研C/C++架构，将3.6万亿参数模型训练周期从半年缩至20天。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/26/cc/",
+    "published": "2026-12-26T03:23:13+00:00",
+    "event_id": "ce9443411751",
+    "sources": [
+     {
+      "title": "馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
+      "summary": "马斯克证实SpaceX xAI团队自研C/C++架构，将3.6万亿参数模型训练周期从半年缩至20天。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/26/cc/",
+      "published": "2026-12-26T03:23:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
+    "summary": "Arctic Wolf宣布收购RAD Security，整合其AgentKeeper技术至Aurora平台，扩大AI工具和代理的使用管控能力。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181604",
+    "published": "2026-12-25T08:12:00+00:00",
+    "event_id": "f4e6b88ada79",
+    "sources": [
+     {
+      "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
+      "summary": "Arctic Wolf宣布收购RAD Security，整合其AgentKeeper技术至Aurora平台，扩大AI工具和代理的使用管控能力。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181604",
+      "published": "2026-12-25T08:12:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+    "summary": "Anthropic的开源软件漏洞扫描工具两个月内发现12,253个高风险漏洞，维护者已修补其中4,378个。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181668",
+    "published": "2026-12-25T12:12:43+00:00",
+    "event_id": "1f43652402cf",
+    "sources": [
+     {
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "summary": "Anthropic的开源软件漏洞扫描工具两个月内发现12,253个高风险漏洞，维护者已修补其中4,378个。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181668",
+      "published": "2026-12-25T12:12:43+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "1f43652402cf"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Japan agrees to 57% spending hike for hosting U.S. troops",
+    "summary": "Japan agreed to a 57% spending increase to ¥1.66 trillion over five years from fiscal 2027 for hosting US troops.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+    "published": "2026-12-25T23:39:00+00:00",
+    "event_id": "efb4183b23f3",
+    "sources": [
+     {
+      "title": "Japan agrees to 57% spending hike for hosting U.S. troops",
+      "summary": "Japan agreed to a 57% spending increase to ¥1.66 trillion over five years from fiscal 2027 for hosting US troops.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+      "published": "2026-12-25T23:39:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
+    "summary": "Thousands protested in Bangladesh as ousted Prime Minister Hasina plans to return from exile.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521",
+    "published": "2026-12-26T10:03:58+00:00",
+    "event_id": "2bbc65165110",
+    "sources": [
+     {
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
+      "summary": "Thousands protested in Bangladesh as ousted Prime Minister Hasina plans to return from exile.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521",
+      "published": "2026-12-26T10:03:58+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "2bbc65165110"
+   },
+   {
+    "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+    "summary": "South Korea and the US agreed to resume working-level talks on a nuclear-powered submarine project after their leaders met.",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+    "published": "2026-12-26T04:43:00+00:00",
+    "event_id": "123765456fc2",
+    "sources": [
+     {
+      "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+      "summary": "South Korea and the US agreed to resume working-level talks on a nuclear-powered submarine project after their leaders met.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+      "published": "2026-12-26T04:43:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Japan's defence minister admits failures over soldier's death",
+    "summary": "Japan's defence minister admitted failures regarding a young soldier's alleged death during a training session that shocked the nation.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T05:10:00+00:00",
+    "event_id": "22a9bda61c38",
+    "sources": [
+     {
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "summary": "Japan's defence minister admitted failures regarding a young soldier's alleged death during a training session that shocked the nation.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T05:10:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+    "summary": "Russia resumed strikes across Ukraine after a ceasefire ended, killing one and injuring 13 in Kyiv with attacks in other cities.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T09:35:19+00:00",
+    "event_id": "66ac60b62caa",
+    "sources": [
+     {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "Russia resumed strikes across Ukraine after a ceasefire ended, killing one and injuring 13 in Kyiv with attacks in other cities.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T09:35:19+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Russia resumed strikes across Ukraine after a ceasefire ended",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "66ac60b62caa"
+   },
+   {
+    "title": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
+    "summary": "Aviones militares rumanos realizaron 119 misiones en 2026 persiguiendo drones rusos, casi cinco veces más que en 2025.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+    "published": "2026-12-26T04:30:00+00:00",
+    "event_id": "20200143855a",
+    "sources": [
+     {
+      "title": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
+      "summary": "Aviones militares rumanos realizaron 119 misiones en 2026 persiguiendo drones rusos, casi cinco veces más que en 2025.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+      "published": "2026-12-26T04:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Europe faces renewed threats after suspected Russian missile shot down over Finland",
+    "summary": "Finland shot down a Russian cruise missile over its airspace on December 23, marking the first such incident for a NATO member.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/26/europe-faces-renewed-threats-after-suspected-russian-missile-shot-down-over-finland_6813160_4.html",
+    "published": "2026-12-26T09:59:06+00:00",
+    "event_id": "43afb866fdc3",
+    "sources": [
+     {
+      "title": "Europe faces renewed threats after suspected Russian missile shot down over Finland",
+      "summary": "Finland shot down a Russian cruise missile over its airspace on December 23, marking the first such incident for a NATO member.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/26/europe-faces-renewed-threats-after-suspected-russian-missile-shot-down-over-finland_6813160_4.html",
+      "published": "2026-12-26T09:59:06+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "43afb866fdc3"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities",
+    "summary": "SpaceX admitted to restricting Starlink, hindering Kyiv's military capabilities, with CEO Musk defending the decision; US lawmakers call for investigation.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/25/spacex-admits-to-restricting-starlink-hindering-kyiv-s-offensive-and-defensive-capabilities_6812797_4.html",
+    "published": "2026-12-25T14:55:26+00:00",
+    "event_id": "5ef8584879a7",
+    "sources": [
+     {
+      "title": "SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities",
+      "summary": "SpaceX admitted to restricting Starlink, hindering Kyiv's military capabilities, with CEO Musk defending the decision; US lawmakers call for investigation.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/25/spacex-admits-to-restricting-starlink-hindering-kyiv-s-offensive-and-defensive-capabilities_6812797_4.html",
+      "published": "2026-12-25T14:55:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "研究發現癌細胞會互相輸送 DNA 原料，協助彼此撐過化療",
+    "summary": "南丹麦大学研究发现，肿瘤细胞通过细胞间微小连结互相传输DNA原料，帮助彼此抵御化疗。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/26/scientists-discover-cancer-cells-help-each-other-to-survive-chemotherapy/",
+    "published": "2026-12-26T07:30:39+00:00",
+    "event_id": "31d64ec55293",
+    "sources": [
+     {
+      "title": "研究發現癌細胞會互相輸送 DNA 原料，協助彼此撐過化療",
+      "summary": "南丹麦大学研究发现，肿瘤细胞通过细胞间微小连结互相传输DNA原料，帮助彼此抵御化疗。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/26/scientists-discover-cancer-cells-help-each-other-to-survive-chemotherapy/",
+      "published": "2026-12-26T07:30:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+    "summary": "Iberia e Ikea confirmaron impacto de ciberataques en Navidad, donde pérdida de maletas o reseñas pueden derivar en fraude.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+    "published": "2026-12-26T07:33:00+00:00",
+    "event_id": "6fe94347cb0f",
+    "sources": [
+     {
+      "title": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+      "summary": "Iberia e Ikea confirmaron impacto de ciberataques en Navidad, donde pérdida de maletas o reseñas pueden derivar en fraude.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+      "published": "2026-12-26T07:33:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+    "summary": "A Dutch court banned sales of Meta smart glasses citing privacy concerns, resulting in empty store shelves across the Netherlands.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+    "published": "2026-12-26T08:46:41+00:00",
+    "event_id": "d915091996cb",
+    "sources": [
+     {
+      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+      "summary": "A Dutch court banned sales of Meta smart glasses citing privacy concerns, resulting in empty store shelves across the Netherlands.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+      "published": "2026-12-26T08:46:41+00:00"
+     },
+     {
+      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "summary": "荷兰法院下令Meta立即停售智能眼镜，因认为其设计可预见导致大规模隐私侵害，Meta已决定提起上诉。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181672",
+      "published": "2026-12-25T12:12:01+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "d915091996cb"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Guatemalan migrants deported from the US face a difficult homecoming",
+    "summary": "More than 111,000 Guatemalan migrants deported from the US since January 2025 face unemployment and violence upon returning home.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/25/guatemalan-migrants-deported-from-the-us-face-a-difficult-homecoming_6812930_4.html",
+    "published": "2026-12-25T22:07:59+00:00",
+    "event_id": "61dcbda8ade8",
+    "sources": [
+     {
+      "title": "Guatemalan migrants deported from the US face a difficult homecoming",
+      "summary": "More than 111,000 Guatemalan migrants deported from the US since January 2025 face unemployment and violence upon returning home.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/25/guatemalan-migrants-deported-from-the-us-face-a-difficult-homecoming_6812930_4.html",
+      "published": "2026-12-25T22:07:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+    "summary": "Trump asegura que decidirá en próximas semanas si toma acción militar en Cuba antes de dejar el cargo en enero de 2029.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+    "published": "2026-12-25T09:32:20+00:00",
+    "event_id": "70796d52b834",
+    "sources": [
+     {
+      "title": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+      "summary": "Trump asegura que decidirá en próximas semanas si toma acción militar en Cuba antes de dejar el cargo en enero de 2029.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+      "published": "2026-12-25T09:32:20+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-25",
+    "previous_event_id": "70796d52b834"
+   }
+  ]
+ }
+}
