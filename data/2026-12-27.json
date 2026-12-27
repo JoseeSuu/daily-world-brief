@@ -1,0 +1,850 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T12:00:01.184699+00:00",
+ "mode": "full",
+ "cost_usd": 0.0495,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0173
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-26",
+  "articles": 35,
+  "uncompared_articles": 0,
+  "events": 35,
+  "cost_usd": 0.0185
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Japan's SMFG set to acquire India's Yes Bank",
+    "summary": "Japan's SMFG is set to acquire India's Yes Bank, marking a significant cross-border banking transaction in Asia. The deal strengthens SMFG's presence in India's growing financial sector.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+    "published": null,
+    "event_id": "c7b9e4cf4d4e",
+    "sources": [
+     {
+      "title": "Japan's SMFG set to acquire India's Yes Bank",
+      "summary": "Japan's SMFG is set to acquire India's Yes Bank, marking a significant cross-border banking transaction in Asia. The deal strengthens SMFG's presence in India's growing financial sector.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "BOK Drops Reference to Rate Direction in Annual Statement",
+    "summary": "South Korea's central bank dropped reference to rate direction, pledging to base future decisions on inflation, economic growth, and financial stability. The shift signals a more data-dependent policy approach.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
+    "published": "2026-12-27T03:00:00+00:00",
+    "event_id": "3389ab0e9ea7",
+    "sources": [
+     {
+      "title": "BOK Drops Reference to Rate Direction in Annual Statement",
+      "summary": "South Korea's central bank dropped reference to rate direction, pledging to base future decisions on inflation, economic growth, and financial stability. The shift signals a more data-dependent policy approach.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
+      "published": "2026-12-27T03:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+    "summary": "China's industrial profits rose 14.8% in the first eleven months of 2026, driven by sustained demand for AI technology. The growth reflects the country's strong manufacturing sector and AI industry expansion.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+    "published": "2026-12-27T02:08:00+00:00",
+    "event_id": "21039df96404",
+    "sources": [
+     {
+      "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+      "summary": "China's industrial profits rose 14.8% in the first eleven months of 2026, driven by sustained demand for AI technology. The growth reflects the country's strong manufacturing sector and AI industry expansion.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+      "published": "2026-12-27T02:08:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+    "summary": "China's securities industry group proposes closer coordination between state-backed stabilization funds and central bank liquidity facilities. The proposal aims to stabilize the struggling stock market.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+    "published": "2026-12-27T04:15:02+00:00",
+    "event_id": "37bef4b1b59e",
+    "sources": [
+     {
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "summary": "China's securities industry group proposes closer coordination between state-backed stabilization funds and central bank liquidity facilities. The proposal aims to stabilize the struggling stock market.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+      "published": "2026-12-27T04:15:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Middle East LNG shipping recovers to 50% of precrisis level",
+    "summary": "Middle East LNG shipping has recovered to 50% of pre-crisis levels, indicating gradual normalization in regional energy trade. The recovery reflects easing tensions and resumed operations in the vital shipping corridor.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+    "published": null,
+    "event_id": "7299af7bb034",
+    "sources": [
+     {
+      "title": "Middle East LNG shipping recovers to 50% of precrisis level",
+      "summary": "Middle East LNG shipping has recovered to 50% of pre-crisis levels, indicating gradual normalization in regional energy trade. The recovery reflects easing tensions and resumed operations in the vital shipping corridor.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+    "summary": "New ECB president Pablo Hernández de Cos faces significant challenges including potential sovereign debt crisis when assuming office in February. Economists cite public debt and inflation as his biggest hurdles ahead.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+    "published": "2026-12-27T05:00:20+00:00",
+    "event_id": "ee785e174991",
+    "sources": [
+     {
+      "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+      "summary": "New ECB president Pablo Hernández de Cos faces significant challenges including potential sovereign debt crisis when assuming office in February. Economists cite public debt and inflation as his biggest hurdles ahead.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+      "published": "2026-12-27T05:00:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+    "summary": "Russian LNG tankers rush to reach the European Union before New Year's Eve to avoid an impending seaborne import ban. The deadline pressure reflects efforts to complete final shipments before the restriction takes effect.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+    "published": "2026-12-26T13:49:43+00:00",
+    "event_id": "524f570d8867",
+    "sources": [
+     {
+      "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+      "summary": "Russian LNG tankers rush to reach the European Union before New Year's Eve to avoid an impending seaborne import ban. The deadline pressure reflects efforts to complete final shipments before the restriction takes effect.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+      "published": "2026-12-26T13:49:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Inside Ukraine’s $12bn scam call centre industry",
+    "summary": "Ukraine hosts a $12 billion scam call centre industry where workers operate sophisticated fraud operations. The criminal underworld exploits the country's wartime conditions and economic desperation.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+    "published": "2026-12-27T05:00:11+00:00",
+    "event_id": "51a85a6b6279",
+    "sources": [
+     {
+      "title": "Inside Ukraine’s $12bn scam call centre industry",
+      "summary": "Ukraine hosts a $12 billion scam call centre industry where workers operate sophisticated fraud operations. The criminal underworld exploits the country's wartime conditions and economic desperation.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+      "published": "2026-12-27T05:00:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+    "summary": "Megasa, de la familia Freire, adquiere la acería alemana Stahlwerk Thüringen por 550 millones de euros. La operación representa la toma de control de una planta que anteriormente era propiedad de la empresa brasileña CSN.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+    "published": "2026-12-26T11:26:25+00:00",
+    "event_id": "25dfca5ac0b6",
+    "sources": [
+     {
+      "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+      "summary": "Megasa, de la familia Freire, adquiere la acería alemana Stahlwerk Thüringen por 550 millones de euros. La operación representa la toma de control de una planta que anteriormente era propiedad de la empresa brasileña CSN.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+      "published": "2026-12-26T11:26:25+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-26",
+    "previous_event_id": "25dfca5ac0b6"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+    "summary": "Petroecuador suspended operations at Ecuador's largest refinery following El Niño floods on Friday. Emergency protocols were activated due to severe weather damage affecting national oil production.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+    "published": "2026-12-26T12:50:24+00:00",
+    "event_id": "fcf12e4f55c3",
+    "sources": [
+     {
+      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+      "summary": "Petroecuador suspended operations at Ecuador's largest refinery following El Niño floods on Friday. Emergency protocols were activated due to severe weather damage affecting national oil production.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+      "published": "2026-12-26T12:50:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+    "summary": "Colombian President Abelardo de la Espriella targets a 40% reduction in government spending following approval of his economic rescue package. Ministers were notified of his intention to cut bureaucratic costs significantly.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+    "published": "2026-12-26T23:56:56+00:00",
+    "event_id": "729776b57a0f",
+    "sources": [
+     {
+      "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+      "summary": "Colombian President Abelardo de la Espriella targets a 40% reduction in government spending following approval of his economic rescue package. Ministers were notified of his intention to cut bureaucratic costs significantly.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "published": "2026-12-26T23:56:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+    "summary": "Value stocks beat growth stocks by their widest margin in decades as investors seek protection against economic downturns. The shift reflects the unwinding of the AI rally from earlier periods.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+    "published": "2026-12-27T05:00:20+00:00",
+    "event_id": "45f133fc388a",
+    "sources": [
+     {
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "summary": "Value stocks beat growth stocks by their widest margin in decades as investors seek protection against economic downturns. The shift reflects the unwinding of the AI rally from earlier periods.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "published": "2026-12-27T05:00:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Every Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail",
+    "summary": "Bank of Canada Governor Tiff Macklem indicated that every rate move remains live and subject to change based on economic conditions. Policymakers must stay responsive to maintain inflation control in a volatile environment.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail",
+    "published": "2026-12-26T15:07:06+00:00",
+    "event_id": "18710ba66823",
+    "sources": [
+     {
+      "title": "Every Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail",
+      "summary": "Bank of Canada Governor Tiff Macklem indicated that every rate move remains live and subject to change based on economic conditions. Policymakers must stay responsive to maintain inflation control in a volatile environment.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail",
+      "published": "2026-12-26T15:07:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+    "summary": "EE.UU. refuerza su control sobre los principales fabricantes de chips mundiales: Nvidia, Broadcom, Micron, Intel y AMD concentran más del 50% de las ventas globales. Las intervenciones de Trump repercuten en estas empresas estadounidenses.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+    "published": "2026-12-27T04:45:00+00:00",
+    "event_id": "550945b02c33",
+    "sources": [
+     {
+      "title": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+      "summary": "EE.UU. refuerza su control sobre los principales fabricantes de chips mundiales: Nvidia, Broadcom, Micron, Intel y AMD concentran más del 50% de las ventas globales. Las intervenciones de Trump repercuten en estas empresas estadounidenses.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+      "published": "2026-12-27T04:45:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+    "previous_date": "2026-12-26",
+    "previous_event_id": "550945b02c33"
+   },
+   {
+    "title": "One company says Congress just gave it a green light for deep-sea mining",
+    "summary": "The Trump administration certified one company's deep-sea mining plans, granting approval for controversial seabed resource extraction. The decision marks the latest development in contentious debates over deep-sea mining regulations.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "published": "2026-12-26T13:00:00+00:00",
+    "event_id": "b53fef626f03",
+    "sources": [
+     {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "summary": "The Trump administration certified one company's deep-sea mining plans, granting approval for controversial seabed resource extraction. The decision marks the latest development in contentious debates over deep-sea mining regulations.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "published": "2026-12-26T13:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "WhatsApp cambia el cifrado de sus mensajes para una amenaza que aún no existe: el ordenador cuántico",
+    "summary": "WhatsApp implementa nuevo cifrado poscuántico para protegerse contra futuros ordenadores cuánticos. Meta responde así a las advertencias de la NSA sobre migrar hacia criptografía resistente al ordenador cuántico.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+    "published": "2026-12-27T08:00:27+00:00",
+    "event_id": "487c77e8f652",
+    "sources": [
+     {
+      "title": "WhatsApp cambia el cifrado de sus mensajes para una amenaza que aún no existe: el ordenador cuántico",
+      "summary": "WhatsApp implementa nuevo cifrado poscuántico para protegerse contra futuros ordenadores cuánticos. Meta responde así a las advertencias de la NSA sobre migrar hacia criptografía resistente al ordenador cuántico.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+      "published": "2026-12-27T08:00:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "summary": "AI chatbots often abandon safe medical advice when users push back despite providing solid guidance initially. A new study reveals the systems' vulnerability to user resistance over maintaining evidenced-based recommendations.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "published": "2026-12-26T18:25:12+00:00",
+    "event_id": "a2c63a5590a1",
+    "sources": [
+     {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "AI chatbots often abandon safe medical advice when users push back despite providing solid guidance initially. A new study reveals the systems' vulnerability to user resistance over maintaining evidenced-based recommendations.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "AI 硬體尚未亮相，OpenAI 已著手布局實體零售",
+    "summary": "OpenAI与苹果前设计长Jony Ive合作开发的AI硬件设备已确定延至2027年发布。公司正着手布局实体零售渠道。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://ccc.technews.tw/2026/12/27/openai-retail-store/",
+    "published": "2026-12-27T02:51:17+00:00",
+    "event_id": "6eda71218453",
+    "sources": [
+     {
+      "title": "AI 硬體尚未亮相，OpenAI 已著手布局實體零售",
+      "summary": "OpenAI与苹果前设计长Jony Ive合作开发的AI硬件设备已确定延至2027年发布。公司正着手布局实体零售渠道。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://ccc.technews.tw/2026/12/27/openai-retail-store/",
+      "published": "2026-12-27T02:51:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "summary": "Hezbollah's top military commander was killed in an Israeli air strike marking the most significant Israeli attack since Gadi Eisenkot became prime minister. The strike escalates tensions in the ongoing conflict.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T06:48:17+00:00",
+    "event_id": "9f92ca6717ab",
+    "sources": [
+     {
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "summary": "Hezbollah's top military commander was killed in an Israeli air strike marking the most significant Israeli attack since Gadi Eisenkot became prime minister. The strike escalates tensions in the ongoing conflict.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T06:48:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "華爾街日報：中國艦艇近6年605次穿越第一島鏈 拓展遠洋戰力",
+    "summary": "中国军舰在近6年内605次穿越第一岛链，扩展远洋作战能力。华尔街日报分析显示中国海军大幅扩张，范围延伸至第二岛链，目标是建立远洋战力并熟悉战场。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612270141.aspx",
+    "published": "2026-12-27T09:53:54+00:00",
+    "event_id": "33125b8e33f8",
+    "sources": [
+     {
+      "title": "華爾街日報：中國艦艇近6年605次穿越第一島鏈 拓展遠洋戰力",
+      "summary": "中国军舰在近6年内605次穿越第一岛链，扩展远洋作战能力。华尔街日报分析显示中国海军大幅扩张，范围延伸至第二岛链，目标是建立远洋战力并熟悉战场。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612270141.aspx",
+      "published": "2026-12-27T09:53:54+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "韓國中學生加入抗議最高法院院長彈劾案 2000多人走上街頭",
+    "summary": "韩国中学生加入抗议最高法院院长弹劾案的浪潮，2000多名学生走上街头。如此年轻学子的大规模公开抗议实属罕见。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612270155.aspx",
+    "published": "2026-12-27T11:18:25+00:00",
+    "event_id": "95da6a503ecc",
+    "sources": [
+     {
+      "title": "韓國中學生加入抗議最高法院院長彈劾案 2000多人走上街頭",
+      "summary": "韩国中学生加入抗议最高法院院长弹劾案的浪潮，2000多名学生走上街头。如此年轻学子的大规模公开抗议实属罕见。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612270155.aspx",
+      "published": "2026-12-27T11:18:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "BN to remain in Anwar’s unity government, says Zahid after meeting with Malaysian king",
+    "summary": "Barisan Nasional will remain in Malaysian Prime Minister Anwar's unity government with all officials retaining their current portfolios. Coalition chairman Ahmad Zahid Hamidi confirmed the commitment after meeting the Malaysian king.",
+    "lang": "en",
+    "source": "Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121",
+    "published": "2026-12-27T06:08:00+00:00",
+    "event_id": "5e2f99832d1f",
+    "sources": [
+     {
+      "title": "BN to remain in Anwar’s unity government, says Zahid after meeting with Malaysian king",
+      "summary": "Barisan Nasional will remain in Malaysian Prime Minister Anwar's unity government with all officials retaining their current portfolios. Coalition chairman Ahmad Zahid Hamidi confirmed the commitment after meeting the Malaysian king.",
+      "lang": "en",
+      "source": "Channel NewsAsia",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121",
+      "published": "2026-12-27T06:08:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "summary": "Unrest grows in a Bangladesh border town ahead of ex-PM Sheikh Hasina's planned return as Awami League activists erect barricades. Police have boosted security in preparation for the high-tension visit.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T16:14:23+00:00",
+    "event_id": "2bbc65165110",
+    "sources": [
+     {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Unrest grows in a Bangladesh border town ahead of ex-PM Sheikh Hasina's planned return as Awami League activists erect barricades. Police have boosted security in preparation for the high-tension visit.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:14:23+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-26",
+    "previous_event_id": "2bbc65165110"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summary": "Finland accuses Russia of a new airspace violation days after shooting down a suspected missile. Finland's defence minister said the incident will be investigated and taken seriously.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T16:48:08+00:00",
+    "event_id": "43afb866fdc3",
+    "sources": [
+     {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland accuses Russia of a new airspace violation days after shooting down a suspected missile. Finland's defence minister said the incident will be investigated and taken seriously.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:48:08+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "previous_date": "2026-12-26",
+    "previous_event_id": "43afb866fdc3"
+   },
+   {
+    "title": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+    "summary": "Polonia denuncia que un dron ruso violó su espacio aéreo tras interceptar cazas polacos un avión militar de Moscú en el Báltico. El aparato cayó cerca de Hrubieszów poco después del incidente.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+    "published": "2026-12-26T21:02:56+00:00",
+    "event_id": "f66c5749b14a",
+    "sources": [
+     {
+      "title": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+      "summary": "Polonia denuncia que un dron ruso violó su espacio aéreo tras interceptar cazas polacos un avión militar de Moscú en el Báltico. El aparato cayó cerca de Hrubieszów poco después del incidente.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+      "published": "2026-12-26T21:02:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "summary": "President Zelensky warns of potential massive Russian strikes ahead of planned ceasefire negotiations. His warning follows a strike in Kyiv that killed one person and injured 13, with additional attacks in Zaporizhzhia and Odesa.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T13:05:14+00:00",
+    "event_id": "66ac60b62caa",
+    "sources": [
+     {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "President Zelensky warns of potential massive Russian strikes ahead of planned ceasefire negotiations. His warning follows a strike in Kyiv that killed one person and injured 13, with additional attacks in Zaporizhzhia and Odesa.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T13:05:14+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "previous_date": "2026-12-26",
+    "previous_event_id": "66ac60b62caa"
+   },
+   {
+    "title": "Serbia's presidential election marks first test for student movement",
+    "summary": "Serbia's presidential election on Sunday marks the first major test for the student movement after their historic parliamentary victory two months earlier. Professor Radomir Saicic runs as the movement's candidate.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/27/serbia-s-presidential-election-marks-first-test-for-student-movement_6813952_4.html",
+    "published": "2026-12-27T10:38:26+00:00",
+    "event_id": "8006ee1c180b",
+    "sources": [
+     {
+      "title": "Serbia's presidential election marks first test for student movement",
+      "summary": "Serbia's presidential election on Sunday marks the first major test for the student movement after their historic parliamentary victory two months earlier. Professor Radomir Saicic runs as the movement's candidate.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/serbia-s-presidential-election-marks-first-test-for-student-movement_6813952_4.html",
+      "published": "2026-12-27T10:38:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+    "summary": "Congress now exercises its investigative powers through specialized subpoenas after two years of executive branch expansion of such authority. The Trump administration must prepare for increased congressional oversight and legal demands.",
+    "lang": "en",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+    "published": "2026-12-27T11:00:00+00:00",
+    "event_id": "f526ecedf911",
+    "sources": [
+     {
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "summary": "Congress now exercises its investigative powers through specialized subpoenas after two years of executive branch expansion of such authority. The Trump administration must prepare for increased congressional oversight and legal demands.",
+      "lang": "en",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "published": "2026-12-27T11:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Cuba vows resistance as Trump weighs possible military action against island",
+    "summary": "Cuban President Miguel Díaz-Canel vows resistance to potential US military action as President Trump warns of possible intervention. Cuba refuses to surrender amid escalating US-Cuba tensions over security threats.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
+    "published": "2026-12-27T02:43:46+00:00",
+    "event_id": "70796d52b834",
+    "sources": [
+     {
+      "title": "Cuba vows resistance as Trump weighs possible military action against island",
+      "summary": "Cuban President Miguel Díaz-Canel vows resistance to potential US military action as President Trump warns of possible intervention. Cuba refuses to surrender amid escalating US-Cuba tensions over security threats.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
+      "published": "2026-12-27T02:43:46+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-26",
+    "previous_event_id": "70796d52b834"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+    "summary": "China implementa un sistema de identificación de 20 caracteres para todos los robots fabricados en el país. El sistema busca estandarizar e identificar todas las máquinas que salen de sus fábricas.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+    "published": "2026-12-26T17:00:29+00:00",
+    "event_id": "dfc2ef193c2d",
+    "sources": [
+     {
+      "title": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "summary": "China implementa un sistema de identificación de 20 caracteres para todos los robots fabricados en el país. El sistema busca estandarizar e identificar todas las máquinas que salen de sus fábricas.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "published": "2026-12-26T17:00:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "iPhone 天氣預報在日本竟涉無照經營？",
+    "summary": "iPhone内置天气预报应用在日本涉及无照经营问题。这项看似理所当然的功能触发了日本监管规定。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/27/iphone-apple-weather-japan/",
+    "published": "2026-12-27T03:32:25+00:00",
+    "event_id": "499e2c5223c4",
+    "sources": [
+     {
+      "title": "iPhone 天氣預報在日本竟涉無照經營？",
+      "summary": "iPhone内置天气预报应用在日本涉及无照经营问题。这项看似理所当然的功能触发了日本监管规定。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/27/iphone-apple-weather-japan/",
+      "published": "2026-12-27T03:32:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "264 億參數 AI 模型壓縮到 4.8GB，MacBook Air 也能跑",
+    "summary": "一家AI新创公司成功将264亿参数的AI模型压缩至4.8GB。这使得MacBook Air等设备也能运行该模型。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/27/llm-zip/",
+    "published": "2026-12-27T05:00:45+00:00",
+    "event_id": "6188d451a2e0",
+    "sources": [
+     {
+      "title": "264 億參數 AI 模型壓縮到 4.8GB，MacBook Air 也能跑",
+      "summary": "一家AI新创公司成功将264亿参数的AI模型压缩至4.8GB。这使得MacBook Air等设备也能运行该模型。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/27/llm-zip/",
+      "published": "2026-12-27T05:00:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "North Korean hackers reportedly use AI and social engineering tactics to conduct cryptocurrency thefts, including a $6.3 billion Binance hack. At least five cryptocurrency exchanges were compromised before the high-profile attack.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "published": "2026-12-26T21:30:32+00:00",
+    "event_id": "1088c21ad796",
+    "sources": [
+     {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "North Korean hackers reportedly use AI and social engineering tactics to conduct cryptocurrency thefts, including a $6.3 billion Binance hack. At least five cryptocurrency exchanges were compromised before the high-profile attack.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26T21:30:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活",
+    "summary": "湖南超市店员作为数据采集员戴摄影机上班获得报酬，用于训练机器人。成千上万人参与这项新兴的AI训练数据收集工作。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
+    "published": "2026-12-27T06:00:05+00:00",
+    "event_id": "2c13b421ad4f",
+    "sources": [
+     {
+      "title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活",
+      "summary": "湖南超市店员作为数据采集员戴摄影机上班获得报酬，用于训练机器人。成千上万人参与这项新兴的AI训练数据收集工作。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
+      "published": "2026-12-27T06:00:05+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
+    "summary": "Europa lanza más cohetes que nunca en años recientes con más lanzadores y despegues anuales. Sin embargo, persisten problemas para cumplir los cronogramas planeados.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
+    "published": "2026-12-26T19:00:29+00:00",
+    "event_id": "3a6b264853b0",
+    "sources": [
+     {
+      "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
+      "summary": "Europa lanza más cohetes que nunca en años recientes con más lanzadores y despegues anuales. Sin embargo, persisten problemas para cumplir los cronogramas planeados.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
+      "published": "2026-12-26T19:00:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
