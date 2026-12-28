@@ -1,0 +1,729 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T14:44:41.934167+00:00",
+ "mode": "full",
+ "cost_usd": 0.05,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0193
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-27",
+  "articles": 33,
+  "uncompared_articles": 0,
+  "events": 28,
+  "cost_usd": 0.0174
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "tecnologia|america": [
+   {
+    "title": "Trump will not sign China export controls bill but says it will become law",
+    "summary": "Trump reverses pledge to sign China export controls bill, calling it 'bad and dangerous' for the US. He will allow it to become law without his signature.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+    "published": "2026-12-27T23:35:47+00:00",
+    "event_id": "e843ac425c9b",
+    "sources": [
+     {
+      "title": "Trump will not sign China export controls bill but says it will become law",
+      "summary": "Trump reverses pledge to sign China export controls bill, calling it 'bad and dangerous' for the US. He will allow it to become law without his signature.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "published": "2026-12-27T23:35:47+00:00"
+     },
+     {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Trump said he will not sign the bill limiting AI chip exports, citing damage to US-China relations. He will allow the legislation to advance without his signature.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T08:29:23+00:00"
+     },
+     {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "Trump warned Republicans that new chip export controls 'could end up, literally, in World War III.' He claimed the bill would make a Taiwan attack 'inevitable.'",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "summary": "",
+    "lang": "en",
+    "source": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "published": "2026-12-27T14:50:31+00:00",
+    "event_id": "7ae5d5093d75",
+    "sources": [
+     {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "lang": "en",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published": "2026-12-27T14:50:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "AI乳癌篩檢報告能否不經醫師判讀？美國FDA明年1月將審議自主判讀AI",
+    "summary": "美國FDA將於明年1月審議自主判讀乳癌篩檢報告的AI系統上市申請。該AI能否無需醫師複核直接完成診斷報告仍待決議。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181734",
+    "published": "2026-12-28T06:12:07+00:00",
+    "event_id": "b8719b57fc89",
+    "sources": [
+     {
+      "title": "AI乳癌篩檢報告能否不經醫師判讀？美國FDA明年1月將審議自主判讀AI",
+      "summary": "美國FDA將於明年1月審議自主判讀乳癌篩檢報告的AI系統上市申請。該AI能否無需醫師複核直接完成診斷報告仍待決議。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181734",
+      "published": "2026-12-28T06:12:07+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Meta警告iPhone、iPad遭惡意軟體攻擊，僅瀏覽惡意網站就可能感染",
+    "summary": "Meta警告運行舊版軟體的iPhone及iPad遭惡意軟體攻擊。用戶僅瀏覽入侵網站即可感染，無需下載應用或點擊任何內容。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181726",
+    "published": "2026-12-28T05:12:48+00:00",
+    "event_id": "5cf477c5f04b",
+    "sources": [
+     {
+      "title": "Meta警告iPhone、iPad遭惡意軟體攻擊，僅瀏覽惡意網站就可能感染",
+      "summary": "Meta警告運行舊版軟體的iPhone及iPad遭惡意軟體攻擊。用戶僅瀏覽入侵網站即可感染，無需下載應用或點擊任何內容。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181726",
+      "published": "2026-12-28T05:12:48+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
+    "summary": "US merchandise-trade deficit unexpectedly widened to a record in November. Surging imports of capital goods drove the increase in the trade imbalance.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record",
+    "published": "2026-12-28T13:32:37+00:00",
+    "event_id": "81e41ec007c0",
+    "sources": [
+     {
+      "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
+      "summary": "US merchandise-trade deficit unexpectedly widened to a record in November. Surging imports of capital goods drove the increase in the trade imbalance.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record",
+      "published": "2026-12-28T13:32:37+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Iberdrola reclama 330 millones a la mayor eléctrica de EE UU por financiación política opaca contra sus proyectos",
+    "summary": "Iberdrola reclama 330 millones a Avangrid por supuesta financiación opaca de organizaciones contra sus proyectos. Un juez federal solicita más información para continuar instruyendo la causa iniciada en 2024.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/companias/2026-12-28/iberdrola-reclama-330-millones-a-la-mayor-electrica-de-ee-uu-por-financiacion-politica-opaca-contra-sus-proyectos.html",
+    "published": "2026-12-28T04:15:00+00:00",
+    "event_id": "fb1cccd37653",
+    "sources": [
+     {
+      "title": "Iberdrola reclama 330 millones a la mayor eléctrica de EE UU por financiación política opaca contra sus proyectos",
+      "summary": "Iberdrola reclama 330 millones a Avangrid por supuesta financiación opaca de organizaciones contra sus proyectos. Un juez federal solicita más información para continuar instruyendo la causa iniciada en 2024.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-28/iberdrola-reclama-330-millones-a-la-mayor-electrica-de-ee-uu-por-financiacion-politica-opaca-contra-sus-proyectos.html",
+      "published": "2026-12-28T04:15:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "US attacks Havana naval base in escalation of pressure campaign",
+    "summary": "US military attacked a Havana naval base in an escalation of pressure against Cuba. Cuba condemned the strike as 'limited but completely unjustified.'",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+    "published": "2026-12-28T14:33:53+00:00",
+    "event_id": "70796d52b834",
+    "sources": [
+     {
+      "title": "US attacks Havana naval base in escalation of pressure campaign",
+      "summary": "US military attacked a Havana naval base in an escalation of pressure against Cuba. Cuba condemned the strike as 'limited but completely unjustified.'",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+      "published": "2026-12-28T14:33:53+00:00"
+     },
+     {
+      "title": "Cuba rompe relaciones con Estados Unidos tras el ataque militar en La Habana",
+      "summary": "Cuba rompe relaciones con Estados Unidos tras un ataque militar en La Habana. El ministro de Relaciones Exteriores ordena que el personal diplomático estadounidense abandone la isla.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
+      "published": "2026-12-28T14:13:50+00:00"
+     },
+     {
+      "title": "US strikes Cuba: What we know so far",
+      "summary": "The US conducted military strikes against Cuba. Details of the attack remain limited.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+      "published": "2026-12-28T12:30:11+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US attacks Havana naval base in escalation of pressure campaign",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "70796d52b834"
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "China puts brakes on infrastructure spending splurge",
+    "summary": "China is slowing infrastructure spending as the world's second-largest economy relies heavily on exports for growth. The investment slowdown reflects economic challenges amid trade pressures.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+    "published": "2026-12-28T05:00:02+00:00",
+    "event_id": "d0eee6c40ce4",
+    "sources": [
+     {
+      "title": "China puts brakes on infrastructure spending splurge",
+      "summary": "China is slowing infrastructure spending as the world's second-largest economy relies heavily on exports for growth. The investment slowdown reflects economic challenges amid trade pressures.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "published": "2026-12-28T05:00:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "India’s Factory Output Growth Hits Over One-Year Low in November",
+    "summary": "India's industrial production grew at its slowest pace in over a year in November, missing all economists' estimates. Fewer working days during the festive season contributed to the decline.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-factory-output-growth-hits-over-one-year-low-in-november",
+    "published": "2026-12-28T11:50:30+00:00",
+    "event_id": "77cc38e0d596",
+    "sources": [
+     {
+      "title": "India’s Factory Output Growth Hits Over One-Year Low in November",
+      "summary": "India's industrial production grew at its slowest pace in over a year in November, missing all economists' estimates. Fewer working days during the festive season contributed to the decline.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-factory-output-growth-hits-over-one-year-low-in-november",
+      "published": "2026-12-28T11:50:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bank of Israel Governor Yaron to Step Down by March",
+    "summary": "Bank of Israel Governor Amir Yaron announced he will step down by March after eight years leading the central bank. His tenure included navigating the Covid pandemic, elections, and economic challenges.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
+    "published": "2026-12-27T13:18:09+00:00",
+    "event_id": "1b581e3dd2a2",
+    "sources": [
+     {
+      "title": "Bank of Israel Governor Yaron to Step Down by March",
+      "summary": "Bank of Israel Governor Amir Yaron announced he will step down by March after eight years leading the central bank. His tenure included navigating the Covid pandemic, elections, and economic challenges.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
+      "published": "2026-12-27T13:18:09+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+    "summary": "Singapore charged Megaspeed, a cloud computing group, in the first criminal action against a firm suspected of aiding semiconductor smuggling to China. The indictment focuses on Nvidia chip transfers.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+    "published": "2026-12-28T05:54:20+00:00",
+    "event_id": "22805becd76b",
+    "sources": [
+     {
+      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "summary": "Singapore charged Megaspeed, a cloud computing group, in the first criminal action against a firm suspected of aiding semiconductor smuggling to China. The indictment focuses on Nvidia chip transfers.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+      "published": "2026-12-28T05:54:20+00:00"
+     },
+     {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "Singapore became the first country to charge Megaspeed in an Nvidia chip smuggling scandal. The firm faces scrutiny over alleged illegal chip transfers and an executive's relationship with Nvidia CEO Jensen Huang.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China’s top legislature begins reviewing first comprehensive AI law",
+    "summary": "China's top legislature began reviewing the country's first comprehensive national artificial intelligence law. The legislation aims to balance rapid technological advancement with regulatory oversight.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+    "published": "2026-12-28T09:55:47+00:00",
+    "event_id": "d4d7333acff1",
+    "sources": [
+     {
+      "title": "China’s top legislature begins reviewing first comprehensive AI law",
+      "summary": "China's top legislature began reviewing the country's first comprehensive national artificial intelligence law. The legislation aims to balance rapid technological advancement with regulatory oversight.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "published": "2026-12-28T09:55:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "關鍵零組件缺貨！上海微電子 DUV 設備今年恐僅產 5 台，追上 ASML 難上加難",
+    "summary": "上海微電子DUV設備今年恐僅產5台，追趕ASML困難重重。美國持續加強對中國半導體業的出口管制，限制先進晶片製造設備取得。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/28/component-shortages-china-top-duv-toolmaker/",
+    "published": "2026-12-28T09:51:52+00:00",
+    "event_id": "178f7ea00cb2",
+    "sources": [
+     {
+      "title": "關鍵零組件缺貨！上海微電子 DUV 設備今年恐僅產 5 台，追上 ASML 難上加難",
+      "summary": "上海微電子DUV設備今年恐僅產5台，追趕ASML困難重重。美國持續加強對中國半導體業的出口管制，限制先進晶片製造設備取得。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/28/component-shortages-china-top-duv-toolmaker/",
+      "published": "2026-12-28T09:51:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "中企抵制 Anthropic，理由是拆書掃描且對中國用戶設限",
+    "summary": "中企抵制美國AI企業Anthropic，指控其掃描書籍並對中國用戶設限。該公司在AI模型使用上存在差別對待現象。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/28/chinese-companies-boycott-anthropic-restrictions/",
+    "published": "2026-12-28T08:10:35+00:00",
+    "event_id": "ae1bc54c76d8",
+    "sources": [
+     {
+      "title": "中企抵制 Anthropic，理由是拆書掃描且對中國用戶設限",
+      "summary": "中企抵制美國AI企業Anthropic，指控其掃描書籍並對中國用戶設限。該公司在AI模型使用上存在差別對待現象。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/28/chinese-companies-boycott-anthropic-restrictions/",
+      "published": "2026-12-28T08:10:35+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "孟加拉金融業接連遭網攻，近半銀行一度暫停線上服務，傳出5家金融機構遭盜轉約433萬美元",
+    "summary": "孟加拉金融業近日遭網攻，約半數銀行一度暫停線上服務。4家銀行及1家行動金融服務業者遭盜轉約433萬美元，部分款項已追回。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181722",
+    "published": "2026-12-28T05:12:02+00:00",
+    "event_id": "d5e78a1a8fa3",
+    "sources": [
+     {
+      "title": "孟加拉金融業接連遭網攻，近半銀行一度暫停線上服務，傳出5家金融機構遭盜轉約433萬美元",
+      "summary": "孟加拉金融業近日遭網攻，約半數銀行一度暫停線上服務。4家銀行及1家行動金融服務業者遭盜轉約433萬美元，部分款項已追回。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181722",
+      "published": "2026-12-28T05:12:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
+    "summary": "新加坡馬來亞銀行線上銀行Maybank2u發生資安事件，138名客戶資金遭盜轉。該行已暫停網頁版服務並調整轉帳限額。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181721",
+    "published": "2026-12-28T04:12:26+00:00",
+    "event_id": "9486d2b4bdec",
+    "sources": [
+     {
+      "title": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
+      "summary": "新加坡馬來亞銀行線上銀行Maybank2u發生資安事件，138名客戶資金遭盜轉。該行已暫停網頁版服務並調整轉帳限額。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181721",
+      "published": "2026-12-28T04:12:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "輝達 RTX 5090 疑自韓大量流入中國，拆散熱器運裸板致韓顯卡飆上 1,600 萬韓圜",
+    "summary": "輝達RTX 5090高階顯卡疑自韓國大量流向中國，經拆解後作裸板銷售。韓國市場顯卡價格攀升至1600萬韓圜。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/28/nvidia-rtx-5090-smuggled-south-korea-china/",
+    "published": "2026-12-28T10:00:27+00:00",
+    "event_id": "98487b459e79",
+    "sources": [
+     {
+      "title": "輝達 RTX 5090 疑自韓大量流入中國，拆散熱器運裸板致韓顯卡飆上 1,600 萬韓圜",
+      "summary": "輝達RTX 5090高階顯卡疑自韓國大量流向中國，經拆解後作裸板銷售。韓國市場顯卡價格攀升至1600萬韓圜。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/28/nvidia-rtx-5090-smuggled-south-korea-china/",
+      "published": "2026-12-28T10:00:27+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Las pólizas de guerra se disparan ante la inseguridad en los mares y llegan hasta el 40% del valor de un barco",
+    "summary": "Los seguros marítimos se han disparado hasta el 40% del valor del barco debido a la inseguridad en los mares. Este encarecimiento de pólizas eleva el coste final de productos en todo el mundo.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/las-polizas-de-guerra-se-disparan-ante-la-inseguridad-en-los-mares-y-llegan-hasta-el-40-del-valor-de-un-barco.html",
+    "published": "2026-12-28T04:30:00+00:00",
+    "event_id": "7299af7bb034",
+    "sources": [
+     {
+      "title": "Las pólizas de guerra se disparan ante la inseguridad en los mares y llegan hasta el 40% del valor de un barco",
+      "summary": "Los seguros marítimos se han disparado hasta el 40% del valor del barco debido a la inseguridad en los mares. Este encarecimiento de pólizas eleva el coste final de productos en todo el mundo.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/las-polizas-de-guerra-se-disparan-ante-la-inseguridad-en-los-mares-y-llegan-hasta-el-40-del-valor-de-un-barco.html",
+      "published": "2026-12-28T04:30:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Las pólizas de guerra se disparan ante la inseguridad en los mares y llegan hasta el 40% del valor de un barco",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "7299af7bb034"
+   },
+   {
+    "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+    "summary": "Eurozone goods import prices from China have risen at an annual rate of approximately 10 percent for four consecutive months. This threatens Europe's traditional access to cheap Chinese goods.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+    "published": "2026-12-28T05:00:02+00:00",
+    "event_id": "96192ae4fd9a",
+    "sources": [
+     {
+      "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+      "summary": "Eurozone goods import prices from China have risen at an annual rate of approximately 10 percent for four consecutive months. This threatens Europe's traditional access to cheap Chinese goods.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+      "published": "2026-12-28T05:00:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+    "summary": "The EU will halt all liquefied natural gas imports from Russia starting January 1, 2025. The embargo will redirect Russian LNG supply toward Asia and create complex challenges for both Europe and Russia.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+    "published": "2026-12-28T09:28:48+00:00",
+    "event_id": "524f570d8867",
+    "sources": [
+     {
+      "title": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+      "summary": "The EU will halt all liquefied natural gas imports from Russia starting January 1, 2025. The embargo will redirect Russian LNG supply toward Asia and create complex challenges for both Europe and Russia.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+      "published": "2026-12-28T09:28:48+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "524f570d8867"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "summary": "Ousted Bangladeshi PM Sheikh Hasina vowed to attempt a return from exile despite facing a death sentence. The 79-year-old leader expressed determination to reclaim her position.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-28T10:58:53+00:00",
+    "event_id": "2bbc65165110",
+    "sources": [
+     {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Ousted Bangladeshi PM Sheikh Hasina vowed to attempt a return from exile despite facing a death sentence. The 79-year-old leader expressed determination to reclaim her position.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T10:58:53+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "2bbc65165110"
+   },
+   {
+    "title": "泰國25名參議員涉選舉串謀 最高法院下令停職",
+    "summary": "泰國最高法院下令25名涉嫌串謀操縱參議院選舉的現任參議員停止履行職務。選舉委員會9月指控該案涉及77人，將全案移送司法程序。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612280252.aspx",
+    "published": "2026-12-28T10:56:35+00:00",
+    "event_id": "a5767172ab70",
+    "sources": [
+     {
+      "title": "泰國25名參議員涉選舉串謀 最高法院下令停職",
+      "summary": "泰國最高法院下令25名涉嫌串謀操縱參議院選舉的現任參議員停止履行職務。選舉委員會9月指控該案涉及77人，將全案移送司法程序。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612280252.aspx",
+      "published": "2026-12-28T10:56:35+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "summary": "Israeli military killed a senior Hezbollah military wing member in Mount Lebanon near Beirut on Saturday. It marks the closest Israeli attack to the Lebanese capital.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "published": "2026-12-27T14:56:47+00:00",
+    "event_id": "9f92ca6717ab",
+    "sources": [
+     {
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "summary": "Israeli military killed a senior Hezbollah military wing member in Mount Lebanon near Beirut on Saturday. It marks the closest Israeli attack to the Lebanese capital.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "published": "2026-12-27T14:56:47+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "9f92ca6717ab"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "summary": "Serbia's student-led movement achieved victory in the presidential election with candidate Radomir Saičić securing 83.7% of the vote. Preliminary data from pollster CRTA confirmed the result.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-28T03:10:33+00:00",
+    "event_id": "8006ee1c180b",
+    "sources": [
+     {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Serbia's student-led movement achieved victory in the presidential election with candidate Radomir Saičić securing 83.7% of the vote. Preliminary data from pollster CRTA confirmed the result.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:10:33+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Serbia's student-led movement declares victory in presidential election",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "8006ee1c180b"
+   },
+   {
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "summary": "Ukraine conducted a strike on Russia using only Ukrainian-made ballistic and cruise missiles, President Zelensky reported. Ukraine achieved its goal of operationalizing homemade ballistic missiles before year-end.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-27T23:05:52+00:00",
+    "event_id": "66ac60b62caa",
+    "sources": [
+     {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine conducted a strike on Russia using only Ukrainian-made ballistic and cruise missiles, President Zelensky reported. Ukraine achieved its goal of operationalizing homemade ballistic missiles before year-end.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T23:05:52+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "previous_date": "2026-12-27",
+    "previous_event_id": "66ac60b62caa"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "既有生成式AI系統得加上「機器看得懂」的標記，歐盟AI內容標記寬限期12月2日屆滿",
+    "summary": "歐盟要求生成式AI供應商為AI生成內容加上機器辨識標記，12月2日寬限期已屆滿。供應商需提供偵測工具幫助辨識AI生成或修改內容。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181732",
+    "published": "2026-12-28T06:12:18+00:00",
+    "event_id": "c5a7244a0474",
+    "sources": [
+     {
+      "title": "既有生成式AI系統得加上「機器看得懂」的標記，歐盟AI內容標記寬限期12月2日屆滿",
+      "summary": "歐盟要求生成式AI供應商為AI生成內容加上機器辨識標記，12月2日寬限期已屆滿。供應商需提供偵測工具幫助辨識AI生成或修改內容。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181732",
+      "published": "2026-12-28T06:12:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El ataque a la DGT ha dejado las ayudas del Plan Auto+ en el aire: los concesionarios no esperan matriculaciones \"hasta el 7 de enero\"",
+    "summary": "El ataque a la DGT paraliza el sistema de matriculación de vehículos en España. Los concesionarios no esperan poder registrar coches hasta el 7 de enero.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/movilidad/ataque-a-dgt-ha-dejado-ayudas-plan-auto-aire-concesionarios-no-esperan-matriculaciones-7-enero",
+    "published": "2026-12-28T12:17:20+00:00",
+    "event_id": "69aebfafb31c",
+    "sources": [
+     {
+      "title": "El ataque a la DGT ha dejado las ayudas del Plan Auto+ en el aire: los concesionarios no esperan matriculaciones \"hasta el 7 de enero\"",
+      "summary": "El ataque a la DGT paraliza el sistema de matriculación de vehículos en España. Los concesionarios no esperan poder registrar coches hasta el 7 de enero.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/movilidad/ataque-a-dgt-ha-dejado-ayudas-plan-auto-aire-concesionarios-no-esperan-matriculaciones-7-enero",
+      "published": "2026-12-28T12:17:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "summary": "Mobile carrier Vodafone announced a December 22 cyberattack compromised 'limited information about some customers.' The breach's full scope remains under investigation.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "published": "2026-12-27T17:18:49+00:00",
+    "event_id": "740459231b16",
+    "sources": [
+     {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary": "Mobile carrier Vodafone announced a December 22 cyberattack compromised 'limited information about some customers.' The breach's full scope remains under investigation.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "published": "2026-12-27T17:18:49+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
