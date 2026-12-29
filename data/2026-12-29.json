@@ -1,0 +1,591 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:52:37.845038+00:00",
+ "mode": "full",
+ "cost_usd": 0.043,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0182
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-28",
+  "articles": 27,
+  "uncompared_articles": 0,
+  "events": 22,
+  "cost_usd": 0.014
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+    "summary": "China Vanke's shares fell to record lows as the company announced a $1.9 billion debt restructuring plan. The property developer faces significant financial challenges amid sector struggles.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+    "published": null,
+    "event_id": "4518a5b3a00d",
+    "sources": [
+     {
+      "title": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+      "summary": "China Vanke's shares fell to record lows as the company announced a $1.9 billion debt restructuring plan. The property developer faces significant financial challenges amid sector struggles.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+    "summary": "Chinese stock markets experienced a severe technology sell-off in 2026, with the CSI 300 index on track for its worst annual decline since the pandemic. The downturn reflects broader sector volatility.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+    "published": "2026-12-29T01:00:01+00:00",
+    "event_id": "a6c5c613fa65",
+    "sources": [
+     {
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "summary": "Chinese stock markets experienced a severe technology sell-off in 2026, with the CSI 300 index on track for its worst annual decline since the pandemic. The downturn reflects broader sector volatility.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "published": "2026-12-29T01:00:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Ito-Yokado to sell 90% stake in China business to local retailer",
+    "summary": "Japanese retailer Ito-Yokado agreed to sell its 90% stake in its China business to a local retailer. The move marks the company's significant retreat from the Chinese market.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
+    "published": null,
+    "event_id": "94ba1b82912d",
+    "sources": [
+     {
+      "title": "Ito-Yokado to sell 90% stake in China business to local retailer",
+      "summary": "Japanese retailer Ito-Yokado agreed to sell its 90% stake in its China business to a local retailer. The move marks the company's significant retreat from the Chinese market.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Italy’s Senate Passes Meloni’s Final Budget Ahead of Elections",
+    "summary": "Italy's Senate approved Prime Minister Giorgia Meloni's 2027 budget, enabling tax breaks and incentives. The approval comes ahead of next year's general election.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-s-senate-passes-meloni-s-final-budget-ahead-of-elections",
+    "published": "2026-12-29T12:19:44+00:00",
+    "event_id": "8d2968f13f26",
+    "sources": [
+     {
+      "title": "Italy’s Senate Passes Meloni’s Final Budget Ahead of Elections",
+      "summary": "Italy's Senate approved Prime Minister Giorgia Meloni's 2027 budget, enabling tax breaks and incentives. The approval comes ahead of next year's general election.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-s-senate-passes-meloni-s-final-budget-ahead-of-elections",
+      "published": "2026-12-29T12:19:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+    "summary": "Gibraltar's new leader refused to negotiate sovereignty with Spain, maintaining the territory's British status. The issue remains highly sensitive for Spain's political right.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+    "published": "2026-12-29T05:00:12+00:00",
+    "event_id": "ecd9b544e221",
+    "sources": [
+     {
+      "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+      "summary": "Gibraltar's new leader refused to negotiate sovereignty with Spain, maintaining the territory's British status. The issue remains highly sensitive for Spain's political right.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+      "published": "2026-12-29T05:00:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "summary": "Russian President Putin admitted a Russian cruise missile entered Finnish airspace, blaming technical error after a call with Finnish President Alexander Stubb. The incident highlighted ongoing tensions in the region.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-28T20:03:17+00:00",
+    "event_id": "4114709380bb",
+    "sources": [
+     {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "Russian President Putin admitted a Russian cruise missile entered Finnish airspace, blaming technical error after a call with Finnish President Alexander Stubb. The incident highlighted ongoing tensions in the region.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T20:03:17+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+    "summary": "Russian attacks killed three people in Ukraine's Zaporizhzhia region before a planned prisoner exchange of 700 each. Ukraine warned of another major assault threat before New Year's truce.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+    "published": "2026-12-29T13:11:16+00:00",
+    "event_id": "1e0611ec0ac5",
+    "sources": [
+     {
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "summary": "Russian attacks killed three people in Ukraine's Zaporizhzhia region before a planned prisoner exchange of 700 each. Ukraine warned of another major assault threat before New Year's truce.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+      "published": "2026-12-29T13:11:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Turkey Plans to Curb Fuel Tax Hikes to Ease Price Pressures",
+    "summary": "Turkey plans to forgo a special-consumption tax hike on fuel to ease inflationary pressure. The measure aims to provide relief amid elevated price pressures.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-plans-to-curb-fuel-tax-hikes-to-ease-price-pressures",
+    "published": "2026-12-29T09:00:48+00:00",
+    "event_id": "b1ec937b9bf6",
+    "sources": [
+     {
+      "title": "Turkey Plans to Curb Fuel Tax Hikes to Ease Price Pressures",
+      "summary": "Turkey plans to forgo a special-consumption tax hike on fuel to ease inflationary pressure. The measure aims to provide relief amid elevated price pressures.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-plans-to-curb-fuel-tax-hikes-to-ease-price-pressures",
+      "published": "2026-12-29T09:00:48+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "European IPOs buck global trend to shrink in 2026",
+    "summary": "European IPOs bucked global downturn trends in 2026 as many candidates shifted plans due to volatile geopolitics and turmoil in sectors like software and defense. Market uncertainty reshaped capital market activity.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+    "published": "2026-12-29T05:00:12+00:00",
+    "event_id": "77af2c0e8dc7",
+    "sources": [
+     {
+      "title": "European IPOs buck global trend to shrink in 2026",
+      "summary": "European IPOs bucked global downturn trends in 2026 as many candidates shifted plans due to volatile geopolitics and turmoil in sectors like software and defense. Market uncertainty reshaped capital market activity.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+      "published": "2026-12-29T05:00:12+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Brazil’s corporate defaults reach highest level in a decade",
+    "summary": "Brazil's corporate defaults reached their highest level in a decade due to elevated interest rates pressuring companies. The economic environment has strained corporate finances significantly.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+    "published": "2026-12-29T11:00:02+00:00",
+    "event_id": "4dbab14f93ac",
+    "sources": [
+     {
+      "title": "Brazil’s corporate defaults reach highest level in a decade",
+      "summary": "Brazil's corporate defaults reached their highest level in a decade due to elevated interest rates pressuring companies. The economic environment has strained corporate finances significantly.",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+      "published": "2026-12-29T11:00:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+    "summary": "Mexico's central bank lost its most outspoken hawk amid credibility concerns about policymakers' commitment to returning inflation to target. Investor confidence in the institution has weakened.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount",
+    "published": "2026-12-29T12:10:29+00:00",
+    "event_id": "98b4a1edee03",
+    "sources": [
+     {
+      "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+      "summary": "Mexico's central bank lost its most outspoken hawk amid credibility concerns about policymakers' commitment to returning inflation to target. Investor confidence in the institution has weakened.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount",
+      "published": "2026-12-29T12:10:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US takes record share of private capital fundraising despite Trump turbulence",
+    "summary": "U.S.-based funds received over three-fifths of new private capital allocations in 2026 despite Trump administration turbulence. American dominance in private capital markets remained strong.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+    "published": "2026-12-29T11:00:02+00:00",
+    "event_id": "14bdcb6194ba",
+    "sources": [
+     {
+      "title": "US takes record share of private capital fundraising despite Trump turbulence",
+      "summary": "U.S.-based funds received over three-fifths of new private capital allocations in 2026 despite Trump administration turbulence. American dominance in private capital markets remained strong.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+      "published": "2026-12-29T11:00:02+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
+    "summary": "The U.S. merchandise-trade deficit unexpectedly widened to a record in November as capital goods imports surged. The gap reflects persistent trade imbalances affecting the economy.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record",
+    "published": "2026-12-28T13:32:37+00:00",
+    "event_id": "81e41ec007c0",
+    "sources": [
+     {
+      "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
+      "summary": "The U.S. merchandise-trade deficit unexpectedly widened to a record in November as capital goods imports surged. The gap reflects persistent trade imbalances affecting the economy.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record",
+      "published": "2026-12-28T13:32:37+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-28",
+    "previous_event_id": "81e41ec007c0"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "summary": "The U.N. Security Council convened an emergency meeting following widespread international condemnation of U.S. strikes against Cuba. The action divided opinion on Capitol Hill amid diplomatic tensions.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "published": "2026-12-29T11:20:54+00:00",
+    "event_id": "70796d52b834",
+    "sources": [
+     {
+      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "summary": "The U.N. Security Council convened an emergency meeting following widespread international condemnation of U.S. strikes against Cuba. The action divided opinion on Capitol Hill amid diplomatic tensions.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "published": "2026-12-29T11:20:54+00:00"
+     },
+     {
+      "title": "World leaders intensify condemnation of US strikes on Cuba",
+      "summary": "World leaders intensified condemnation of U.S. strikes on Cuba, with British Prime Minister Andy Burnham stating London cannot support the American attack. International opposition to the action has grown.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+      "published": "2026-12-29T12:55:57+00:00"
+     },
+     {
+      "title": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+      "summary": "La Unión Europea expresó preocupación por el ataque a Cuba, pero evitó confrontación directa con Trump. Eslovaquia rechazó firmar un comunicado que no mencionara explícitamente a Estados Unidos.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+      "published": "2026-12-29T08:52:12+00:00"
+     },
+     {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats pushed a war powers measure after Trump's Cuba strikes, expressing dissatisfaction with the administration's justification and threatening to curb military funding. Congressional oversight tensions escalated.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T01:41:10+00:00"
+     },
+     {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "summary": "The BBC's Tom Bateman explained developments following U.S. strikes on a Cuban military base early Monday. The attack prompted international response and strategic reassessment.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T01:01:47+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "previous_date": "2026-12-28",
+    "previous_event_id": "70796d52b834"
+   },
+   {
+    "title": "王毅谴责美国空袭古巴 同时称中美关系具“历史性”",
+    "summary": "中国外交部长王毅谴责美国空袭古巴，同时称今年为中美关系",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/王毅谴责美国空袭古巴-同时称中美关系具-历史性/a-80312982?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-29T12:04:00+00:00",
+    "event_id": "a90d2bd09d8a",
+    "sources": [
+     {
+      "title": "王毅谴责美国空袭古巴 同时称中美关系具“历史性”",
+      "summary": "中国外交部长王毅谴责美国空袭古巴，同时称今年为中美关系",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/王毅谴责美国空袭古巴-同时称中美关系具-历史性/a-80312982?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-29T12:04:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+    "summary": "特朗普在谈论芯片法案时将台湾称为中国一部分，台湾外交部驳斥此言论。台湾强调与北京互不隶属，表示特朗普言论无助于台北与华盛顿合作。",
+    "lang": "zh",
+    "source": "纽约时报中文网",
+    "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+    "published": "2026-12-29T01:14:06+00:00",
+    "event_id": "ff5dae6cb68d",
+    "sources": [
+     {
+      "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+      "summary": "特朗普在谈论芯片法案时将台湾称为中国一部分，台湾外交部驳斥此言论。台湾强调与北京互不隶属，表示特朗普言论无助于台北与华盛顿合作。",
+      "lang": "zh",
+      "source": "纽约时报中文网",
+      "url": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+      "published": "2026-12-29T01:14:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "韓國會通過擴大海外反海盜任務範圍 更靠近荷莫茲海峽",
+    "summary": "韩国国会通过延长海军反海盗清海部队海外部署期限并扩大行动范围至阿曼南方海域。此举使韩国军事存在更接近荷莫茲海峡。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612290298.aspx",
+    "published": "2026-12-29T11:35:11+00:00",
+    "event_id": "b7f600d92800",
+    "sources": [
+     {
+      "title": "韓國會通過擴大海外反海盜任務範圍 更靠近荷莫茲海峽",
+      "summary": "韩国国会通过延长海军反海盗清海部队海外部署期限并扩大行动范围至阿曼南方海域。此举使韩国军事存在更接近荷莫茲海峡。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612290298.aspx",
+      "published": "2026-12-29T11:35:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "summary": "Former Prime Minister Hasina's failed homecoming attempt exposed India's risky political bet on Bangladesh's Awami League and strained bilateral relations. The incident highlights India's complicated position in regional politics.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-29T00:02:30+00:00",
+    "event_id": "2bbc65165110",
+    "sources": [
+     {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Former Prime Minister Hasina's failed homecoming attempt exposed India's risky political bet on Bangladesh's Awami League and strained bilateral relations. The incident highlights India's complicated position in regional politics.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T00:02:30+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-28",
+    "previous_event_id": "2bbc65165110"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "summary": "President Trump refused to sign a bill tightening AI export controls limiting China's access to advanced chips but allowed it to become law. The approach reflects his complex stance on trade policy.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "published": "2026-12-28T15:13:10+00:00",
+    "event_id": "e843ac425c9b",
+    "sources": [
+     {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Trump refused to sign a bill tightening AI export controls limiting China's access to advanced chips but allowed it to become law. The approach reflects his complex stance on trade policy.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00"
+     },
+     {
+      "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+      "summary": "特朗普表态拒绝签署国会通过的芯片出口管制法案但不会否决。他强调美中关系与农民利益优先，引发外界对台湾是否被当作谈判筹码的担忧。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T05:47:49+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "previous_date": "2026-12-28",
+    "previous_event_id": "e843ac425c9b"
+   },
+   {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "Anthropic removed an intrusive module from Claude Desktop app that silently gathered device information from users. The action followed widespread criticism about privacy violations in the AI tool.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "published": "2026-12-29T11:11:29+00:00",
+    "event_id": "ae1bc54c76d8",
+    "sources": [
+     {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic removed an intrusive module from Claude Desktop app that silently gathered device information from users. The action followed widespread criticism about privacy violations in the AI tool.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published": "2026-12-29T11:11:29+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Anthropic removes Claude feature that silently scanned your devices",
+    "previous_date": "2026-12-28",
+    "previous_event_id": "ae1bc54c76d8"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "summary": "Singapore charged Megaspeed, the company linked to the Nvidia scandal, over the alleged illegal transfer of approximately $162 million in servers containing Nvidia chips. The case involves serious technology sector violations.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "published": "2026-12-28T21:24:37+00:00",
+    "event_id": "22805becd76b",
+    "sources": [
+     {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "Singapore charged Megaspeed, the company linked to the Nvidia scandal, over the alleged illegal transfer of approximately $162 million in servers containing Nvidia chips. The case involves serious technology sector violations.",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "published": "2026-12-28T21:24:37+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-28",
+    "previous_event_id": "22805becd76b"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "summary": "Springer Nature's websites including Nature and BioMed Central remained offline for three days following a cyberattack detected on December 24th. The incident disrupted access to major scientific publishing platforms.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "published": "2026-12-28T15:46:39+00:00",
+    "event_id": "64c11c067fd0",
+    "sources": [
+     {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary": "Springer Nature's websites including Nature and BioMed Central remained offline for three days following a cyberattack detected on December 24th. The incident disrupted access to major scientific publishing platforms.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "published": "2026-12-28T15:46:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
