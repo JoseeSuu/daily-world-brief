@@ -1,0 +1,796 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T13:03:15.897577+00:00",
+ "mode": "full",
+ "cost_usd": 0.046,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0184
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-29",
+  "articles": 36,
+  "uncompared_articles": 0,
+  "events": 31,
+  "cost_usd": 0.0143
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|europa": [
+   {
+    "title": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+    "summary": "El precio medio del metro cuadrado en España alcanza 2.177 euros, máximo histórico según Tinsa, superando los de la burbuja inmobiliaria anterior.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+    "published": "2026-12-30T04:30:01+00:00",
+    "event_id": "d0f036139c3d",
+    "sources": [
+     {
+      "title": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+      "summary": "El precio medio del metro cuadrado en España alcanza 2.177 euros, máximo histórico según Tinsa, superando los de la burbuja inmobiliaria anterior.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+      "published": "2026-12-30T04:30:01+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
+    "summary": "La tasa de ahorro de los hogares cae al 9,9%, nivel más bajo desde 2022, mientras el gasto familiar crece al 7,2%, muy por encima del crecimiento de ingresos.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
+    "published": "2026-12-30T10:47:20+00:00",
+    "event_id": "88c938220fd9",
+    "sources": [
+     {
+      "title": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
+      "summary": "La tasa de ahorro de los hogares cae al 9,9%, nivel más bajo desde 2022, mientras el gasto familiar crece al 7,2%, muy por encima del crecimiento de ingresos.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
+      "published": "2026-12-30T10:47:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Spanish Inflation Slows to Nine-Month Low in Final 2026 Take",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
+    "published": "2026-12-30T08:00:00+00:00",
+    "event_id": "1479cce77d4a",
+    "sources": [
+     {
+      "title": "Spanish Inflation Slows to Nine-Month Low in Final 2026 Take",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026",
+      "published": "2026-12-30T08:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "UK House Prices End 2026 With Another Fall, Nationwide Says",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/uk-house-prices-end-2026-with-another-decline-nationwide-says",
+    "published": "2026-12-30T07:15:43+00:00",
+    "event_id": "080809c727b4",
+    "sources": [
+     {
+      "title": "UK House Prices End 2026 With Another Fall, Nationwide Says",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/uk-house-prices-end-2026-with-another-decline-nationwide-says",
+      "published": "2026-12-30T07:15:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts",
+    "published": "2026-12-29T16:22:52+00:00",
+    "event_id": "c51d46b2f91c",
+    "sources": [
+     {
+      "title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts",
+      "published": "2026-12-29T16:22:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "歐盟停購俄羅斯天然氣考驗適應韌性 俄轉向亞洲市場",
+    "summary": "欧盟将于2027年停止进口俄罗斯液化天然气，考验欧洲能源转型适应力，同时促使俄国寻求新的亚洲市场。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202612300282.aspx",
+    "published": "2026-12-30T11:16:32+00:00",
+    "event_id": "ef427f4148a4",
+    "sources": [
+     {
+      "title": "歐盟停購俄羅斯天然氣考驗適應韌性 俄轉向亞洲市場",
+      "summary": "欧盟将于2027年停止进口俄罗斯液化天然气，考验欧洲能源转型适应力，同时促使俄国寻求新的亚洲市场。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202612300282.aspx",
+      "published": "2026-12-30T11:16:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+    "published": "2026-12-30T10:00:32+00:00",
+    "event_id": "582e96069b55",
+    "sources": [
+     {
+      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+      "published": "2026-12-30T10:00:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+    "published": "2026-12-30T05:12:39+00:00",
+    "event_id": "7a79562df5dc",
+    "sources": [
+     {
+      "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+      "published": "2026-12-30T05:12:39+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Pakistan Economy Beats Growth Forecast as Recovery Builds",
+    "summary": "",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/pakistan-economy-grows-faster-than-expected-as-recovery-builds",
+    "published": "2026-12-30T09:43:59+00:00",
+    "event_id": "df463975c968",
+    "sources": [
+     {
+      "title": "Pakistan Economy Beats Growth Forecast as Recovery Builds",
+      "summary": "",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/pakistan-economy-grows-faster-than-expected-as-recovery-builds",
+      "published": "2026-12-30T09:43:59+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+    "summary": "",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
+    "published": null,
+    "event_id": "abf4ed422f22",
+    "sources": [
+     {
+      "title": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+      "summary": "",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "BYD and Chinese EV stocks rally on Beijing's new subsidies",
+    "summary": "",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
+    "published": null,
+    "event_id": "cdb2237c143b",
+    "sources": [
+     {
+      "title": "BYD and Chinese EV stocks rally on Beijing's new subsidies",
+      "summary": "",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Tariff fears drive record traffic at critical US port for Asian imports",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
+    "published": "2026-12-30T05:00:13+00:00",
+    "event_id": "693f8a0e1888",
+    "sources": [
+     {
+      "title": "Tariff fears drive record traffic at critical US port for Asian imports",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
+      "published": "2026-12-30T05:00:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US solar industry fights back against Trump’s renewables crackdown",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+    "published": "2026-12-30T11:00:03+00:00",
+    "event_id": "abde9f200ddc",
+    "sources": [
+     {
+      "title": "US solar industry fights back against Trump’s renewables crackdown",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+      "published": "2026-12-30T11:00:03+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Brazil’s corporate defaults reach highest level in a decade",
+    "summary": "",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+    "published": "2026-12-29T11:00:02+00:00",
+    "event_id": "4dbab14f93ac",
+    "sources": [
+     {
+      "title": "Brazil’s corporate defaults reach highest level in a decade",
+      "summary": "",
+      "lang": "en",
+      "source": "FT Global Economy",
+      "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+      "published": "2026-12-29T11:00:02+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-29",
+    "previous_event_id": "4dbab14f93ac"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio",
+    "summary": "Turquía comunica que misiles rusos S-400 han salido de su territorio, abriendo puerta al fin de sanciones estadounidenses contra Ankara.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
+    "published": "2026-12-30T10:43:15+00:00",
+    "event_id": "d8ee0e30b67f",
+    "sources": [
+     {
+      "title": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio",
+      "summary": "Turquía comunica que misiles rusos S-400 han salido de su territorio, abriendo puerta al fin de sanciones estadounidenses contra Ankara.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
+      "published": "2026-12-30T10:43:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "summary": "",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T11:29:11+00:00",
+    "event_id": "1e0611ec0ac5",
+    "sources": [
+     {
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T11:29:11+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "previous_date": "2026-12-29",
+    "previous_event_id": "1e0611ec0ac5"
+   },
+   {
+    "title": "普京称俄导弹“误入”芬兰领空且事件系“意外”",
+    "summary": "俄总统普京承认俄导弹进入芬兰领空属意外事件，称系技术故障所致，分析人士认为这是避免与北约关系升级的举措。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/普京称俄导弹-误入-芬兰领空且事件系-意外/a-80316499?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-29T16:19:00+00:00",
+    "event_id": "4114709380bb",
+    "sources": [
+     {
+      "title": "普京称俄导弹“误入”芬兰领空且事件系“意外”",
+      "summary": "俄总统普京承认俄导弹进入芬兰领空属意外事件，称系技术故障所致，分析人士认为这是避免与北约关系升级的举措。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/普京称俄导弹-误入-芬兰领空且事件系-意外/a-80316499?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-29T16:19:00+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2026-12-29",
+    "previous_event_id": "4114709380bb"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+    "summary": "",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+    "published": "2026-12-30T12:31:11+00:00",
+    "event_id": "70796d52b834",
+    "sources": [
+     {
+      "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+      "summary": "",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+      "published": "2026-12-30T12:31:11+00:00"
+     },
+     {
+      "title": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
+      "summary": "Cuba aumenta vigilancia domiciliaria y detenciones de activistas tras ataques estadounidenses, según denuncian organizaciones de derechos humanos.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
+      "published": "2026-12-29T20:32:58+00:00"
+     },
+     {
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "summary": "",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T07:34:28+00:00"
+     },
+     {
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "summary": "",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "published": "2026-12-30T12:19:32+00:00"
+     },
+     {
+      "title": "美古大使在安理會激辯 英法罕見不挺華府",
+      "summary": "联合国安理会紧急会议上美国遭批评，英法罕见反对华府，中俄与古巴谴责美国空袭古巴。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/美古大使在安理會激辯-英法罕見不挺華府/a-80318109?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-30T04:05:00+00:00"
+     },
+     {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published": "2026-12-29T23:24:45+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Cuba's president says he will not 'kneel before the empire' after US strikes",
+    "previous_date": "2026-12-29",
+    "previous_event_id": "70796d52b834"
+   },
+   {
+    "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+    "summary": "Trump busca bloquear la resolución de Poderes de Guerra en el Congreso para mantener poder presidencial sobre envío de tropas.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+    "published": "2026-12-30T09:30:00+00:00",
+    "event_id": "127e0cabbf71",
+    "sources": [
+     {
+      "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+      "summary": "Trump busca bloquear la resolución de Poderes de Guerra en el Congreso para mantener poder presidencial sobre envío de tropas.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+      "published": "2026-12-30T09:30:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+    "summary": "",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+    "published": "2026-12-30T11:52:14+00:00",
+    "event_id": "a0d39b644b13",
+    "sources": [
+     {
+      "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+      "summary": "",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+      "published": "2026-12-30T11:52:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China making strides in options for invading Taiwan, Pentagon report says",
+    "summary": "",
+    "lang": "en",
+    "source": "Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+    "published": "2026-12-30T07:29:00+00:00",
+    "event_id": "6e412db55753",
+    "sources": [
+     {
+      "title": "China making strides in options for invading Taiwan, Pentagon report says",
+      "summary": "",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+      "published": "2026-12-30T07:29:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+    "summary": "蒙古认定11岁男童为藏传佛教最高领袖，北京对此表示不满，该男童为达赖喇嘛2023年认定的转世灵童。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-30T03:29:58+00:00",
+    "event_id": "69fe8128bc85",
+    "sources": [
+     {
+      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+      "summary": "蒙古认定11岁男童为藏传佛教最高领袖，北京对此表示不满，该男童为达赖喇嘛2023年认定的转世灵童。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:29:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+    "summary": "",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+    "published": "2026-12-30T10:53:25+00:00",
+    "event_id": "2bbc65165110",
+    "sources": [
+     {
+      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+      "summary": "",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+      "published": "2026-12-30T10:53:25+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2026-12-29",
+    "previous_event_id": "2bbc65165110"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "Seoul claims North Korea stole record $7 billion in cryptocurrency in 2026",
+    "summary": "",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/30/seoul-claims-north-korea-stole-record-7-billion-in-cryptocurrency-in-2026_6816229_4.html",
+    "published": "2026-12-30T11:29:44+00:00",
+    "event_id": "94896be2e654",
+    "sources": [
+     {
+      "title": "Seoul claims North Korea stole record $7 billion in cryptocurrency in 2026",
+      "summary": "",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/30/seoul-claims-north-korea-stole-record-7-billion-in-cryptocurrency-in-2026_6816229_4.html",
+      "published": "2026-12-30T11:29:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+    "summary": "英国金融时报披露中国公司去年非法贩售受管制辉达晶片，该公司利用相关资金与计算资源开展业务。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+    "published": "2026-12-30T10:00:04+00:00",
+    "event_id": "22805becd76b",
+    "sources": [
+     {
+      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+      "summary": "英国金融时报披露中国公司去年非法贩售受管制辉达晶片，该公司利用相关资金与计算资源开展业务。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+      "published": "2026-12-30T10:00:04+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+    "previous_date": "2026-12-29",
+    "previous_event_id": "22805becd76b"
+   },
+   {
+    "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+    "summary": "MyData系统458986户户籍资料可能遭不当下载，内政部表示民众可申请变更身分证字号。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
+    "published": "2026-12-30T10:10:10+00:00",
+    "event_id": "3aff5f870b61",
+    "sources": [
+     {
+      "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+      "summary": "MyData系统458986户户籍资料可能遭不当下载，内政部表示民众可申请变更身分证字号。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
+      "published": "2026-12-30T10:10:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "小米發布新一代通用機器人模型，擬近期全面開源",
+    "summary": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2，计划近期全面开源。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
+    "published": "2026-12-30T09:00:47+00:00",
+    "event_id": "d83ef2afb7ed",
+    "sources": [
+     {
+      "title": "小米發布新一代通用機器人模型，擬近期全面開源",
+      "summary": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2，计划近期全面开源。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
+      "published": "2026-12-30T09:00:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
+    "summary": "研究机构预测高通2027年Android手机晶片营收将降至110亿美元，受苹果自研数据机影响。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/",
+    "published": "2026-12-30T09:10:51+00:00",
+    "event_id": "f9c171412b94",
+    "sources": [
+     {
+      "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
+      "summary": "研究机构预测高通2027年Android手机晶片营收将降至110亿美元，受苹果自研数据机影响。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/",
+      "published": "2026-12-30T09:10:51+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+    "summary": "招聘平台iCIMS遭入侵自12月17日暂停服务，预计明年1月初分批恢复，部分客户恐无法使用一个月。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181804",
+    "published": "2026-12-30T03:12:31+00:00",
+    "event_id": "c459df4f941e",
+    "sources": [
+     {
+      "title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+      "summary": "招聘平台iCIMS遭入侵自12月17日暂停服务，预计明年1月初分批恢复，部分客户恐无法使用一个月。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181804",
+      "published": "2026-12-30T03:12:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "SpaceX ya tiene un plan para llevar internet a la Luna: se llama Lunarlink y ha pedido permiso para desplegar 605 satélites",
+    "summary": "SpaceX solicita permiso para desplegar 605 satélites lunares en su proyecto Lunarlink, sistema de comunicaciones inspirado en Starlink.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
+    "published": "2026-12-30T09:39:19+00:00",
+    "event_id": "5b38596e265f",
+    "sources": [
+     {
+      "title": "SpaceX ya tiene un plan para llevar internet a la Luna: se llama Lunarlink y ha pedido permiso para desplegar 605 satélites",
+      "summary": "SpaceX solicita permiso para desplegar 605 satélites lunares en su proyecto Lunarlink, sistema de comunicaciones inspirado en Starlink.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
+      "published": "2026-12-30T09:39:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "summary": "",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "published": "2026-12-30T00:02:26+00:00",
+    "event_id": "fe00794231f4",
+    "sources": [
+     {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "",
+      "lang": "en",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T00:02:26+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
