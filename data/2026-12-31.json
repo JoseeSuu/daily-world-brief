@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T13:23:48.016555+00:00",
+ "mode": "full",
+ "cost_usd": 0.0459,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0183
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2026-12-30",
+  "articles": 33,
+  "uncompared_articles": 0,
+  "events": 30,
+  "cost_usd": 0.0156
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|america": [
+   {
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "summary": "Trump signed legislation banning Chinese cars from the US market. The measure addresses national security concerns and protects American manufacturing jobs.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T07:20:23+00:00",
+    "event_id": "4cde75a1bd59",
+    "sources": [
+     {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "Trump signed legislation banning Chinese cars from the US market. The measure addresses national security concerns and protects American manufacturing jobs.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T07:20:23+00:00"
+     },
+     {
+      "title": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+      "summary": "Trump cierra el mercado estadounidense a vehículos chinos hasta 2042, medida prorrogable indefinidamente. La prohibición intensifica tensiones comerciales con Pekín y protege fabricantes estadounidenses.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+      "published": "2026-12-31T12:06:15+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "summary": "The Federal Open Market Committee released minutes from its December 8-9 meeting. The document outlines monetary policy discussions and decisions.",
+    "lang": "en",
+    "source": "Reserva Federal (notas de prensa)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "published": "2026-12-30T19:00:00+00:00",
+    "event_id": "8655541140e0",
+    "sources": [
+     {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "The Federal Open Market Committee released minutes from its December 8-9 meeting. The document outlines monetary policy discussions and decisions.",
+      "lang": "en",
+      "source": "Reserva Federal (notas de prensa)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published": "2026-12-30T19:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Copper surges after Trump imposes new tariff",
+    "summary": "Copper prices surge following Trump's 15% tariff on refined metal, effective January. The levy increases costs for global copper consumers.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "published": "2026-12-31T09:49:40+00:00",
+    "event_id": "084aff163059",
+    "sources": [
+     {
+      "title": "Copper surges after Trump imposes new tariff",
+      "summary": "Copper prices surge following Trump's 15% tariff on refined metal, effective January. The levy increases costs for global copper consumers.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "published": "2026-12-31T09:49:40+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "US Benchmark Yield Is Set to End 2026 at Its Highest in 27 Years",
+    "summary": "The US Treasury benchmark yield is set to end 2026 above 5% for the first time since 2001. Inflationary concerns and higher interest rates drove the yearly increase.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+    "published": "2026-12-31T00:23:28+00:00",
+    "event_id": "03e74b2ca686",
+    "sources": [
+     {
+      "title": "US Benchmark Yield Is Set to End 2026 at Its Highest in 27 Years",
+      "summary": "The US Treasury benchmark yield is set to end 2026 above 5% for the first time since 2001. Inflationary concerns and higher interest rates drove the yearly increase.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "published": "2026-12-31T00:23:28+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "summary": "Iran warns it is 'locked and loaded' as Trump reportedly considers major US military strikes. Oil prices jumped over 6% on reports of potential combat operations.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T12:33:17+00:00",
+    "event_id": "fea2c35370b9",
+    "sources": [
+     {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Iran warns it is 'locked and loaded' as Trump reportedly considers major US military strikes. Oil prices jumped over 6% on reports of potential combat operations.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T12:33:17+00:00"
+     },
+     {
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "summary": "Oil prices rise as Trump considers military action against Iran. The president has not yet made a final decision on proceeding with strikes.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "published": "2026-12-31T12:02:30+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "豪猪法案生效 对台140亿美元军售仍待批",
+    "summary": "特朗普签署《豪猪法案》，简化对台军售程序，使台湾享受与北约成员国同等待遇。140亿美元的新一批对台军售仍在批准待处理阶段。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-31T12:48:00+00:00",
+    "event_id": "51283def7feb",
+    "sources": [
+     {
+      "title": "豪猪法案生效 对台140亿美元军售仍待批",
+      "summary": "特朗普签署《豪猪法案》，简化对台军售程序，使台湾享受与北约成员国同等待遇。140亿美元的新一批对台军售仍在批准待处理阶段。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2026-12-31T12:48:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+    "summary": "Iran reports scientists have been assassinated, attributing killings to Israel. Incidents mark continuation of Israel's covert operations amid broader regional conflict.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+    "published": "2026-12-31T12:12:55+00:00",
+    "event_id": "026ab7ddcd9e",
+    "sources": [
+     {
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "summary": "Iran reports scientists have been assassinated, attributing killings to Israel. Incidents mark continuation of Israel's covert operations amid broader regional conflict.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "published": "2026-12-31T12:12:55+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
+    "summary": "China's factory activity contracted in December as the AI boom cools. Manufacturing slowdown in high-tech sector threatens economic growth.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+    "published": "2026-12-31T01:35:50+00:00",
+    "event_id": "2986e4b9207c",
+    "sources": [
+     {
+      "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
+      "summary": "China's factory activity contracted in December as the AI boom cools. Manufacturing slowdown in high-tech sector threatens economic growth.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+      "published": "2026-12-31T01:35:50+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+    "summary": "South Korea's inflation accelerated more than expected in December, challenging the central bank. Price pressures persist despite three interest-rate hikes this year.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
+    "published": "2026-12-30T23:00:00+00:00",
+    "event_id": "67a2d4214f58",
+    "sources": [
+     {
+      "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+      "summary": "South Korea's inflation accelerated more than expected in December, challenging the central bank. Price pressures persist despite three interest-rate hikes this year.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
+      "published": "2026-12-30T23:00:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Indonesia imposes new mining levies and export controls: 5 things to know",
+    "summary": "Indonesia imposes new mining levies and export controls. The measures affect the country's mineral extraction sector.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know",
+    "published": null,
+    "event_id": "fbdbdb7a1bdd",
+    "sources": [
+     {
+      "title": "Indonesia imposes new mining levies and export controls: 5 things to know",
+      "summary": "Indonesia imposes new mining levies and export controls. The measures affect the country's mineral extraction sector.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Nissan Weighs Share Sale to Raise Funds as Lenders Balk",
+    "summary": "Nissan Motor is considering a share sale to raise funds for debt repayment. The carmaker must repay over $3 billion in bonds within one year.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+    "published": "2026-12-31T08:30:23+00:00",
+    "event_id": "f030b6ffb093",
+    "sources": [
+     {
+      "title": "Nissan Weighs Share Sale to Raise Funds as Lenders Balk",
+      "summary": "Nissan Motor is considering a share sale to raise funds for debt repayment. The carmaker must repay over $3 billion in bonds within one year.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+      "published": "2026-12-31T08:30:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
+    "summary": "European stocks wrapped up a fourth consecutive year of gains near record highs. French stocks fell while UK shares edged higher in thin year-end trading.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+    "published": "2026-12-31T08:37:14+00:00",
+    "event_id": "d70f2d52d073",
+    "sources": [
+     {
+      "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
+      "summary": "European stocks wrapped up a fourth consecutive year of gains near record highs. French stocks fell while UK shares edged higher in thin year-end trading.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+      "published": "2026-12-31T08:37:14+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Offshore wind developers threaten to cancel or delay European projects",
+    "summary": "Offshore wind developers including BP and TotalEnergies threaten to cancel or delay European projects. Rising costs are forcing companies to reconsider previously won development rights.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+    "published": "2026-12-31T05:00:19+00:00",
+    "event_id": "8a9e83671685",
+    "sources": [
+     {
+      "title": "Offshore wind developers threaten to cancel or delay European projects",
+      "summary": "Offshore wind developers including BP and TotalEnergies threaten to cancel or delay European projects. Rising costs are forcing companies to reconsider previously won development rights.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+      "published": "2026-12-31T05:00:19+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "SNB Refrained From Currency Interventions in Third Quarter",
+    "summary": "The Swiss National Bank refrained from currency interventions in the third quarter. The SNB reduced foreign-exchange market activity after addressing public concerns about franc strength.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
+    "published": "2026-12-31T08:09:29+00:00",
+    "event_id": "7c382c67130c",
+    "sources": [
+     {
+      "title": "SNB Refrained From Currency Interventions in Third Quarter",
+      "summary": "The Swiss National Bank refrained from currency interventions in the third quarter. The SNB reduced foreign-exchange market activity after addressing public concerns about franc strength.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter",
+      "published": "2026-12-31T08:09:29+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+    "summary": "Sungrow construirá tres plantas de baterías en Castellón por 150 millones de euros. Las instalaciones almacenarán electricidad para la red española.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+    "published": "2026-12-31T11:00:52+00:00",
+    "event_id": "29c60ca532be",
+    "sources": [
+     {
+      "title": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+      "summary": "Sungrow construirá tres plantas de baterías en Castellón por 150 millones de euros. Las instalaciones almacenarán electricidad para la red española.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+      "published": "2026-12-31T11:00:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "China’s new anti-spy rules target AI and drones, codify powers to inspect financial assets",
+    "summary": "China unveiled detailed anti-spying rules targeting AI and drones, expanding enforcement powers. The regulations codify procedures for inspecting financial assets and conducting security operations.",
+    "lang": "en",
+    "source": "South China Morning Post (China)",
+    "url": "https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets",
+    "published": "2026-12-31T08:01:45+00:00",
+    "event_id": "f90a96539a1e",
+    "sources": [
+     {
+      "title": "China’s new anti-spy rules target AI and drones, codify powers to inspect financial assets",
+      "summary": "China unveiled detailed anti-spying rules targeting AI and drones, expanding enforcement powers. The regulations codify procedures for inspecting financial assets and conducting security operations.",
+      "lang": "en",
+      "source": "South China Morning Post (China)",
+      "url": "https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets",
+      "published": "2026-12-31T08:01:45+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
+    "summary": "美国新芯片出口管制措施即将上路，中国芯片制造商高度依赖外国设备和技术支持。新政策对中国芯片产业构成重大挑战。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
+    "published": "2026-12-31T10:10:11+00:00",
+    "event_id": "899cd4b8da91",
+    "sources": [
+     {
+      "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
+      "summary": "美国新芯片出口管制措施即将上路，中国芯片制造商高度依赖外国设备和技术支持。新政策对中国芯片产业构成重大挑战。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
+      "published": "2026-12-31T10:10:11+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "日本瑞穗、仙台及Kirayaka等3家銀行暫停網銀服務，因應新年長假資安風險，另有銀行暫停App或轉帳服務",
+    "summary": "日本瑞穗银行、仙台银行和Kirayaka银行在12月29日至31日暂停网银服务。多家银行采取预防性措施应对新年长假期间的信息安全风险。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181853",
+    "published": "2026-12-31T06:12:04+00:00",
+    "event_id": "0e341972c18b",
+    "sources": [
+     {
+      "title": "日本瑞穗、仙台及Kirayaka等3家銀行暫停網銀服務，因應新年長假資安風險，另有銀行暫停App或轉帳服務",
+      "summary": "日本瑞穗银行、仙台银行和Kirayaka银行在12月29日至31日暂停网银服务。多家银行采取预防性措施应对新年长假期间的信息安全风险。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181853",
+      "published": "2026-12-31T06:12:04+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
+    "summary": "泰国电信运营商True推出AI能源管理系统EnergySense，低流量时段最高节能85%。截至11月已在超1000座基地台安装，年度可节省2.05亿泰铢电费。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181856",
+    "published": "2026-12-31T06:12:10+00:00",
+    "event_id": "851717d903af",
+    "sources": [
+     {
+      "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
+      "summary": "泰国电信运营商True推出AI能源管理系统EnergySense，低流量时段最高节能85%。截至11月已在超1000座基地台安装，年度可节省2.05亿泰铢电费。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181856",
+      "published": "2026-12-31T06:12:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+    "summary": "Russia and Ukraine exchanged hundreds more prisoners as a new year ceasefire appears to hold. The truce is scheduled to remain in place through January 1 evening.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T11:25:36+00:00",
+    "event_id": "1e0611ec0ac5",
+    "sources": [
+     {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "summary": "Russia and Ukraine exchanged hundreds more prisoners as a new year ceasefire appears to hold. The truce is scheduled to remain in place through January 1 evening.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T11:25:36+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+    "previous_date": "2026-12-30",
+    "previous_event_id": "1e0611ec0ac5"
+   },
+   {
+    "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+    "summary": "Turkey expects the US to lift sanctions and restrictions after removing Russia's S-400 systems. Ankara anticipates readmission to the F-35 fighter jet program.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+    "published": "2026-12-31T11:29:04+00:00",
+    "event_id": "d8ee0e30b67f",
+    "sources": [
+     {
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "summary": "Turkey expects the US to lift sanctions and restrictions after removing Russia's S-400 systems. Ankara anticipates readmission to the F-35 fighter jet program.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "published": "2026-12-31T11:29:04+00:00"
+     },
+     {
+      "title": "土耳其通知美國 S-400 已離境，重返 F-35 計畫露曙光",
+      "summary": "土耳其国防部宣布从俄罗斯购买的S-400防空系统已离开土耳其。土耳其有望重新加入美国F-35战斗机项目。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/31/turkey-confirmed-its-s-400s-have-left-the-country/",
+      "published": "2026-12-31T09:22:47+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Turkiye expects return to F-35 programme after removal of S-400s",
+    "previous_date": "2026-12-30",
+    "previous_event_id": "d8ee0e30b67f"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+    "summary": "La CIA desautoriza a Trump al concluir que drones cubanos no pueden alcanzar Estados Unidos. El presidente justificó ataques contra Cuba con un supuesto programa militar clandestino inexistente.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+    "published": "2026-12-31T08:00:23+00:00",
+    "event_id": "b84b78051402",
+    "sources": [
+     {
+      "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+      "summary": "La CIA desautoriza a Trump al concluir que drones cubanos no pueden alcanzar Estados Unidos. El presidente justificó ataques contra Cuba con un supuesto programa militar clandestino inexistente.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+      "published": "2026-12-31T08:00:23+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "summary": "Trump promised to 'drive Communism out of our hemisphere' at a meeting with Latin American allies. The vow followed recent US strikes on Cuba.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "published": "2026-12-30T12:19:32+00:00",
+    "event_id": "f66126236124",
+    "sources": [
+     {
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "summary": "Trump promised to 'drive Communism out of our hemisphere' at a meeting with Latin American allies. The vow followed recent US strikes on Cuba.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "published": "2026-12-30T12:19:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "African states condemn US strikes on Cuba",
+    "summary": "African governments condemned US strikes on Cuba and called for de-escalation. Nations highlighted Cuba's longstanding ties providing healthcare and other support.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-30T13:29:00+00:00",
+    "event_id": "1ac9d1eef79a",
+    "sources": [
+     {
+      "title": "African states condemn US strikes on Cuba",
+      "summary": "African governments condemned US strikes on Cuba and called for de-escalation. Nations highlighted Cuba's longstanding ties providing healthcare and other support.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-30T13:29:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "A 11,5 años luz de la Tierra hay una estrella emitiendo una señal de radio que no debería estar ahí: apunta a un planeta oculto",
+    "summary": "Investigadores detectan una señal de radio anómala a 11,5 años luz de la Tierra. El fenómeno podría indicar la presencia de un planeta oculto en ese sistema estelar.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+    "published": "2026-12-31T10:25:20+00:00",
+    "event_id": "ad8b92369672",
+    "sources": [
+     {
+      "title": "A 11,5 años luz de la Tierra hay una estrella emitiendo una señal de radio que no debería estar ahí: apunta a un planeta oculto",
+      "summary": "Investigadores detectan una señal de radio anómala a 11,5 años luz de la Tierra. El fenómeno podría indicar la presencia de un planeta oculto en ese sistema estelar.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+      "published": "2026-12-31T10:25:20+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "summary": "Trump signed legislation banning prediction market gambling contracts involving war and death. The measure widens restrictions enforced by the Commodity Futures Trading Commission.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "published": "2026-12-30T18:25:25+00:00",
+    "event_id": "bc25b8d46514",
+    "sources": [
+     {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "summary": "Trump signed legislation banning prediction market gambling contracts involving war and death. The measure widens restrictions enforced by the Commodity Futures Trading Commission.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "published": "2026-12-30T18:25:25+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "summary": "The FBI is investigating a cyberattack on Google that stole code from two Gemini AI models. Hackers compromised the company's recently released artificial intelligence systems.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "published": "2026-12-30T14:28:47+00:00",
+    "event_id": "cbb9f8e25f6f",
+    "sources": [
+     {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is investigating a cyberattack on Google that stole code from two Gemini AI models. Hackers compromised the company's recently released artificial intelligence systems.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published": "2026-12-30T14:28:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "summary": "Snapchat agreed to implement a 90-minute daily time limit for teens as part of a child safety settlement. The app will also add nighttime restrictions and new feed controls.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "published": "2026-12-30T15:23:46+00:00",
+    "event_id": "41f4a66d4985",
+    "sources": [
+     {
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat agreed to implement a 90-minute daily time limit for teens as part of a child safety settlement. The app will also add nighttime restrictions and new feed controls.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "published": "2026-12-30T15:23:46+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "美國公布新版《國家太空安全戰略》，月球、火星皆列為國家利益",
+    "summary": "特朗普政府发布新版《国家太空安全战略》，将月球、火星与太空商业活动列为美国国家利益。战略要求国安太空任务优先支持相关目标。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2026/12/31/the-white-house-annouced-new-nsss/",
+    "published": "2026-12-31T08:48:32+00:00",
+    "event_id": "2a11eceb25ce",
+    "sources": [
+     {
+      "title": "美國公布新版《國家太空安全戰略》，月球、火星皆列為國家利益",
+      "summary": "特朗普政府发布新版《国家太空安全战略》，将月球、火星与太空商业活动列为美国国家利益。战略要求国安太空任务优先支持相关目标。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2026/12/31/the-white-house-annouced-new-nsss/",
+      "published": "2026-12-31T08:48:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
+    "summary": "美国国家安全局敦促加速后量子密码转型，微软MDASH新增四大类密码学检测。美国政府推动国家安全系统升级抵御量子威胁。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181855",
+    "published": "2026-12-31T06:12:44+00:00",
+    "event_id": "fa0199f9c97c",
+    "sources": [
+     {
+      "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
+      "summary": "美国国家安全局敦促加速后量子密码转型，微软MDASH新增四大类密码学检测。美国政府推动国家安全系统升级抵御量子威胁。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181855",
+      "published": "2026-12-31T06:12:44+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
