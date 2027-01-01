@@ -1,0 +1,348 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T13:55:06.216934+00:00",
+ "mode": "full",
+ "cost_usd": 0.0532,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0174
+ },
+ "events": {
+  "mode": "unavailable",
+  "compared_with": "2026-12-31",
+  "articles": 38,
+  "cost_usd": 0.0196
+ },
+ "market": null,
+ "failed_sources": [
+  "纽约时报中文网",
+  "The Guardian World"
+ ],
+ "cells": {
+  "economia|asia": [
+   {
+    "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+    "summary": "A Chinese court declared China Evergrande's main onshore property unit bankrupt, advancing the dismantling of the once-massive real estate company. This marks another stage in the collapse of one of China's largest enterprises.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+    "published": "2027-01-01T04:35:14+00:00"
+   },
+   {
+    "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
+    "summary": "South Korea's exports extended growth for the 19th consecutive month in December, driven by global semiconductor demand from the artificial intelligence investment boom. The chip sector continues powering robust economic momentum.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
+    "published": "2027-01-01T00:30:40+00:00"
+   },
+   {
+    "title": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+    "summary": "The yen closed 2026 at a 40-year low against the dollar, though not the weakest major currency. The Japanese currency faced significant depreciation pressure throughout the year.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+    "published": null
+   },
+   {
+    "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+    "summary": "India's central bank governor says the economy can withstand December's interest rate hike without major growth slowdown. The RBI chief downplayed concerns about economic damage from the decision.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+    "published": "2027-01-01T03:11:59+00:00"
+   },
+   {
+    "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+    "summary": "UK energy bills forecast to drop just 1% in spring following January's significant rise, adding pressure on government commitments to reduce living costs. The modest decline disappoints those seeking broader relief.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+    "published": "2026-12-31T12:09:40+00:00"
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+    "summary": "Switzerland's banking sector unemployment hit record highs following Credit Suisse's collapse and AI adoption. The financial centre faces restructured jobs market challenges from technological change.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+    "published": "2027-01-01T05:00:09+00:00"
+   },
+   {
+    "title": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+    "summary": "España completó la reforma de jubilación a los 67 años, cumpliendo el último hito del pacto de 2011. La edad efectiva de retiro alcanza este nivel como resultado de la implementación gradual acordada.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+    "published": "2027-01-01T04:45:01+00:00"
+   },
+   {
+    "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
+    "summary": "ECB President Lagarde enters 2027 with inflation still far from the central bank's 2% target. She will leave unfinished business on price pressures to her successor.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/lagarde-2027-inflation-european-central-bank-ecb-goal",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+    "summary": "El Ibex subió 12,8% en 2026, encadenando cuatro años al alza y posicionándose entre las mejores bolsas mundiales. El índice superó crisis petrolera, inflación y volatilidad extrema, aunque los bancos perdieron fuelle.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+    "published": "2026-12-31T13:03:19+00:00"
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Copper surges after Trump imposes new tariff",
+    "summary": "Copper surged after Trump imposed a 15% tariff on refined metal imports effective January 1. The trade measure immediately impacted commodity prices.",
+    "lang": "en",
+    "source": "FT Global Economy",
+    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "published": "2026-12-31T20:31:21+00:00"
+   },
+   {
+    "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "summary": "Trump announced a 35% tariff on Canadian cars, escalating trade war tensions. The decision draws criticism from Mark Carney and threatens to worsen Canada's affordability crisis.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "published": "2027-01-01T03:19:36+00:00"
+   },
+   {
+    "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+    "summary": "Import duties on kitchen cabinets and bathroom vanities doubled to 50% on January 1, one year after initially scheduled. Trump's administration implemented the tariff increase as planned.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
+    "published": "2027-01-01T05:04:42+00:00"
+   },
+   {
+    "title": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+    "summary": "Trump cerró el mercado estadounidense a coches chinos hasta 2042, con posibilidad de prórroga indefinida. La medida protege fabricantes estadounidenses y eleva tensión comercial con Pekín.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+    "published": "2026-12-31T12:06:15+00:00"
+   },
+   {
+    "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+    "summary": "New York and Illinois enacted laws requiring AI giants to rapidly report safety breaches, taking effect as Congress prepares stricter industry regulations. The legislation tightens oversight of artificial intelligence companies.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+    "published": "2027-01-01T11:17:08+00:00"
+   }
+  ],
+  "politica|asia": [
+   {
+    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "summary": "Trump said nothing imminent is planned against Iran after reports of potential strikes, while accusing Tehran of \"misbehaving.\" Iran previously stated it was \"locked and loaded\" to confront new aggression.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T06:13:43+00:00"
+   },
+   {
+    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "summary": "Israeli strikes killed 13 Palestinians in Gaza, according to rescuers, continuing near-daily attacks since PM Gadi Eisenkot took office. Eisenkot vowed to end Hamas rule in the territory.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T11:03:29+00:00"
+   },
+   {
+    "title": "Iran to host meeting with five regional countries: Why it matters",
+    "summary": "Iran is hosting a meeting with five regional countries as Qatar's Emir spoke with Trump regarding renewed potential strikes. Washington has sent mixed signals about its Iran policy intentions.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+    "published": "2027-01-01T13:20:02+00:00"
+   },
+   {
+    "title": "中國公布《反間諜法實施條例》 納入AI與無人機",
+    "summary": "中国发布《反间谍法实施条例》，首次纳入AI和无人机相关规定。人权团体担忧\"危害国安\"的定义可能被过度扩张，超出原有2023年《反间谍法》的范围。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/中國公布《反間諜法實施條例》-納入ai與無人機/a-80324205?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2026-12-31T15:02:00+00:00"
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "summary": "Russia and Ukraine exchanged prisoners as a 48-hour ceasefire held despite violation claims from both sides. Ukraine reported three deaths on the first day despite the truce.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T20:15:31+00:00"
+   },
+   {
+    "title": "EU ban on Russian gas imports comes into effect",
+    "summary": "The EU ban on Russian gas imports took effect, advancing European efforts to reduce dependence on Russian energy since the 2022 invasion of Ukraine. Russian LNG supplies were also restricted.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html",
+    "published": "2027-01-01T08:52:07+00:00"
+   },
+   {
+    "title": "Ukraine to get first Swedish combat jets in February",
+    "summary": "Ukraine will receive its first Swedish Gripen fighter jets in February, President Zelensky announced in his New Year address. The combat aircraft represent critical military support for the conflict.",
+    "lang": "en",
+    "source": "South China Morning Post (Asia)",
+    "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
+    "published": "2027-01-01T13:01:00+00:00"
+   },
+   {
+    "title": "英國18歲或以下終身禁煙令元旦日實施",
+    "summary": "英国自2027年元旦起实施18岁或以下终身禁烟令，禁止此年龄段人士购买香烟。政府旨在培育无烟一代，保护青少年健康。",
+    "lang": "zh",
+    "source": "BBC中文",
+    "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T09:25:56+00:00"
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "summary": "Raúl Castro said Cuba will \"overcome obstacles\" as Trump indicated the Castro family could leave the country and all options remain open. The US president signaled potential major shifts in Cuba policy.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T10:41:37+00:00"
+   },
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Trump raised auto tariffs on Canada in trade war escalation, with experts warning the levies could disrupt North America's automotive sector. The region has the world's second-largest auto industry behind China.",
+    "lang": "en",
+    "source": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T04:10:27+00:00"
+   },
+   {
+    "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+    "summary": "La CIA desmintió a Trump sobre drones cubanos, concluyendo que no pueden alcanzar Estados Unidos. Trump ahora afirma que servicios israelíes indican posibles ataques a su residencia Mar-a-Lago.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+    "published": "2026-12-31T20:50:41+00:00"
+   },
+   {
+    "title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+    "summary": "Maduro planeaba destituir a Delcy Rodríguez días después del ataque que lo sacó del poder. El ataque estadounidense del 3 de enero frenó los planes del autócrata.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+    "published": "2026-12-31T20:42:03+00:00"
+   },
+   {
+    "title": "特朗普签署法案 中国汽车至少15年进不了美国",
+    "summary": "特朗普签署法案禁止中国汽车进入美国市场至少到2042年，商务部可延长禁令。中国外交部表示强烈反对，支持者称关乎国家安全，批评者指美国消费者失去廉价电动车选择。",
+    "lang": "zh",
+    "source": "德國之聲中文",
+    "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+    "published": "2027-01-01T12:26:00+00:00"
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+    "summary": "China presentó ley de IA de 81 artículos para controlar esta tecnología estratégica. La normativa busca regular la inteligencia artificial, considerada clave y potencialmente peligrosa.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+    "published": "2027-01-01T11:00:48+00:00"
+   },
+   {
+    "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、多家縮短服務時間，另祭出全國性交易限額",
+    "summary": "马来西亚至少6家银行因应跨年资安威胁暂停网页版网银，多家银行缩短服务时间并实施交易限额。各国金融机构采取预防性措施应对AI自主化和AI辅助攻击威胁。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181857",
+    "published": "2026-12-31T11:12:03+00:00"
+   },
+   {
+    "title": "新加坡警方2項電子服務因組態設定錯誤，導致逾200人個資外洩",
+    "summary": "新加坡警方因组态设定错误，两项电子服务导致超过200人个资外洩。该资安事件于12月30日被发现并启动调查。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181864",
+    "published": "2027-01-01T03:01:09+00:00"
+   },
+   {
+    "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場",
+    "summary": "全球主权基金2026年大幅缩减对美投资，转向中国及其他亚洲市场。产业报告显示投资策略出现明显地域转移。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/",
+    "published": "2027-01-01T09:00:51+00:00"
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
+    "summary": "Europa cerró 2026 con precios de electricidad en su nivel más alto desde la crisis energética de 2022. El aumento de costos impulsó nuevamente los precios del sector.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
+    "published": "2026-12-31T18:30:50+00:00"
+   },
+   {
+    "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+    "summary": "España produce cada vez más electricidad renovable, superando el 50% de la generación. Un estudio advierte sobre riesgos de suministro cuando no hay sol ni viento.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+    "published": "2026-12-31T19:00:49+00:00"
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+    "summary": "美国FAA的AI辅助航路规划工具SMART协助超1000架次航班改道，约13.1万名旅客平均节省12分钟。每架航班节省约379公升燃油，效果显著。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181861",
+    "published": "2027-01-01T02:01:08+00:00"
+   },
+   {
+    "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+    "summary": "SpaceX发布Grok 5，在SpaceX和Tesla工程任务评测中超越其他AI模型。该模型在Artificial Analysis综合评测中获得60分，位列全球第四。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181858",
+    "published": "2027-01-01T11:01:19+00:00"
+   },
+   {
+    "title": "37signals誤將內部金鑰公開逾一年，約7.6萬個帳號資料外洩",
+    "summary": "37signals误将内部金钥公开逾一年，约7.6万个账户资料外洩。该公司仅保留一个月存取记录，无法确认先前是否有人利用该金钥获取客户数据。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181863",
+    "published": "2027-01-01T04:01:20+00:00"
+   },
+   {
+    "title": "The government squeezes in one more startup stake before 2027",
+    "summary": "The FAA is investing in an AI startup providing air traffic management services, potentially acquiring up to 10% ownership. The government stakes another startup position before 2027.",
+    "lang": "en",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "published": "2027-01-01T00:27:13+00:00"
+   },
+   {
+    "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+    "summary": "ChatGPT桌面版被发现违反隐私设定，在macOS和Linux版本中擅自上传本机Git仓库代码。OpenAI已证实问题已存在长达半年。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181859",
+    "published": "2027-01-01T12:01:07+00:00"
+   }
+  ]
+ }
+}
