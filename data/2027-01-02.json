@@ -1,0 +1,721 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T12:32:52.711182+00:00",
+ "mode": "full",
+ "cost_usd": 0.0463,
+ "selection": {
+  "model": "claude-haiku-5-5",
+  "effort": "high",
+  "passes": 3,
+  "passes_ok": 3,
+  "cost_usd": 0.0161
+ },
+ "events": {
+  "mode": "full",
+  "compared_with": "2027-01-01",
+  "articles": 32,
+  "uncompared_articles": 0,
+  "events": 28,
+  "cost_usd": 0.0182
+ },
+ "market": null,
+ "failed_sources": [
+  "The Guardian World"
+ ],
+ "cells": {
+  "politica|asia": [
+   {
+    "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+    "summary": "The US and Israel launched strikes against Iran after Supreme Leader Mojtaba Khamenei was targeted, prompting Tehran to retaliate with strikes on Israel and Gulf countries.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+    "published": "2027-01-02T12:10:25+00:00",
+    "event_id": "19f16757bbfe",
+    "sources": [
+     {
+      "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+      "summary": "The US and Israel launched strikes against Iran after Supreme Leader Mojtaba Khamenei was targeted, prompting Tehran to retaliate with strikes on Israel and Gulf countries.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "published": "2027-01-02T12:10:25+00:00"
+     },
+     {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "The US reported dropping the 'Mother of All Bombs' on Iran, described as their most powerful non-nuclear munition, during latest strikes.",
+      "lang": "en",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T11:13:58+00:00"
+     },
+     {
+      "title": "美國以色列大規模攻擊伊朗 哈梅內伊下落未明特朗普稱或已身亡",
+      "summary": "美国和以色列对伊朗发动新一轮大规模军事攻击，特朗普称军事行动远未结束。伊朗已展开反击，多个中东国家受到波及。",
+      "lang": "zh",
+      "source": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T03:35:07+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   },
+   {
+    "title": "UK withdraws diplomatic staff from Iran over security concerns",
+    "summary": "The UK withdrew diplomatic staff from Iran citing security concerns, a measure previously taken before US-Israeli attacks in February last year and July.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2027/01/01/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns_6816896_4.html",
+    "published": "2027-01-01T21:39:56+00:00",
+    "event_id": "e857a59c45de",
+    "sources": [
+     {
+      "title": "UK withdraws diplomatic staff from Iran over security concerns",
+      "summary": "The UK withdrew diplomatic staff from Iran citing security concerns, a measure previously taken before US-Israeli attacks in February last year and July.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2027/01/01/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns_6816896_4.html",
+      "published": "2027-01-01T21:39:56+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "歐盟警告中東衝突升溫威脅全球和平 籲重返外交談判",
+    "summary": "欧盟表示中东局势升温已威胁区域与全球和平及稳定，呼籲各方针对伊朗核计划和弹道导弹重返外交谈判。",
+    "lang": "zh",
+    "source": "中央社 CNA",
+    "url": "https://www.cna.com.tw/news/aopl/202701020188.aspx",
+    "published": "2027-01-02T11:16:43+00:00",
+    "event_id": "5a5b96b9a94f",
+    "sources": [
+     {
+      "title": "歐盟警告中東衝突升溫威脅全球和平 籲重返外交談判",
+      "summary": "欧盟表示中东局势升温已威胁区域与全球和平及稳定，呼籲各方针对伊朗核计划和弹道导弹重返外交谈判。",
+      "lang": "zh",
+      "source": "中央社 CNA",
+      "url": "https://www.cna.com.tw/news/aopl/202701020188.aspx",
+      "published": "2027-01-02T11:16:43+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|asia": [
+   {
+    "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+    "summary": "Shipping through the Strait of Hormuz halted as several key ports suspended oil and gas loadings following fresh US and Israeli attacks on Iran.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+    "published": "2027-01-02T07:44:37+00:00",
+    "event_id": "b9354bc6c8ef",
+    "sources": [
+     {
+      "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+      "summary": "Shipping through the Strait of Hormuz halted as several key ports suspended oil and gas loadings following fresh US and Israeli attacks on Iran.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+      "published": "2027-01-02T07:44:37+00:00"
+     },
+     {
+      "title": "Hormuz shipping halts again as attacks on Iran reignite risk",
+      "summary": "The US military suspended security support for vessels crossing the Strait of Hormuz, a key factor in maintaining oil flows, as attacks on Iran reignited shipping risks.",
+      "lang": "en",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/",
+      "published": "2027-01-02T10:57:00+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Attacks severely disrupt Gulf air travel",
+    "summary": "Emirates and other Gulf carriers cancelled dozens of flights at the height of holiday season due to disruptions from regional attacks.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+    "published": "2027-01-02T11:06:48+00:00",
+    "event_id": "6a7acf6dbc51",
+    "sources": [
+     {
+      "title": "Attacks severely disrupt Gulf air travel",
+      "summary": "Emirates and other Gulf carriers cancelled dozens of flights at the height of holiday season due to disruptions from regional attacks.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+      "published": "2027-01-02T11:06:48+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+    "summary": "QatarEnergy suspended port operations in the Persian Gulf citing direct threats to infrastructure during the latest Iran escalation.",
+    "lang": "en",
+    "source": "Bloomberg Markets",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+    "published": "2027-01-02T09:06:58+00:00",
+    "event_id": "070506a3fc69",
+    "sources": [
+     {
+      "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+      "summary": "QatarEnergy suspended port operations in the Persian Gulf citing direct threats to infrastructure during the latest Iran escalation.",
+      "lang": "en",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+      "published": "2027-01-02T09:06:58+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "川普拒簽晶片管制法案、稱恐引爆三戰？施振榮：台灣影響有限，「全世界都要保護台灣」",
+    "summary": "施振榮表示特朗普拒签晶片管制法案对台湾影响有限，强调全世界都要保护台湾。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2027/01/02/stan-shih-views-on-taiwan-semiconductor-industry-position/",
+    "published": "2027-01-02T06:00:21+00:00",
+    "event_id": "9d27f34010b1",
+    "sources": [
+     {
+      "title": "川普拒簽晶片管制法案、稱恐引爆三戰？施振榮：台灣影響有限，「全世界都要保護台灣」",
+      "summary": "施振榮表示特朗普拒签晶片管制法案对台湾影响有限，强调全世界都要保护台湾。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2027/01/02/stan-shih-views-on-taiwan-semiconductor-industry-position/",
+      "published": "2027-01-02T06:00:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "China's BYD relies on foreign markets to notch 6th straight year of growth",
+    "summary": "China's BYD achieved its sixth consecutive year of growth by relying on foreign markets to offset domestic challenges and expand international sales.",
+    "lang": "en",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth",
+    "published": null,
+    "event_id": "01631bfd6237",
+    "sources": [
+     {
+      "title": "China's BYD relies on foreign markets to notch 6th straight year of growth",
+      "summary": "China's BYD achieved its sixth consecutive year of growth by relying on foreign markets to offset domestic challenges and expand international sales.",
+      "lang": "en",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth",
+      "published": null
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|europa": [
+   {
+    "title": "Brussels set to shake up EU copyright laws for the age of AI",
+    "summary": "The European Commission plans to review EU copyright laws to ensure publishers, musicians, and rights holders receive fair compensation in the AI age.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+    "published": "2027-01-02T05:00:10+00:00",
+    "event_id": "d10beda0b88c",
+    "sources": [
+     {
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "summary": "The European Commission plans to review EU copyright laws to ensure publishers, musicians, and rights holders receive fair compensation in the AI age.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+      "published": "2027-01-02T05:00:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "攻擊者濫用開源多代理滲透測試框架，16 小時入侵 37 個政府及企業系統",
+    "summary": "攻击者滥用开源安全测试框架PentestCode作为AI黑客代理，在16小时内入侵37个政府和企业系统。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://infosecu.technews.tw/2027/01/02/ai-hacking-agents-break-into-dozens-of-government-and-business-systems-in-just-16-hours/",
+    "published": "2027-01-02T07:00:52+00:00",
+    "event_id": "af68090cf926",
+    "sources": [
+     {
+      "title": "攻擊者濫用開源多代理滲透測試框架，16 小時入侵 37 個政府及企業系統",
+      "summary": "攻击者滥用开源安全测试框架PentestCode作为AI黑客代理，在16小时内入侵37个政府和企业系统。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://infosecu.technews.tw/2027/01/02/ai-hacking-agents-break-into-dozens-of-government-and-business-systems-in-just-16-hours/",
+      "published": "2027-01-02T07:00:52+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力",
+    "summary": "欧洲太空总署通过斥资2.6亿欧元发展独立上太空能力，应对中国积极参与太空竞争的挑战。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2027/01/02/esa-approves-260-million-to-develop-europe-independent-spaceflight-capabilities/",
+    "published": "2027-01-02T08:00:16+00:00",
+    "event_id": "d411ee570c2e",
+    "sources": [
+     {
+      "title": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力",
+      "summary": "欧洲太空总署通过斥资2.6亿欧元发展独立上太空能力，应对中国积极参与太空竞争的挑战。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2027/01/02/esa-approves-260-million-to-develop-europe-independent-spaceflight-capabilities/",
+      "published": "2027-01-02T08:00:16+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
+    "summary": "Varios bancos italianos han cerrado sus webs y aplicaciones móviles hasta el lunes como medida preventiva contra posibles ciberataques durante el fin de semana.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
+    "published": "2027-01-02T07:21:00+00:00",
+    "event_id": "4f3772df59ad",
+    "sources": [
+     {
+      "title": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
+      "summary": "Varios bancos italianos han cerrado sus webs y aplicaciones móviles hasta el lunes como medida preventiva contra posibles ciberataques durante el fin de semana.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
+      "published": "2027-01-02T07:21:00+00:00"
+     }
+    ],
+    "status": "unclear",
+    "change_summary": "",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   }
+  ],
+  "economia|europa": [
+   {
+    "title": "El servicio universal multiplica por diez la velocidad garantizada de internet y pone fin al monopolio de Telefónica",
+    "summary": "Desde el 1 de enero entra en vigor una norma que aumenta el estándar de banda ancha de 10 a 100 Mbps y distribuye la obligación de cobertura entre operadores, terminando el monopolio de Telefónica.",
+    "lang": "es",
+    "source": "El País Economía",
+    "url": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html",
+    "published": "2027-01-01T13:11:34+00:00",
+    "event_id": "36b0596a0da2",
+    "sources": [
+     {
+      "title": "El servicio universal multiplica por diez la velocidad garantizada de internet y pone fin al monopolio de Telefónica",
+      "summary": "Desde el 1 de enero entra en vigor una norma que aumenta el estándar de banda ancha de 10 a 100 Mbps y distribuye la obligación de cobertura entre operadores, terminando el monopolio de Telefónica.",
+      "lang": "es",
+      "source": "El País Economía",
+      "url": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html",
+      "published": "2027-01-01T13:11:34+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "economia|america": [
+   {
+    "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+    "summary": "Peru's inflation in its capital exceeded all forecasts in December, reaching its fastest pace since 2023 and pressuring the central bank to tighten monetary policy.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/peru-inflation-exceeds-all-forecasts-after-surprise-rate-hold",
+    "published": "2027-01-01T14:10:18+00:00",
+    "event_id": "70da557ff7d4",
+    "sources": [
+     {
+      "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+      "summary": "Peru's inflation in its capital exceeded all forecasts in December, reaching its fastest pace since 2023 and pressuring the central bank to tighten monetary policy.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/peru-inflation-exceeds-all-forecasts-after-surprise-rate-hold",
+      "published": "2027-01-01T14:10:18+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+    "summary": "Canadian Prime Minister Mark Carney faces another decision on retaliating against US tariffs after the White House opened a new front in trade battle over auto parts.",
+    "lang": "en",
+    "source": "Bloomberg Economics",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+    "published": "2027-01-01T16:30:07+00:00",
+    "event_id": "1958eb83bb83",
+    "sources": [
+     {
+      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+      "summary": "Canadian Prime Minister Mark Carney faces another decision on retaliating against US tariffs after the White House opened a new front in trade battle over auto parts.",
+      "lang": "en",
+      "source": "Bloomberg Economics",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+      "published": "2027-01-01T16:30:07+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "Donald Trump's Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   },
+   {
+    "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+    "summary": "Trump's $12 billion critical minerals scheme called Project Vault has had limited impact on metals markets despite concerns over strategic supplies.",
+    "lang": "en",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+    "published": "2027-01-02T05:00:21+00:00",
+    "event_id": "c3e6632d9e81",
+    "sources": [
+     {
+      "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+      "summary": "Trump's $12 billion critical minerals scheme called Project Vault has had limited impact on metals markets despite concerns over strategic supplies.",
+      "lang": "en",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+      "published": "2027-01-02T05:00:21+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042",
+    "summary": "Estados Unidos aprobó por ley el veto a vehículos vinculados a China hasta 2042 mediante la Connected Vehicle Security Act, que Trump firmó el 30 de diciembre.",
+    "lang": "es",
+    "source": "Xataka",
+    "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+    "published": "2027-01-02T11:30:52+00:00",
+    "event_id": "3bc6b7fff86e",
+    "sources": [
+     {
+      "title": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042",
+      "summary": "Estados Unidos aprobó por ley el veto a vehículos vinculados a China hasta 2042 mediante la Connected Vehicle Security Act, que Trump firmó el 30 de diciembre.",
+      "lang": "es",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+      "published": "2027-01-02T11:30:52+00:00"
+     },
+     {
+      "title": "特朗普签署法案 中国汽车至少15年进不了美国",
+      "summary": "特朗普签署法案禁止中国汽车进入美国市场至少到2042年，商务部可延长。支持者称关系国家安全和就业，批评者认为消费者难获价廉电动车，中国外交部表示强烈反对。",
+      "lang": "zh",
+      "source": "德國之聲中文",
+      "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+      "published": "2027-01-01T12:26:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   },
+   {
+    "title": "US raises tariffs on Canadian vehicles, auto parts",
+    "summary": "Canada's Prime Minister Mark Carney criticized US President Trump's tariff hike on Canadian vehicles and auto parts, arguing it violates trade agreements.",
+    "lang": "en",
+    "source": "Deutsche Welle World",
+    "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+    "published": "2027-01-01T08:37:00+00:00",
+    "event_id": "8f196603f0cb",
+    "sources": [
+     {
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
+      "summary": "Canada's Prime Minister Mark Carney criticized US President Trump's tariff hike on Canadian vehicles and auto parts, arguing it violates trade agreements.",
+      "lang": "en",
+      "source": "Deutsche Welle World",
+      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+      "published": "2027-01-01T08:37:00+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   }
+  ],
+  "politica|europa": [
+   {
+    "title": "New Year truce between Russia and Ukraine ends",
+    "summary": "A New Year truce between Russia and Ukraine ended, with Russian ballistic missile strikes on Kyiv occurring approximately one hour after the ceasefire concluded.",
+    "lang": "en",
+    "source": "Le Monde International",
+    "url": "https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html",
+    "published": "2027-01-01T22:33:00+00:00",
+    "event_id": "d1b3c2960137",
+    "sources": [
+     {
+      "title": "New Year truce between Russia and Ukraine ends",
+      "summary": "A New Year truce between Russia and Ukraine ended, with Russian ballistic missile strikes on Kyiv occurring approximately one hour after the ceasefire concluded.",
+      "lang": "en",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html",
+      "published": "2027-01-01T22:33:00+00:00"
+     }
+    ],
+    "status": "updated",
+    "change_summary": "New Year truce between Russia and Ukraine ends",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   }
+  ],
+  "politica|america": [
+   {
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "summary": "Cuba displayed damage from US strikes to journalists while US intelligence offered cautious assessment that Cuba could rapidly expand drone capabilities if threatened.",
+    "lang": "en",
+    "source": "NPR World",
+    "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "published": "2027-01-02T03:38:24+00:00",
+    "event_id": "7a713a9cca0c",
+    "sources": [
+     {
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "summary": "Cuba displayed damage from US strikes to journalists while US intelligence offered cautious assessment that Cuba could rapidly expand drone capabilities if threatened.",
+      "lang": "en",
+      "source": "NPR World",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "published": "2027-01-02T03:38:24+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Colombia’s president says strike on drug trafficking group kills 31",
+    "summary": "Colombia's president reported that a military strike on a drug trafficking group in La Guajira killed 31 people.",
+    "lang": "en",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+    "published": "2027-01-02T09:48:13+00:00",
+    "event_id": "bc3e4108a998",
+    "sources": [
+     {
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "summary": "Colombia's president reported that a military strike on a drug trafficking group in La Guajira killed 31 people.",
+      "lang": "en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "published": "2027-01-02T09:48:13+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+    "summary": "El congresista Ro Khanna anuncia que presentará una moción de juicio político a Trump el domingo cuando tome posesión el nuevo Congreso, tras el nuevo ataque a Irán.",
+    "lang": "es",
+    "source": "El País Internacional",
+    "url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
+    "published": "2027-01-02T01:31:06+00:00",
+    "event_id": "47b943b54a5c",
+    "sources": [
+     {
+      "title": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+      "summary": "El congresista Ro Khanna anuncia que presentará una moción de juicio político a Trump el domingo cuando tome posesión el nuevo Congreso, tras el nuevo ataque a Irán.",
+      "lang": "es",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
+      "published": "2027-01-02T01:31:06+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|america": [
+   {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "summary": "Anthropic disclosed it unintentionally sent Claude chat titles and location data to fraud prevention platform Sift for over two years.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "published": "2027-01-01T16:56:47+00:00",
+    "event_id": "953292800cf8",
+    "sources": [
+     {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic disclosed it unintentionally sent Claude chat titles and location data to fraud prevention platform Sift for over two years.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published": "2027-01-01T16:56:47+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "A hacker may have accessed private recordings and conversations from Plaud AI voice recorders, gaining complete recordings and transcriptions.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "published": "2027-01-01T21:08:31+00:00",
+    "event_id": "51d23a277cd2",
+    "sources": [
+     {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "A hacker may have accessed private recordings and conversations from Plaud AI voice recorders, gaining complete recordings and transcriptions.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "summary": "Google raised Pixel 11 prices by up to $350, with the 512GB model increasing from $1,019 to $1,099.",
+    "lang": "en",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "published": "2027-01-01T18:03:32+00:00",
+    "event_id": "4db02d5414d5",
+    "sources": [
+     {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google raised Pixel 11 prices by up to $350, with the 512GB model increasing from $1,019 to $1,099.",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "published": "2027-01-01T18:03:32+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   },
+   {
+    "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+    "summary": "macOS和Linux版ChatGPT Desktop被发现会擅自上传本机Git储存库中的代码和文件。OpenAI证实此问题已存在半年。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181859",
+    "published": "2027-01-01T12:01:07+00:00",
+    "event_id": "01e9700251a0",
+    "sources": [
+     {
+      "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+      "summary": "macOS和Linux版ChatGPT Desktop被发现会擅自上传本机Git储存库中的代码和文件。OpenAI证实此问题已存在半年。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181859",
+      "published": "2027-01-01T12:01:07+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   },
+   {
+    "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+    "summary": "SpaceX发布Grok 5，在SpaceX和Tesla的工程任务评测中超越其他AI模型，独立综合智慧评测中得分60，全球排名第四。",
+    "lang": "zh",
+    "source": "iThome 台灣",
+    "url": "https://www.ithome.com.tw/news/181858",
+    "published": "2027-01-01T11:01:19+00:00",
+    "event_id": "cb543a85117f",
+    "sources": [
+     {
+      "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+      "summary": "SpaceX发布Grok 5，在SpaceX和Tesla的工程任务评测中超越其他AI模型，独立综合智慧评测中得分60，全球排名第四。",
+      "lang": "zh",
+      "source": "iThome 台灣",
+      "url": "https://www.ithome.com.tw/news/181858",
+      "published": "2027-01-01T11:01:19+00:00"
+     }
+    ],
+    "status": "unchanged",
+    "change_summary": "",
+    "previous_date": "2027-01-01",
+    "previous_event_id": ""
+   }
+  ],
+  "tecnologia|asia": [
+   {
+    "title": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+    "summary": "有人花2000美元用Kling生成《鬼灭之刃》结局视频，引发日本动漫界对AI侵权的担忧。",
+    "lang": "zh",
+    "source": "科技新報 TechNews",
+    "url": "https://technews.tw/2027/01/02/fan-spends-2000-on-kling-to-animate-demon-slayer-finale-ahead-of-official-release-as-ai-copyright-infringement-becomes-a-nightmare-for-japans-anime-industry/",
+    "published": "2027-01-02T07:45:10+00:00",
+    "event_id": "4205d937bbcf",
+    "sources": [
+     {
+      "title": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+      "summary": "有人花2000美元用Kling生成《鬼灭之刃》结局视频，引发日本动漫界对AI侵权的担忧。",
+      "lang": "zh",
+      "source": "科技新報 TechNews",
+      "url": "https://technews.tw/2027/01/02/fan-spends-2000-on-kling-to-animate-demon-slayer-finale-ahead-of-official-release-as-ai-copyright-infringement-becomes-a-nightmare-for-japans-anime-industry/",
+      "published": "2027-01-02T07:45:10+00:00"
+     }
+    ],
+    "status": "new",
+    "change_summary": "",
+    "previous_date": null,
+    "previous_event_id": ""
+   }
+  ]
+ }
+}
